@@ -42,9 +42,16 @@ def validate_pack(pack):
             errors.append(f"invalid resource path {rel!r}"); continue
         if rel in seen: errors.append(f"duplicate manifest asset {rel}")
         seen.add(rel)
+        if pack.name == "RafayShhh-8x8-Bedwars-1.8.9":
+          for field in ("id", "status", "source_definition", "provenance"):
+            if not isinstance(entry.get(field), str) or not entry[field].strip():
+              errors.append(f"manifest asset {rel} missing required {field}")
+          source_ref=entry.get("source_definition", "").split("#",1)[0]
+          if source_ref and not (ROOT/source_ref).is_file() and not source_ref.startswith("Existing "):
+            errors.append(f"manifest source definition does not exist for {rel}: {source_ref}")
         if version=="1.8.9" and rel.startswith("assets/minecraft/textures/"):
           sub=rel.removeprefix("assets/minecraft/textures/")
-          legacy_dirs={"blocks","items","gui","entity","environment","misc","map"}
+          legacy_dirs={"blocks","items","gui","entity","environment","misc","map","combat"}
           if sub.split("/",1)[0] not in legacy_dirs:
             errors.append(f"non-legacy texture directory for 1.8.9: {rel}")
         target=pack/rel

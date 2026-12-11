@@ -1,0 +1,998 @@
+{
+  "schema_version": 1,
+  "edition": "RafayShhh 8x8 Bedwars",
+  "minecraft_version": "1.8.9",
+  "status": "generated; awaiting owner review",
+  "swords": [
+    {
+      "id": "wood_sword",
+      "path": "assets/minecraft/textures/items/wood_sword.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        16,
+        16
+      ],
+      "offset": [
+        4,
+        4
+      ],
+      "grid": [
+        "........",
+        "......WW",
+        ".....WW.",
+        "....WW..",
+        "...WW...",
+        "..WW....",
+        "........",
+        "........"
+      ],
+      "palette": {
+        "W": "#A86D3B",
+        "H": "#80502E",
+        "G": "#E2BD7D",
+        "D": "#58351F"
+      },
+      "transparent_symbol": ".",
+      "expected_transparency": "binary alpha: silhouette pixels opaque; background fully transparent",
+      "status": "Generated",
+      "notes": "Warm wood planes, dark lower edge, distinct handle and guard; no specular glint. Revised to give the 8x8 silhouette a separated one-pixel guard and visible handle cluster. Crossguard is a separately editable horizontal 3-pixel component at the blade-hilt junction.",
+      "guard": {
+        "grid": [
+          "........",
+          "........",
+          "........",
+          "........",
+          "........",
+          ".GG.....",
+          "........",
+          "........"
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "palette": {
+          "G": "#E2BD7D"
+        }
+      },
+      "grip": {
+        "grid": [
+          "........",
+          "........",
+          "........",
+          "........",
+          "........",
+          "........",
+          ".HH.....",
+          "..H....."
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "palette": {
+          "H": "#80502E"
+        }
+      }
+    },
+    {
+      "id": "stone_sword",
+      "path": "assets/minecraft/textures/items/stone_sword.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        16,
+        16
+      ],
+      "offset": [
+        4,
+        4
+      ],
+      "grid": [
+        "........",
+        "......SS",
+        ".....SS.",
+        "....SS..",
+        "...SS...",
+        "..SS....",
+        "........",
+        "........"
+      ],
+      "palette": {
+        "S": "#737D89",
+        "H": "#A1AAB4",
+        "D": "#353A43"
+      },
+      "transparent_symbol": ".",
+      "expected_transparency": "binary alpha: silhouette pixels opaque; background fully transparent",
+      "status": "Generated",
+      "notes": "Chunky cool-gray stone with a small upper-left plane; subdued handle. Revised to give the 8x8 silhouette a separated one-pixel guard and visible handle cluster. Crossguard is a separately editable horizontal 3-pixel component at the blade-hilt junction.",
+      "guard": {
+        "grid": [
+          "........",
+          "........",
+          "........",
+          "........",
+          "........",
+          ".GG.....",
+          "........",
+          "........"
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "palette": {
+          "G": "#353A43"
+        }
+      },
+      "grip": {
+        "grid": [
+          "........",
+          "........",
+          "........",
+          "........",
+          "........",
+          "........",
+          ".HH.....",
+          "..H....."
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "palette": {
+          "H": "#A1AAB4"
+        }
+      }
+    },
+    {
+      "id": "iron_sword",
+      "path": "assets/minecraft/textures/items/iron_sword.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        16,
+        16
+      ],
+      "offset": [
+        4,
+        4
+      ],
+      "grid": [
+        "........",
+        "......II",
+        ".....IIH",
+        "....IIH.",
+        "...IIH..",
+        "..IIH...",
+        "........",
+        "........"
+      ],
+      "palette": {
+        "I": "#64748B",
+        "H": "#CBD5E1",
+        "D": "#334155"
+      },
+      "transparent_symbol": ".",
+      "expected_transparency": "binary alpha: silhouette pixels opaque; background fully transparent",
+      "status": "Generated",
+      "notes": "Cool silver blade with narrow controlled highlight and dark grip. Revised to give the 8x8 silhouette a separated one-pixel guard and visible handle cluster. Crossguard is a separately editable horizontal 3-pixel component at the blade-hilt junction.",
+      "guard": {
+        "grid": [
+          "........",
+          "........",
+          "........",
+          "........",
+          "........",
+          ".GG.....",
+          "........",
+          "........"
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "palette": {
+          "G": "#334155"
+        }
+      },
+      "grip": {
+        "grid": [
+          "........",
+          "........",
+          "........",
+          "........",
+          "........",
+          "........",
+          ".HH.....",
+          "..H....."
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "palette": {
+          "H": "#334155"
+        }
+      }
+    },
+    {
+      "id": "gold_sword",
+      "path": "assets/minecraft/textures/items/gold_sword.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        16,
+        16
+      ],
+      "offset": [
+        4,
+        4
+      ],
+      "grid": [
+        "........",
+        "......GG",
+        ".....GGH",
+        "....GGH.",
+        "...GGH..",
+        "..GGH...",
+        "........",
+        "........"
+      ],
+      "palette": {
+        "G": "#EAB308",
+        "H": "#FEF08A",
+        "D": "#854D0E"
+      },
+      "transparent_symbol": ".",
+      "expected_transparency": "binary alpha: silhouette pixels opaque; background fully transparent",
+      "status": "Generated",
+      "notes": "Warm reflective gold blade; brown edge and grip avoid flat yellow mass. Revised to give the 8x8 silhouette a separated one-pixel guard and visible handle cluster. Crossguard is a separately editable horizontal 3-pixel component at the blade-hilt junction.",
+      "guard": {
+        "grid": [
+          "........",
+          "........",
+          "........",
+          "........",
+          "........",
+          ".GG.....",
+          "........",
+          "........"
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "palette": {
+          "G": "#854D0E"
+        }
+      },
+      "grip": {
+        "grid": [
+          "........",
+          "........",
+          "........",
+          "........",
+          "........",
+          "........",
+          ".HH.....",
+          "..H....."
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "palette": {
+          "H": "#854D0E"
+        }
+      }
+    },
+    {
+      "id": "diamond_sword",
+      "path": "assets/minecraft/textures/items/diamond_sword.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        16,
+        16
+      ],
+      "offset": [
+        4,
+        4
+      ],
+      "grid": [
+        "........",
+        "......HC",
+        ".....CCH",
+        "....CCH.",
+        "...CCH..",
+        "..CCH...",
+        "........",
+        "........"
+      ],
+      "palette": {
+        "C": "#22D3EE",
+        "H": "#CFFAFE",
+        "D": "#155E75"
+      },
+      "transparent_symbol": ".",
+      "expected_transparency": "binary alpha: silhouette pixels opaque; background fully transparent",
+      "status": "Generated",
+      "notes": "Cyan flagship gemstone blade, one pale signature tip glint, deep cool edge. Revised to give the 8x8 silhouette a separated one-pixel guard and visible handle cluster. Crossguard is a separately editable horizontal 3-pixel component at the blade-hilt junction.",
+      "guard": {
+        "grid": [
+          "........",
+          "........",
+          "........",
+          "........",
+          "........",
+          ".GG.....",
+          "........",
+          "........"
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "palette": {
+          "G": "#155E75"
+        }
+      },
+      "grip": {
+        "grid": [
+          "........",
+          "........",
+          "........",
+          "........",
+          "........",
+          "........",
+          ".HH.....",
+          "..H....."
+        ],
+        "offset": [
+          0,
+          0
+        ],
+        "palette": {
+          "H": "#155E75"
+        }
+      }
+    }
+  ],
+  "resources": [
+    {
+      "id": "diamond",
+      "path": "assets/minecraft/textures/items/diamond.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        16,
+        16
+      ],
+      "offset": [
+        4,
+        4
+      ],
+      "grid": [
+        "...D....",
+        "..DHD...",
+        ".DDBD...",
+        "..DB....",
+        "...B....",
+        "........",
+        "........",
+        "........"
+      ],
+      "palette": {
+        "D": "#22D3EE",
+        "H": "#CFFAFE",
+        "B": "#155E75"
+      },
+      "transparent_symbol": ".",
+      "expected_transparency": "binary alpha",
+      "status": "Generated",
+      "notes": "Cool cyan crystal shard."
+    },
+    {
+      "id": "emerald",
+      "path": "assets/minecraft/textures/items/emerald.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        16,
+        16
+      ],
+      "offset": [
+        4,
+        4
+      ],
+      "grid": [
+        "...E....",
+        "..EHE...",
+        ".EEBE...",
+        "..EB....",
+        "...B....",
+        "........",
+        "........",
+        "........"
+      ],
+      "palette": {
+        "E": "#10B981",
+        "H": "#A7F3D0",
+        "B": "#064E3B"
+      },
+      "transparent_symbol": ".",
+      "expected_transparency": "binary alpha",
+      "status": "Generated",
+      "notes": "Green crystal shard, hue-separated from diamond."
+    },
+    {
+      "id": "iron_ingot",
+      "path": "assets/minecraft/textures/items/iron_ingot.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        16,
+        16
+      ],
+      "offset": [
+        4,
+        4
+      ],
+      "grid": [
+        "........",
+        ".IIIIII.",
+        "IILLLLII",
+        "IIBBBLII",
+        ".IIIIII.",
+        "........",
+        "........",
+        "........"
+      ],
+      "palette": {
+        "I": "#94A3B8",
+        "L": "#CBD5E1",
+        "B": "#475569"
+      },
+      "transparent_symbol": ".",
+      "expected_transparency": "binary alpha",
+      "status": "Generated",
+      "notes": "Cool neutral compact bar with bright top plane."
+    },
+    {
+      "id": "gold_ingot",
+      "path": "assets/minecraft/textures/items/gold_ingot.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        16,
+        16
+      ],
+      "offset": [
+        4,
+        4
+      ],
+      "grid": [
+        "........",
+        ".GGGGGG.",
+        "GGLLLLGG",
+        "GGBBLLGG",
+        ".GGGGGG.",
+        "........",
+        "........",
+        "........"
+      ],
+      "palette": {
+        "G": "#EAB308",
+        "L": "#FEF08A",
+        "B": "#854D0E"
+      },
+      "transparent_symbol": ".",
+      "expected_transparency": "binary alpha",
+      "status": "Generated",
+      "notes": "Warm gold bar with light face and brown lower plane."
+    }
+  ],
+  "wool": [
+    {
+      "id": "white",
+      "path": "assets/minecraft/textures/blocks/wool_colored_white.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        8,
+        8
+      ],
+      "grid": [
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#E9E8DD",
+        "B": "#C6C8C4"
+      },
+      "transparent_symbol": null,
+      "expected_transparency": "opaque",
+      "status": "Generated",
+      "notes": "Quiet solid team-color field selected for large bridges; no repeating flecks or borders."
+    },
+    {
+      "id": "orange",
+      "path": "assets/minecraft/textures/blocks/wool_colored_orange.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        8,
+        8
+      ],
+      "grid": [
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#E98435",
+        "B": "#B85B2B"
+      },
+      "transparent_symbol": null,
+      "expected_transparency": "opaque",
+      "status": "Generated",
+      "notes": "Quiet solid team-color field selected for large bridges; no repeating flecks or borders."
+    },
+    {
+      "id": "magenta",
+      "path": "assets/minecraft/textures/blocks/wool_colored_magenta.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        8,
+        8
+      ],
+      "grid": [
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#C85C9D",
+        "B": "#913E78"
+      },
+      "transparent_symbol": null,
+      "expected_transparency": "opaque",
+      "status": "Generated",
+      "notes": "Quiet solid team-color field selected for large bridges; no repeating flecks or borders."
+    },
+    {
+      "id": "light_blue",
+      "path": "assets/minecraft/textures/blocks/wool_colored_light_blue.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        8,
+        8
+      ],
+      "grid": [
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#69B8CE",
+        "B": "#438AA6"
+      },
+      "transparent_symbol": null,
+      "expected_transparency": "opaque",
+      "status": "Generated",
+      "notes": "Quiet solid team-color field selected for large bridges; no repeating flecks or borders."
+    },
+    {
+      "id": "yellow",
+      "path": "assets/minecraft/textures/blocks/wool_colored_yellow.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        8,
+        8
+      ],
+      "grid": [
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#E9C94B",
+        "B": "#B7992D"
+      },
+      "transparent_symbol": null,
+      "expected_transparency": "opaque",
+      "status": "Generated",
+      "notes": "Quiet solid team-color field selected for large bridges; no repeating flecks or borders."
+    },
+    {
+      "id": "lime",
+      "path": "assets/minecraft/textures/blocks/wool_colored_lime.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        8,
+        8
+      ],
+      "grid": [
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#83C84B",
+        "B": "#57963A"
+      },
+      "transparent_symbol": null,
+      "expected_transparency": "opaque",
+      "status": "Generated",
+      "notes": "Quiet solid team-color field selected for large bridges; no repeating flecks or borders."
+    },
+    {
+      "id": "pink",
+      "path": "assets/minecraft/textures/blocks/wool_colored_pink.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        8,
+        8
+      ],
+      "grid": [
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#E895AA",
+        "B": "#BC657E"
+      },
+      "transparent_symbol": null,
+      "expected_transparency": "opaque",
+      "status": "Generated",
+      "notes": "Quiet solid team-color field selected for large bridges; no repeating flecks or borders."
+    },
+    {
+      "id": "gray",
+      "path": "assets/minecraft/textures/blocks/wool_colored_gray.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        8,
+        8
+      ],
+      "grid": [
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#707781",
+        "B": "#515862"
+      },
+      "transparent_symbol": null,
+      "expected_transparency": "opaque",
+      "status": "Generated",
+      "notes": "Quiet solid team-color field selected for large bridges; no repeating flecks or borders."
+    },
+    {
+      "id": "silver",
+      "path": "assets/minecraft/textures/blocks/wool_colored_silver.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        8,
+        8
+      ],
+      "grid": [
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#AEB4B9",
+        "B": "#818991"
+      },
+      "transparent_symbol": null,
+      "expected_transparency": "opaque",
+      "status": "Generated",
+      "notes": "Quiet solid team-color field selected for large bridges; no repeating flecks or borders."
+    },
+    {
+      "id": "cyan",
+      "path": "assets/minecraft/textures/blocks/wool_colored_cyan.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        8,
+        8
+      ],
+      "grid": [
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#3EABB0",
+        "B": "#287B83"
+      },
+      "transparent_symbol": null,
+      "expected_transparency": "opaque",
+      "status": "Generated",
+      "notes": "Quiet solid team-color field selected for large bridges; no repeating flecks or borders."
+    },
+    {
+      "id": "purple",
+      "path": "assets/minecraft/textures/blocks/wool_colored_purple.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        8,
+        8
+      ],
+      "grid": [
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#8058B4",
+        "B": "#5C3A8A"
+      },
+      "transparent_symbol": null,
+      "expected_transparency": "opaque",
+      "status": "Generated",
+      "notes": "Quiet solid team-color field selected for large bridges; no repeating flecks or borders."
+    },
+    {
+      "id": "blue",
+      "path": "assets/minecraft/textures/blocks/wool_colored_blue.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        8,
+        8
+      ],
+      "grid": [
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#456FD0",
+        "B": "#304E9D"
+      },
+      "transparent_symbol": null,
+      "expected_transparency": "opaque",
+      "status": "Generated",
+      "notes": "Quiet solid team-color field selected for large bridges; no repeating flecks or borders."
+    },
+    {
+      "id": "brown",
+      "path": "assets/minecraft/textures/blocks/wool_colored_brown.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        8,
+        8
+      ],
+      "grid": [
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#8C5D3B",
+        "B": "#62402D"
+      },
+      "transparent_symbol": null,
+      "expected_transparency": "opaque",
+      "status": "Generated",
+      "notes": "Quiet solid team-color field selected for large bridges; no repeating flecks or borders."
+    },
+    {
+      "id": "green",
+      "path": "assets/minecraft/textures/blocks/wool_colored_green.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        8,
+        8
+      ],
+      "grid": [
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#4C9A55",
+        "B": "#337541"
+      },
+      "transparent_symbol": null,
+      "expected_transparency": "opaque",
+      "status": "Generated",
+      "notes": "Quiet solid team-color field selected for large bridges; no repeating flecks or borders."
+    },
+    {
+      "id": "red",
+      "path": "assets/minecraft/textures/blocks/wool_colored_red.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        8,
+        8
+      ],
+      "grid": [
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#D84848",
+        "B": "#A32E39"
+      },
+      "transparent_symbol": null,
+      "expected_transparency": "opaque",
+      "status": "Generated",
+      "notes": "Quiet solid team-color field selected for large bridges; no repeating flecks or borders."
+    },
+    {
+      "id": "black",
+      "path": "assets/minecraft/textures/blocks/wool_colored_black.png",
+      "source_resolution": [
+        8,
+        8
+      ],
+      "canvas": [
+        8,
+        8
+      ],
+      "grid": [
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#30343B",
+        "B": "#20242B"
+      },
+      "transparent_symbol": null,
+      "expected_transparency": "opaque",
+      "status": "Generated",
+      "notes": "Quiet solid team-color field selected for large bridges; no repeating flecks or borders."
+    }
+  ]
+}

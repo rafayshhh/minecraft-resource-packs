@@ -9,53 +9,374 @@
   "status": "development",
   "assets": [
     {
-      "path": "assets/minecraft/textures/blocks/wool_colored_white.png",
-      "id": "wool_white",
-      "category": "block",
-      "dimensions": [
-        8,
-        8
-      ],
-      "source_definition": "existing initial generated texture; no editable matrix yet",
-      "status": "Concept",
-      "validation_status": "Validated",
-      "review_notes": "Initial draft retained as active sample pending owner review and editable-source replacement.",
-      "known_limitations": "Not an approved final wool texture.",
-      "source": "original project artwork"
-    },
-    {
-      "path": "assets/minecraft/textures/blocks/planks_oak.png",
-      "id": "oak_planks",
-      "category": "block",
-      "dimensions": [
-        8,
-        8
-      ],
-      "source_definition": "existing initial generated texture; no editable matrix yet",
-      "status": "Concept",
-      "validation_status": "Validated",
-      "review_notes": "Initial draft retained pending later material-specific art pass.",
-      "known_limitations": "Not an approved final wood texture.",
-      "source": "original project artwork"
-    },
-    {
-      "path": "assets/minecraft/textures/items/diamond_sword.png",
-      "id": "diamond_sword",
+      "id": "wood_sword",
+      "path": "assets/minecraft/textures/items/wood_sword.png",
       "category": "item",
       "dimensions": [
         16,
         16
       ],
-      "source_definition": "existing initial generated sprite; phase concepts are editable in Source/design-specs/8x8/concepts/concepts.json",
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#swords/wood_sword",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Warm wood planes, dark lower edge, distinct handle and guard; no specular glint. Revised to give the 8x8 silhouette a separated one-pixel guard and visible handle cluster.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "stone_sword",
+      "path": "assets/minecraft/textures/items/stone_sword.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#swords/stone_sword",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Chunky cool-gray stone with a small upper-left plane; subdued handle. Revised to give the 8x8 silhouette a separated one-pixel guard and visible handle cluster.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "iron_sword",
+      "path": "assets/minecraft/textures/items/iron_sword.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#swords/iron_sword",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Cool silver blade with narrow controlled highlight and dark grip. Revised to give the 8x8 silhouette a separated one-pixel guard and visible handle cluster.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "gold_sword",
+      "path": "assets/minecraft/textures/items/gold_sword.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#swords/gold_sword",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Warm reflective gold blade; brown edge and grip avoid flat yellow mass. Revised to give the 8x8 silhouette a separated one-pixel guard and visible handle cluster.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "diamond_sword",
+      "path": "assets/minecraft/textures/items/diamond_sword.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#swords/diamond_sword",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Cyan flagship gemstone blade, one pale signature tip glint, deep cool edge. Revised to give the 8x8 silhouette a separated one-pixel guard and visible handle cluster.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied.",
+      "review_note": "Working candidate follows Phase 1 angular-sword direction; no owner approval or in-game test."
+    },
+    {
+      "id": "diamond",
+      "path": "assets/minecraft/textures/items/diamond.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#resources/diamond",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Cool cyan crystal shard.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "emerald",
+      "path": "assets/minecraft/textures/items/emerald.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#resources/emerald",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Green crystal shard, hue-separated from diamond.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "iron_ingot",
+      "path": "assets/minecraft/textures/items/iron_ingot.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#resources/iron_ingot",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Cool neutral compact bar with bright top plane.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "gold_ingot",
+      "path": "assets/minecraft/textures/items/gold_ingot.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#resources/gold_ingot",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Warm gold bar with light face and brown lower plane.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "white",
+      "path": "assets/minecraft/textures/blocks/wool_colored_white.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/white",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Calm base field with two upper-left shade pixels; repeat checked for seams.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "orange",
+      "path": "assets/minecraft/textures/blocks/wool_colored_orange.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/orange",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Calm base field with two upper-left shade pixels; repeat checked for seams.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "magenta",
+      "path": "assets/minecraft/textures/blocks/wool_colored_magenta.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/magenta",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Calm base field with two upper-left shade pixels; repeat checked for seams.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "light_blue",
+      "path": "assets/minecraft/textures/blocks/wool_colored_light_blue.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/light_blue",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Calm base field with two upper-left shade pixels; repeat checked for seams.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "yellow",
+      "path": "assets/minecraft/textures/blocks/wool_colored_yellow.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/yellow",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Calm base field with two upper-left shade pixels; repeat checked for seams.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "lime",
+      "path": "assets/minecraft/textures/blocks/wool_colored_lime.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/lime",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Calm base field with two upper-left shade pixels; repeat checked for seams.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "pink",
+      "path": "assets/minecraft/textures/blocks/wool_colored_pink.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/pink",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Calm base field with two upper-left shade pixels; repeat checked for seams.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "gray",
+      "path": "assets/minecraft/textures/blocks/wool_colored_gray.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/gray",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Calm base field with two upper-left shade pixels; repeat checked for seams.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "silver",
+      "path": "assets/minecraft/textures/blocks/wool_colored_silver.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/silver",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Calm base field with two upper-left shade pixels; repeat checked for seams.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "cyan",
+      "path": "assets/minecraft/textures/blocks/wool_colored_cyan.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/cyan",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Calm base field with two upper-left shade pixels; repeat checked for seams.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "purple",
+      "path": "assets/minecraft/textures/blocks/wool_colored_purple.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/purple",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Calm base field with two upper-left shade pixels; repeat checked for seams.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "blue",
+      "path": "assets/minecraft/textures/blocks/wool_colored_blue.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/blue",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Calm base field with two upper-left shade pixels; repeat checked for seams.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "brown",
+      "path": "assets/minecraft/textures/blocks/wool_colored_brown.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/brown",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Calm base field with two upper-left shade pixels; repeat checked for seams.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "green",
+      "path": "assets/minecraft/textures/blocks/wool_colored_green.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/green",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Calm base field with two upper-left shade pixels; repeat checked for seams.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "red",
+      "path": "assets/minecraft/textures/blocks/wool_colored_red.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/red",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Calm base field with two upper-left shade pixels; repeat checked for seams.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "black",
+      "path": "assets/minecraft/textures/blocks/wool_colored_black.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/black",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Calm base field with two upper-left shade pixels; repeat checked for seams.",
+      "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
+    },
+    {
+      "id": "oak_planks",
+      "path": "assets/minecraft/textures/blocks/planks_oak.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Existing Phase 1 draft; no editable matrix yet",
       "status": "Concept",
       "validation_status": "Validated",
-      "review_notes": "Existing active sample is 16x16, consistent with vanilla item canvas. Three 8x8 conceptual blade matrices are proposals only.",
-      "known_limitations": "Conceptual 8x8 diagrams require composition on a 16x16 item canvas for actual pack texture.",
-      "source": "original project artwork"
+      "known_limitations": "Outside Phase 2 art scope; remains provisional.",
+      "provenance": "Original project artwork."
     }
   ],
-  "art_direction_status": "provisional; owner review requested",
+  "art_direction_status": "provisional; generated assets await owner review",
   "palette_source": "Source/palettes/rafayshhh_8x8_master.json",
   "concept_source": "Source/design-specs/8x8/concepts/concepts.json",
-  "minecraft_reference": "Source/design-specs/8x8/minecraft-1.8.9-asset-reference.json"
+  "minecraft_reference": "Source/design-specs/8x8/minecraft-1.8.9-asset-reference.json",
+  "combat_asset_source": "Source/design-specs/8x8/combat-assets.json"
 }

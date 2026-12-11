@@ -18,7 +18,7 @@
       ],
       "animation_requirements": "none identified in local 1.8.9 JAR",
       "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
-      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verification_source": "local Minecraft Java 1.8.9 JAR, direct read-only lookup",
       "verified": true,
       "requires_optifine": false
     },
@@ -33,7 +33,7 @@
       ],
       "animation_requirements": "none identified in local 1.8.9 JAR",
       "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
-      "verification_source": "not found under proposed path in local 1.8.9 JAR",
+      "verification_source": "not present at proposed legacy path; actual local 1.8.9 identifiers are wood_sword and gold_sword",
       "verified": false,
       "requires_optifine": false
     },
@@ -51,7 +51,7 @@
       ],
       "animation_requirements": "none identified in local 1.8.9 JAR",
       "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
-      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verification_source": "local Minecraft Java 1.8.9 JAR, direct read-only lookup",
       "verified": true,
       "requires_optifine": false
     },
@@ -69,7 +69,7 @@
       ],
       "animation_requirements": "none identified in local 1.8.9 JAR",
       "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
-      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verification_source": "local Minecraft Java 1.8.9 JAR, direct read-only lookup",
       "verified": true,
       "requires_optifine": false
     },
@@ -84,7 +84,7 @@
       ],
       "animation_requirements": "none identified in local 1.8.9 JAR",
       "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
-      "verification_source": "not found under proposed path in local 1.8.9 JAR",
+      "verification_source": "not present at proposed legacy path; actual local 1.8.9 identifiers are wood_sword and gold_sword",
       "verified": false,
       "requires_optifine": false
     },
@@ -859,6 +859,42 @@
       "animation_requirements": "none identified in local 1.8.9 JAR",
       "rendering_considerations": "Model-face texture in a shared bed sheet layout.",
       "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "wood_sword",
+      "expected_path": "assets/minecraft/textures/items/wood_sword.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "animation_requirements": "none",
+      "rendering_considerations": "Transparent 16x16 icon canvas; preserve item draw margin.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR, direct read-only lookup",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "gold_sword",
+      "expected_path": "assets/minecraft/textures/items/gold_sword.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "animation_requirements": "none",
+      "rendering_considerations": "Transparent 16x16 icon canvas; preserve item draw margin.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR, direct read-only lookup",
       "verified": true,
       "requires_optifine": false
     }
