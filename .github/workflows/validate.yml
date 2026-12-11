@@ -16,6 +16,8 @@ jobs:
           python-version: '3.12'
           cache: pip
       - run: python -m pip install -e ".[dev]"
+      - run: python -m Tools.generate_combat_assets --check
+      - run: python -m Tools.generate_block_assets --check
       - run: python -m pytest
       - run: python -m Tools.validate --all
       - run: python -m Tools.texture_audit --all

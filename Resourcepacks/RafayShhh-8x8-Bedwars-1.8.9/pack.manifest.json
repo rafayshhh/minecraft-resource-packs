@@ -360,18 +360,158 @@
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
-      "id": "oak_planks",
+      "id": "end_stone",
+      "path": "assets/minecraft/textures/blocks/end_stone.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/end_stone",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Generated preview only; no in-game test.",
+      "provenance": "Original RafayShhh project pixel art."
+    },
+    {
+      "id": "obsidian",
+      "path": "assets/minecraft/textures/blocks/obsidian.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/obsidian",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Generated preview only; no in-game test.",
+      "provenance": "Original RafayShhh project pixel art."
+    },
+    {
+      "id": "planks_oak",
       "path": "assets/minecraft/textures/blocks/planks_oak.png",
       "category": "block",
       "dimensions": [
         8,
         8
       ],
-      "source_definition": "Existing Phase 1 draft; no editable matrix yet",
-      "status": "Concept",
-      "validation_status": "Validated",
-      "known_limitations": "Outside Phase 2 art scope; remains provisional.",
-      "provenance": "Original project artwork."
+      "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/planks_oak",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Generated preview only; no in-game test.",
+      "provenance": "Original RafayShhh project pixel art."
+    },
+    {
+      "id": "sandstone_normal",
+      "path": "assets/minecraft/textures/blocks/sandstone_normal.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/sandstone_normal",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Generated preview only; no in-game test.",
+      "provenance": "Original RafayShhh project pixel art."
+    },
+    {
+      "id": "sandstone_top",
+      "path": "assets/minecraft/textures/blocks/sandstone_top.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/sandstone_top",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Generated preview only; no in-game test.",
+      "provenance": "Original RafayShhh project pixel art."
+    },
+    {
+      "id": "sandstone_bottom",
+      "path": "assets/minecraft/textures/blocks/sandstone_bottom.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/sandstone_bottom",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Generated preview only; no in-game test.",
+      "provenance": "Original RafayShhh project pixel art."
+    },
+    {
+      "id": "glass",
+      "path": "assets/minecraft/textures/blocks/glass.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/glass",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Generated preview only; no in-game test.",
+      "provenance": "Original RafayShhh project pixel art."
+    },
+    {
+      "id": "ladder",
+      "path": "assets/minecraft/textures/blocks/ladder.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/ladder",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Generated preview only; no in-game test.",
+      "provenance": "Original RafayShhh project pixel art."
+    },
+    {
+      "id": "tnt_top",
+      "path": "assets/minecraft/textures/blocks/tnt_top.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/tnt_top",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Generated preview only; no in-game test.",
+      "provenance": "Original RafayShhh project pixel art."
+    },
+    {
+      "id": "tnt_side",
+      "path": "assets/minecraft/textures/blocks/tnt_side.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/tnt_side",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Generated preview only; no in-game test.",
+      "provenance": "Original RafayShhh project pixel art."
+    },
+    {
+      "id": "tnt_bottom",
+      "path": "assets/minecraft/textures/blocks/tnt_bottom.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/tnt_bottom",
+      "status": "Generated",
+      "validation_status": "Awaiting owner review",
+      "known_limitations": "Generated preview only; no in-game test.",
+      "provenance": "Original RafayShhh project pixel art."
     }
   ],
   "art_direction_status": "provisional; generated assets await owner review",

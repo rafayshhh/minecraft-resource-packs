@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "minecraft_version": "1.8.9",
+  "blocks": [
+    {
+      "id": "end_stone",
+      "path": "assets/minecraft/textures/blocks/end_stone.png",
+      "grid": [
+        "AAAAAAAA",
+        "AAAAABAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AABAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#CBBE7C",
+        "B": "#E2D89B"
+      },
+      "dimensions": [
+        8,
+        8
+      ],
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "obsidian",
+      "path": "assets/minecraft/textures/blocks/obsidian.png",
+      "grid": [
+        "PPPPPPPP",
+        "PPCPPPPP",
+        "PPCCPPPP",
+        "PPCCHPPP",
+        "PPCCPPPP",
+        "PPPCCPPP",
+        "PPPPPPPP",
+        "PPPPPPPP"
+      ],
+      "palette": {
+        "P": "#302548",
+        "C": "#493A67",
+        "H": "#B49AD0"
+      },
+      "dimensions": [
+        8,
+        8
+      ],
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "planks_oak",
+      "path": "assets/minecraft/textures/blocks/planks_oak.png",
+      "grid": [
+        "BBBBBBBB",
+        "BBHBBBBB",
+        "BBBBBBBB",
+        "BBBBBBBB",
+        "BBBBBBBB",
+        "BBBBBHBB",
+        "BBBBBBBB",
+        "BBBBBBBB"
+      ],
+      "palette": {
+        "B": "#A86D3B",
+        "H": "#C99559",
+        "S": "#80502E"
+      },
+      "dimensions": [
+        8,
+        8
+      ],
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "sandstone_normal",
+      "path": "assets/minecraft/textures/blocks/sandstone_normal.png",
+      "grid": [
+        "AAAAAAAA",
+        "AABAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAB",
+        "AAAAAAAA",
+        "AAABAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#D6C68B",
+        "B": "#BDAE77"
+      },
+      "dimensions": [
+        8,
+        8
+      ],
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "sandstone_top",
+      "path": "assets/minecraft/textures/blocks/sandstone_top.png",
+      "grid": [
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AABAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA",
+        "AAAAABAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#E1D5A1",
+        "B": "#C5B783"
+      },
+      "dimensions": [
+        8,
+        8
+      ],
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "sandstone_bottom",
+      "path": "assets/minecraft/textures/blocks/sandstone_bottom.png",
+      "grid": [
+        "AAAAAAAA",
+        "AAABAAAA",
+        "AAAAAAAA",
+        "AAAAABAA",
+        "AAAAAAAA",
+        "AABAAAAA",
+        "AAAAAAAA",
+        "AAAAAAAA"
+      ],
+      "palette": {
+        "A": "#C7B781",
+        "B": "#AE9F6E"
+      },
+      "dimensions": [
+        8,
+        8
+      ],
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "glass",
+      "path": "assets/minecraft/textures/blocks/glass.png",
+      "grid": [
+        "CCCCCCCC",
+        "C......C",
+        "C.H....C",
+        "C..H...C",
+        "C...H..C",
+        "C....H.C",
+        "C......C",
+        "CCCCCCCC"
+      ],
+      "palette": {
+        "C": "#73B4C2",
+        "H": "#B2E1E5"
+      },
+      "dimensions": [
+        8,
+        8
+      ],
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "ladder",
+      "path": "assets/minecraft/textures/blocks/ladder.png",
+      "grid": [
+        "R......R",
+        "R......R",
+        "RRRRRRRR",
+        "R......R",
+        "R......R",
+        "RRRRRRRR",
+        "R......R",
+        "R......R"
+      ],
+      "palette": {
+        "R": "#A86D3B"
+      },
+      "dimensions": [
+        8,
+        8
+      ],
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "tnt_top",
+      "path": "assets/minecraft/textures/blocks/tnt_top.png",
+      "grid": [
+        "RRRRRRRR",
+        "RWWWWWWR",
+        "RWDDDDWR",
+        "RWDWWDWR",
+        "RWDWWDWR",
+        "RWDDDDWR",
+        "RWWWWWWR",
+        "RRRRRRRR"
+      ],
+      "palette": {
+        "R": "#D84848",
+        "W": "#E9E8DD",
+        "D": "#30343B"
+      },
+      "dimensions": [
+        8,
+        8
+      ],
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "tnt_side",
+      "path": "assets/minecraft/textures/blocks/tnt_side.png",
+      "grid": [
+        "RRRRRRRR",
+        "RRRRRRRR",
+        "WWWWWWWW",
+        "WDDDDDDW",
+        "WDDDDDDW",
+        "WWWWWWWW",
+        "RRRRRRRR",
+        "RRRRRRRR"
+      ],
+      "palette": {
+        "R": "#D84848",
+        "W": "#E9E8DD",
+        "D": "#30343B"
+      },
+      "dimensions": [
+        8,
+        8
+      ],
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "tnt_bottom",
+      "path": "assets/minecraft/textures/blocks/tnt_bottom.png",
+      "grid": [
+        "RRRRRRRR",
+        "RDRDRDRR",
+        "RRRRRRRR",
+        "RDRDRDRR",
+        "RRRRRRRR",
+        "RDRDRDRR",
+        "RRRRRRRR",
+        "RRRRRRRR"
+      ],
+      "palette": {
+        "R": "#B83A42",
+        "D": "#8B2933"
+      },
+      "dimensions": [
+        8,
+        8
+      ],
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    }
+  ]
+}
