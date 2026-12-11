@@ -1,0 +1,1400 @@
+{
+  "schema_version": 1,
+  "grid": [
+    8,
+    8
+  ],
+  "concepts": {
+    "swords": [
+      {
+        "name": "short_sword",
+        "grid": [
+          ".....D..",
+          "....DB..",
+          "...DDB..",
+          "..DDB...",
+          ".DDB....",
+          "..G.....",
+          ".GGG....",
+          "..G....."
+        ],
+        "palette": {
+          "D": "#22D3EE",
+          "B": "#0891B2",
+          "G": "#46505E"
+        },
+        "material": "diamond",
+        "notes": "Compact blade and handle; simplest silhouette.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "angular_sword",
+        "grid": [
+          "......D.",
+          ".....DDH",
+          "....DDB.",
+          "...DDB..",
+          "..DDB...",
+          ".DDB....",
+          "..G.....",
+          ".GGG...."
+        ],
+        "palette": {
+          "D": "#22D3EE",
+          "H": "#CFFAFE",
+          "B": "#155E75",
+          "G": "#46505E"
+        },
+        "material": "diamond",
+        "notes": "Sharper tip and a single glint for crisp combat read.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "faceted_sword",
+        "grid": [
+          ".....HD.",
+          "....HDB.",
+          "...DDBB.",
+          "..DDB...",
+          ".DDB....",
+          "..G.....",
+          ".GGG....",
+          "..G....."
+        ],
+        "palette": {
+          "D": "#67E8F9",
+          "H": "#CFFAFE",
+          "B": "#155E75",
+          "G": "#303844"
+        },
+        "material": "diamond",
+        "notes": "Layered facet contrast; richer but risks excess detail.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      }
+    ],
+    "wool": [
+      {
+        "name": "red_clean",
+        "grid": [
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB"
+        ],
+        "palette": {
+          "B": "#D84848"
+        },
+        "material": "fabric",
+        "notes": "Quiet solid surface; best large-field calm.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "red_woven",
+        "grid": [
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB"
+        ],
+        "palette": {
+          "B": "#D84848",
+          "W": "#A32E39"
+        },
+        "material": "fabric",
+        "notes": "Distinct 1px weave; may become busy on bridges.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "red_border",
+        "grid": [
+          "SSSSSSSS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SSSSSSSS"
+        ],
+        "palette": {
+          "S": "#A32E39",
+          "B": "#D84848"
+        },
+        "material": "fabric",
+        "notes": "Framed tile edge; readable, but grid can dominate.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "blue_clean",
+        "grid": [
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB"
+        ],
+        "palette": {
+          "B": "#456FD0"
+        },
+        "material": "fabric",
+        "notes": "Quiet solid surface; best large-field calm.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "blue_woven",
+        "grid": [
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB"
+        ],
+        "palette": {
+          "B": "#456FD0",
+          "W": "#304E9D"
+        },
+        "material": "fabric",
+        "notes": "Distinct 1px weave; may become busy on bridges.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "blue_border",
+        "grid": [
+          "SSSSSSSS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SSSSSSSS"
+        ],
+        "palette": {
+          "S": "#304E9D",
+          "B": "#456FD0"
+        },
+        "material": "fabric",
+        "notes": "Framed tile edge; readable, but grid can dominate.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "white_clean",
+        "grid": [
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB"
+        ],
+        "palette": {
+          "B": "#E9E8DD"
+        },
+        "material": "fabric",
+        "notes": "Quiet solid surface; best large-field calm.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "white_woven",
+        "grid": [
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB"
+        ],
+        "palette": {
+          "B": "#E9E8DD",
+          "W": "#C6C8C4"
+        },
+        "material": "fabric",
+        "notes": "Distinct 1px weave; may become busy on bridges.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "white_border",
+        "grid": [
+          "SSSSSSSS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SSSSSSSS"
+        ],
+        "palette": {
+          "S": "#C6C8C4",
+          "B": "#E9E8DD"
+        },
+        "material": "fabric",
+        "notes": "Framed tile edge; readable, but grid can dominate.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "green_clean",
+        "grid": [
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB"
+        ],
+        "palette": {
+          "B": "#4C9A55"
+        },
+        "material": "fabric",
+        "notes": "Quiet solid surface; best large-field calm.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "green_woven",
+        "grid": [
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB"
+        ],
+        "palette": {
+          "B": "#4C9A55",
+          "W": "#337541"
+        },
+        "material": "fabric",
+        "notes": "Distinct 1px weave; may become busy on bridges.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "green_border",
+        "grid": [
+          "SSSSSSSS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SSSSSSSS"
+        ],
+        "palette": {
+          "S": "#337541",
+          "B": "#4C9A55"
+        },
+        "material": "fabric",
+        "notes": "Framed tile edge; readable, but grid can dominate.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "orange_clean",
+        "grid": [
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB"
+        ],
+        "palette": {
+          "B": "#E98435"
+        },
+        "material": "fabric",
+        "notes": "orange team-color clean wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "orange_woven",
+        "grid": [
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB"
+        ],
+        "palette": {
+          "B": "#E98435",
+          "W": "#B85B2B"
+        },
+        "material": "fabric",
+        "notes": "orange team-color woven wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "orange_border",
+        "grid": [
+          "SSSSSSSS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SSSSSSSS"
+        ],
+        "palette": {
+          "S": "#B85B2B",
+          "B": "#E98435"
+        },
+        "material": "fabric",
+        "notes": "orange team-color border wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "magenta_clean",
+        "grid": [
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB"
+        ],
+        "palette": {
+          "B": "#C85C9D"
+        },
+        "material": "fabric",
+        "notes": "magenta team-color clean wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "magenta_woven",
+        "grid": [
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB"
+        ],
+        "palette": {
+          "B": "#C85C9D",
+          "W": "#913E78"
+        },
+        "material": "fabric",
+        "notes": "magenta team-color woven wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "magenta_border",
+        "grid": [
+          "SSSSSSSS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SSSSSSSS"
+        ],
+        "palette": {
+          "S": "#913E78",
+          "B": "#C85C9D"
+        },
+        "material": "fabric",
+        "notes": "magenta team-color border wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "light_blue_clean",
+        "grid": [
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB"
+        ],
+        "palette": {
+          "B": "#69B8CE"
+        },
+        "material": "fabric",
+        "notes": "light_blue team-color clean wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "light_blue_woven",
+        "grid": [
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB"
+        ],
+        "palette": {
+          "B": "#69B8CE",
+          "W": "#438AA6"
+        },
+        "material": "fabric",
+        "notes": "light_blue team-color woven wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "light_blue_border",
+        "grid": [
+          "SSSSSSSS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SSSSSSSS"
+        ],
+        "palette": {
+          "S": "#438AA6",
+          "B": "#69B8CE"
+        },
+        "material": "fabric",
+        "notes": "light_blue team-color border wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "yellow_clean",
+        "grid": [
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB"
+        ],
+        "palette": {
+          "B": "#E9C94B"
+        },
+        "material": "fabric",
+        "notes": "yellow team-color clean wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "yellow_woven",
+        "grid": [
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB"
+        ],
+        "palette": {
+          "B": "#E9C94B",
+          "W": "#B7992D"
+        },
+        "material": "fabric",
+        "notes": "yellow team-color woven wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "yellow_border",
+        "grid": [
+          "SSSSSSSS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SSSSSSSS"
+        ],
+        "palette": {
+          "S": "#B7992D",
+          "B": "#E9C94B"
+        },
+        "material": "fabric",
+        "notes": "yellow team-color border wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "lime_clean",
+        "grid": [
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB"
+        ],
+        "palette": {
+          "B": "#83C84B"
+        },
+        "material": "fabric",
+        "notes": "lime team-color clean wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "lime_woven",
+        "grid": [
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB"
+        ],
+        "palette": {
+          "B": "#83C84B",
+          "W": "#57963A"
+        },
+        "material": "fabric",
+        "notes": "lime team-color woven wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "lime_border",
+        "grid": [
+          "SSSSSSSS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SSSSSSSS"
+        ],
+        "palette": {
+          "S": "#57963A",
+          "B": "#83C84B"
+        },
+        "material": "fabric",
+        "notes": "lime team-color border wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "pink_clean",
+        "grid": [
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB"
+        ],
+        "palette": {
+          "B": "#E895AA"
+        },
+        "material": "fabric",
+        "notes": "pink team-color clean wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "pink_woven",
+        "grid": [
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB"
+        ],
+        "palette": {
+          "B": "#E895AA",
+          "W": "#BC657E"
+        },
+        "material": "fabric",
+        "notes": "pink team-color woven wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "pink_border",
+        "grid": [
+          "SSSSSSSS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SSSSSSSS"
+        ],
+        "palette": {
+          "S": "#BC657E",
+          "B": "#E895AA"
+        },
+        "material": "fabric",
+        "notes": "pink team-color border wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "gray_clean",
+        "grid": [
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB"
+        ],
+        "palette": {
+          "B": "#707781"
+        },
+        "material": "fabric",
+        "notes": "gray team-color clean wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "gray_woven",
+        "grid": [
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB"
+        ],
+        "palette": {
+          "B": "#707781",
+          "W": "#515862"
+        },
+        "material": "fabric",
+        "notes": "gray team-color woven wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "gray_border",
+        "grid": [
+          "SSSSSSSS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SSSSSSSS"
+        ],
+        "palette": {
+          "S": "#515862",
+          "B": "#707781"
+        },
+        "material": "fabric",
+        "notes": "gray team-color border wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "silver_clean",
+        "grid": [
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB"
+        ],
+        "palette": {
+          "B": "#AEB4B9"
+        },
+        "material": "fabric",
+        "notes": "silver team-color clean wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "silver_woven",
+        "grid": [
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB"
+        ],
+        "palette": {
+          "B": "#AEB4B9",
+          "W": "#818991"
+        },
+        "material": "fabric",
+        "notes": "silver team-color woven wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "silver_border",
+        "grid": [
+          "SSSSSSSS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SSSSSSSS"
+        ],
+        "palette": {
+          "S": "#818991",
+          "B": "#AEB4B9"
+        },
+        "material": "fabric",
+        "notes": "silver team-color border wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "cyan_clean",
+        "grid": [
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB"
+        ],
+        "palette": {
+          "B": "#3EABB0"
+        },
+        "material": "fabric",
+        "notes": "cyan team-color clean wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "cyan_woven",
+        "grid": [
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB"
+        ],
+        "palette": {
+          "B": "#3EABB0",
+          "W": "#287B83"
+        },
+        "material": "fabric",
+        "notes": "cyan team-color woven wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "cyan_border",
+        "grid": [
+          "SSSSSSSS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SSSSSSSS"
+        ],
+        "palette": {
+          "S": "#287B83",
+          "B": "#3EABB0"
+        },
+        "material": "fabric",
+        "notes": "cyan team-color border wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "purple_clean",
+        "grid": [
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB"
+        ],
+        "palette": {
+          "B": "#8058B4"
+        },
+        "material": "fabric",
+        "notes": "purple team-color clean wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "purple_woven",
+        "grid": [
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB"
+        ],
+        "palette": {
+          "B": "#8058B4",
+          "W": "#5C3A8A"
+        },
+        "material": "fabric",
+        "notes": "purple team-color woven wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "purple_border",
+        "grid": [
+          "SSSSSSSS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SSSSSSSS"
+        ],
+        "palette": {
+          "S": "#5C3A8A",
+          "B": "#8058B4"
+        },
+        "material": "fabric",
+        "notes": "purple team-color border wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "brown_clean",
+        "grid": [
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB"
+        ],
+        "palette": {
+          "B": "#8C5D3B"
+        },
+        "material": "fabric",
+        "notes": "brown team-color clean wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "brown_woven",
+        "grid": [
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB"
+        ],
+        "palette": {
+          "B": "#8C5D3B",
+          "W": "#62402D"
+        },
+        "material": "fabric",
+        "notes": "brown team-color woven wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "brown_border",
+        "grid": [
+          "SSSSSSSS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SSSSSSSS"
+        ],
+        "palette": {
+          "S": "#62402D",
+          "B": "#8C5D3B"
+        },
+        "material": "fabric",
+        "notes": "brown team-color border wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "black_clean",
+        "grid": [
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB",
+          "BBBBBBBB"
+        ],
+        "palette": {
+          "B": "#30343B"
+        },
+        "material": "fabric",
+        "notes": "black team-color clean wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "black_woven",
+        "grid": [
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB",
+          "BWBWBWBW",
+          "WBWBWBWB"
+        ],
+        "palette": {
+          "B": "#30343B",
+          "W": "#20242B"
+        },
+        "material": "fabric",
+        "notes": "black team-color woven wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "black_border",
+        "grid": [
+          "SSSSSSSS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SBBBBBBS",
+          "SSSSSSSS"
+        ],
+        "palette": {
+          "S": "#20242B",
+          "B": "#30343B"
+        },
+        "material": "fabric",
+        "notes": "black team-color border wool concept",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      }
+    ],
+    "resources": [
+      {
+        "name": "diamond",
+        "grid": [
+          "...D....",
+          "..DHD...",
+          ".DDBD...",
+          "..DB....",
+          "...B....",
+          "........",
+          "........",
+          "........"
+        ],
+        "palette": {
+          "D": "#22D3EE",
+          "H": "#CFFAFE",
+          "B": "#155E75"
+        },
+        "material": "gem",
+        "notes": "Cyan crystal with pale glint and cool shadow.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "emerald",
+        "grid": [
+          "...E....",
+          "..EHE...",
+          ".EEBE...",
+          "..EB....",
+          "...B....",
+          "........",
+          "........",
+          "........"
+        ],
+        "palette": {
+          "E": "#10B981",
+          "H": "#A7F3D0",
+          "B": "#064E3B"
+        },
+        "material": "gem",
+        "notes": "Green crystal with matching scale and distinct hue.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "iron_ingot",
+        "grid": [
+          "........",
+          ".IIIIII.",
+          "IILLLLII",
+          "IIBBBLII",
+          ".IIIIII.",
+          "........",
+          "........",
+          "........"
+        ],
+        "palette": {
+          "I": "#94A3B8",
+          "L": "#CBD5E1",
+          "B": "#475569"
+        },
+        "material": "metal",
+        "notes": "Cool flat bar with light top plane.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "gold_ingot",
+        "grid": [
+          "........",
+          ".GGGGGG.",
+          "GGLLLLGG",
+          "GGBBLLGG",
+          ".GGGGGG.",
+          "........",
+          "........",
+          "........"
+        ],
+        "palette": {
+          "G": "#EAB308",
+          "L": "#FEF08A",
+          "B": "#854D0E"
+        },
+        "material": "metal",
+        "notes": "Warm bar with pale surface and brown edge.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      }
+    ],
+    "end_stone": [
+      {
+        "name": "end_stone_1",
+        "grid": [
+          "AAAAAAAA",
+          "AAAAAAAA",
+          "AAAAAAAA",
+          "AAAAAAAA",
+          "AAAAAAAA",
+          "AAAAAAAA",
+          "AAAAAAAA",
+          "AAAAAAAA"
+        ],
+        "palette": {
+          "A": "#CBBE7C",
+          "B": "#E2D89B",
+          "C": "#756A3F"
+        },
+        "material": "stone",
+        "notes": "Calm plane with sparse purposeful facets, no random speckle.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "end_stone_2",
+        "grid": [
+          "AABAAAAA",
+          "AAAAABAA",
+          "AAAAAAAB",
+          "BAAAAAAA",
+          "AABAAAAA",
+          "AAAAAABA",
+          "AAAAAAAB",
+          "AAAAAAAB"
+        ],
+        "palette": {
+          "A": "#CBBE7C",
+          "B": "#E2D89B",
+          "C": "#756A3F"
+        },
+        "material": "stone",
+        "notes": "Calm plane with sparse purposeful facets, no random speckle.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "end_stone_3",
+        "grid": [
+          "AABCAAAA",
+          "AAAAABCA",
+          "AAAAAABC",
+          "BCAAAAAA",
+          "AABCAAAA",
+          "AAAABCBA",
+          "AAAAAABC",
+          "BCAAAAAA"
+        ],
+        "palette": {
+          "A": "#CBBE7C",
+          "B": "#E2D89B",
+          "C": "#756A3F"
+        },
+        "material": "stone",
+        "notes": "Calm plane with sparse purposeful facets, no random speckle.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      }
+    ],
+    "obsidian": [
+      {
+        "name": "obsidian_1",
+        "grid": [
+          "PPPPPPPP",
+          "PPCCPPPP",
+          "PPCCHPPP",
+          "PPCCPPPP",
+          "PPPCCPPP",
+          "PPPCPPPP",
+          "PPPPPPPP",
+          "PPPPPPPP"
+        ],
+        "palette": {
+          "P": "#302548",
+          "C": "#493A67",
+          "H": "#B49AD0"
+        },
+        "material": "stone",
+        "notes": "Deep plum with a restrained violet mineral glint.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "obsidian_2",
+        "grid": [
+          "PPPPPPPP",
+          "PPCCPPPP",
+          "PPCCHPPP",
+          "PPCCCPPP",
+          "PPCCPPPP",
+          "PPPCCPPP",
+          "PPPPPPPP",
+          "PPPPPPPP"
+        ],
+        "palette": {
+          "P": "#302548",
+          "C": "#493A67",
+          "H": "#B49AD0"
+        },
+        "material": "stone",
+        "notes": "Deep plum with a restrained violet mineral glint.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      },
+      {
+        "name": "obsidian_3",
+        "grid": [
+          "PPPPPPPP",
+          "PPCPPPPP",
+          "PPCCPPPP",
+          "PPCCHPPP",
+          "PPCCPPPP",
+          "PPCPPPPP",
+          "PPPPPPPP",
+          "PPPPPPPP"
+        ],
+        "palette": {
+          "P": "#302548",
+          "C": "#493A67",
+          "H": "#B49AD0"
+        },
+        "material": "stone",
+        "notes": "Deep plum with a restrained violet mineral glint.",
+        "status": "Concept",
+        "validation_status": "Matrix validated",
+        "owner_approved": false
+      }
+    ]
+  },
+  "icon_concepts": [
+    {
+      "name": "sword_wool",
+      "description": "Diagonal cyan sword crossing an orange wool tile",
+      "geometry": "sword over one tile",
+      "palette": [
+        "#22D3EE",
+        "#E98435",
+        "#171B22"
+      ],
+      "status": "Concept",
+      "owner_approved": false
+    },
+    {
+      "name": "bed_emblem",
+      "description": "Small red bed with cyan PvP star",
+      "geometry": "bed and compact star",
+      "palette": [
+        "#D84848",
+        "#F1F5F9",
+        "#22D3EE",
+        "#171B22"
+      ],
+      "status": "Concept",
+      "owner_approved": false
+    },
+    {
+      "name": "geometric_rs",
+      "description": "Geometric RS emblem with cyan signal notch",
+      "geometry": "bold monogram in framed badge",
+      "palette": [
+        "#22D3EE",
+        "#F1F5F9",
+        "#171B22",
+        "#303844"
+      ],
+      "status": "Concept",
+      "owner_approved": false
+    }
+  ]
+}

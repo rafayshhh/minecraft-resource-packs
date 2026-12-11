@@ -10,33 +10,52 @@
   "assets": [
     {
       "path": "assets/minecraft/textures/blocks/wool_colored_white.png",
-      "type": "block",
+      "id": "wool_white",
+      "category": "block",
       "dimensions": [
         8,
         8
       ],
-      "status": "sample",
-      "source": "original generated pixel art"
+      "source_definition": "existing initial generated texture; no editable matrix yet",
+      "status": "Concept",
+      "validation_status": "Validated",
+      "review_notes": "Initial draft retained as active sample pending owner review and editable-source replacement.",
+      "known_limitations": "Not an approved final wool texture.",
+      "source": "original project artwork"
     },
     {
       "path": "assets/minecraft/textures/blocks/planks_oak.png",
-      "type": "block",
+      "id": "oak_planks",
+      "category": "block",
       "dimensions": [
         8,
         8
       ],
-      "status": "sample",
-      "source": "original generated pixel art"
+      "source_definition": "existing initial generated texture; no editable matrix yet",
+      "status": "Concept",
+      "validation_status": "Validated",
+      "review_notes": "Initial draft retained pending later material-specific art pass.",
+      "known_limitations": "Not an approved final wood texture.",
+      "source": "original project artwork"
     },
     {
       "path": "assets/minecraft/textures/items/diamond_sword.png",
-      "type": "item",
+      "id": "diamond_sword",
+      "category": "item",
       "dimensions": [
         16,
         16
       ],
-      "status": "sample",
-      "source": "original generated pixel art"
+      "source_definition": "existing initial generated sprite; phase concepts are editable in Source/design-specs/8x8/concepts/concepts.json",
+      "status": "Concept",
+      "validation_status": "Validated",
+      "review_notes": "Existing active sample is 16x16, consistent with vanilla item canvas. Three 8x8 conceptual blade matrices are proposals only.",
+      "known_limitations": "Conceptual 8x8 diagrams require composition on a 16x16 item canvas for actual pack texture.",
+      "source": "original project artwork"
     }
-  ]
+  ],
+  "art_direction_status": "provisional; owner review requested",
+  "palette_source": "Source/palettes/rafayshhh_8x8_master.json",
+  "concept_source": "Source/design-specs/8x8/concepts/concepts.json",
+  "minecraft_reference": "Source/design-specs/8x8/minecraft-1.8.9-asset-reference.json"
 }

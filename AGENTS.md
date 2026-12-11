@@ -7,3 +7,5 @@
 - Keep artwork original, deterministic, native-resolution, and visually reviewed; do not claim in-game or performance verification without evidence.
 - Run `python -m pytest`, `python -m Tools.validate --all`, and `python -m Tools.build --all` after relevant changes.
 - Treat generated files in `Builds/` and `Gallery/previews/` as reproducible outputs.
+
+- For RafayShhh 8x8 art, follow `Documentation/8x8-pixel-art-guidelines.md`; keep matrices in `Source/design-specs/8x8/concepts/` and colors in `Source/palettes/rafayshhh_8x8_master.json`. Render review boards with `python -m Tools.artwork_concepts`. Concept status is not approval.

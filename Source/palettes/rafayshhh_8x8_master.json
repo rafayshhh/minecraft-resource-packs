@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "name": "RafayShhh 8x8 Bedwars master palette",
+  "status": "provisional for owner review",
+  "interface": {
+    "ink": "#171B22",
+    "surface": "#222832",
+    "surface_raised": "#303844",
+    "border": "#46505E",
+    "text_muted": "#A8B2C1",
+    "text_primary": "#F1F5F9"
+  },
+  "diamond": {
+    "deep": "#155E75",
+    "shadow": "#0891B2",
+    "base": "#22D3EE",
+    "highlight": "#67E8F9",
+    "glint": "#CFFAFE"
+  },
+  "emerald": {
+    "deep": "#064E3B",
+    "shadow": "#047857",
+    "base": "#10B981",
+    "highlight": "#34D399",
+    "glint": "#A7F3D0"
+  },
+  "gold": {
+    "deep": "#854D0E",
+    "shadow": "#CA8A04",
+    "base": "#EAB308",
+    "highlight": "#FACC15",
+    "glint": "#FEF08A"
+  },
+  "iron": {
+    "deep": "#475569",
+    "shadow": "#64748B",
+    "base": "#94A3B8",
+    "highlight": "#CBD5E1",
+    "glint": "#F1F5F9"
+  },
+  "wood": {
+    "deep": "#58351F",
+    "shadow": "#80502E",
+    "base": "#A86D3B",
+    "highlight": "#C99559",
+    "glint": "#E2BD7D"
+  },
+  "stone": {
+    "deep": "#353A43",
+    "shadow": "#555D68",
+    "base": "#737D89",
+    "highlight": "#A1AAB4",
+    "glint": "#CBD1D8"
+  },
+  "obsidian": {
+    "deep": "#191526",
+    "shadow": "#302548",
+    "base": "#493A67",
+    "highlight": "#735B91",
+    "glint": "#B49AD0"
+  },
+  "end_stone": {
+    "deep": "#756A3F",
+    "shadow": "#A89A61",
+    "base": "#CBBE7C",
+    "highlight": "#E2D89B",
+    "glint": "#F3EDC0"
+  },
+  "dirt": {
+    "deep": "#50351F",
+    "shadow": "#724B2A",
+    "base": "#8E6138",
+    "highlight": "#AD8050",
+    "glint": "#C7A06E"
+  },
+  "grass": {
+    "deep": "#286044",
+    "shadow": "#3D8053",
+    "base": "#5F9A58",
+    "highlight": "#89B86A",
+    "glint": "#B8D48C"
+  },
+  "leather": {
+    "deep": "#482A20",
+    "shadow": "#70402D",
+    "base": "#925638",
+    "highlight": "#B9754B",
+    "glint": "#D8A171"
+  },
+  "glass": {
+    "deep": "#325366",
+    "shadow": "#4A8295",
+    "base": "#73B4C2",
+    "highlight": "#B2E1E5",
+    "glint": "#E7FFFF"
+  },
+  "fire": {
+    "deep": "#8A241E",
+    "shadow": "#CF4B1F",
+    "base": "#F28A24",
+    "highlight": "#FFD24A",
+    "glint": "#FFF0A6"
+  },
+  "food": {
+    "deep": "#713C25",
+    "shadow": "#A9572E",
+    "base": "#D9863B",
+    "highlight": "#E8B65A",
+    "glint": "#F4DEA1"
+  },
+  "potion": {
+    "deep": "#35235F",
+    "shadow": "#5D3C99",
+    "base": "#8B62C8",
+    "highlight": "#B69AE8",
+    "glint": "#E8DDFF"
+  },
+  "wool": {
+    "white": {
+      "legacy_texture_id": "wool_colored_white",
+      "base": "#E9E8DD",
+      "shadow": "#C6C8C4"
+    },
+    "orange": {
+      "legacy_texture_id": "wool_colored_orange",
+      "base": "#E98435",
+      "shadow": "#B85B2B"
+    },
+    "magenta": {
+      "legacy_texture_id": "wool_colored_magenta",
+      "base": "#C85C9D",
+      "shadow": "#913E78"
+    },
+    "light_blue": {
+      "legacy_texture_id": "wool_colored_light_blue",
+      "base": "#69B8CE",
+      "shadow": "#438AA6"
+    },
+    "yellow": {
+      "legacy_texture_id": "wool_colored_yellow",
+      "base": "#E9C94B",
+      "shadow": "#B7992D"
+    },
+    "lime": {
+      "legacy_texture_id": "wool_colored_lime",
+      "base": "#83C84B",
+      "shadow": "#57963A"
+    },
+    "pink": {
+      "legacy_texture_id": "wool_colored_pink",
+      "base": "#E895AA",
+      "shadow": "#BC657E"
+    },
+    "gray": {
+      "legacy_texture_id": "wool_colored_gray",
+      "base": "#707781",
+      "shadow": "#515862"
+    },
+    "silver": {
+      "legacy_texture_id": "wool_colored_silver",
+      "base": "#AEB4B9",
+      "shadow": "#818991"
+    },
+    "cyan": {
+      "legacy_texture_id": "wool_colored_cyan",
+      "base": "#3EABB0",
+      "shadow": "#287B83"
+    },
+    "purple": {
+      "legacy_texture_id": "wool_colored_purple",
+      "base": "#8058B4",
+      "shadow": "#5C3A8A"
+    },
+    "blue": {
+      "legacy_texture_id": "wool_colored_blue",
+      "base": "#456FD0",
+      "shadow": "#304E9D"
+    },
+    "brown": {
+      "legacy_texture_id": "wool_colored_brown",
+      "base": "#8C5D3B",
+      "shadow": "#62402D"
+    },
+    "green": {
+      "legacy_texture_id": "wool_colored_green",
+      "base": "#4C9A55",
+      "shadow": "#337541"
+    },
+    "red": {
+      "legacy_texture_id": "wool_colored_red",
+      "base": "#D84848",
+      "shadow": "#A32E39"
+    },
+    "black": {
+      "legacy_texture_id": "wool_colored_black",
+      "base": "#30343B",
+      "shadow": "#20242B"
+    }
+  }
+}

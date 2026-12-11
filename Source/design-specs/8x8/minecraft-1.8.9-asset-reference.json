@@ -1,0 +1,866 @@
+{
+  "schema_version": 1,
+  "minecraft_version": "1.8.9",
+  "pack_format": 1,
+  "reference_method": "Read-only inspection of local .minecraft/versions/1.8.9/1.8.9.jar; no game assets copied.",
+  "assets": [
+    {
+      "id": "diamond_sword",
+      "expected_path": "assets/minecraft/textures/items/diamond_sword.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "wooden_sword",
+      "expected_path": "assets/minecraft/textures/items/wooden_sword.png",
+      "category": "item",
+      "original_dimensions": null,
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
+      "verification_source": "not found under proposed path in local 1.8.9 JAR",
+      "verified": false,
+      "requires_optifine": false
+    },
+    {
+      "id": "stone_sword",
+      "expected_path": "assets/minecraft/textures/items/stone_sword.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "iron_sword",
+      "expected_path": "assets/minecraft/textures/items/iron_sword.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "golden_sword",
+      "expected_path": "assets/minecraft/textures/items/golden_sword.png",
+      "category": "item",
+      "original_dimensions": null,
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
+      "verification_source": "not found under proposed path in local 1.8.9 JAR",
+      "verified": false,
+      "requires_optifine": false
+    },
+    {
+      "id": "diamond",
+      "expected_path": "assets/minecraft/textures/items/diamond.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "emerald",
+      "expected_path": "assets/minecraft/textures/items/emerald.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "iron_ingot",
+      "expected_path": "assets/minecraft/textures/items/iron_ingot.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "gold_ingot",
+      "expected_path": "assets/minecraft/textures/items/gold_ingot.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "apple",
+      "expected_path": "assets/minecraft/textures/items/apple.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "golden_apple",
+      "expected_path": "assets/minecraft/textures/items/golden_apple.png",
+      "category": "item",
+      "original_dimensions": null,
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
+      "verification_source": "not found under proposed path in local 1.8.9 JAR",
+      "verified": false,
+      "requires_optifine": false
+    },
+    {
+      "id": "ender_pearl",
+      "expected_path": "assets/minecraft/textures/items/ender_pearl.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "fire_charge",
+      "expected_path": "assets/minecraft/textures/items/fire_charge.png",
+      "category": "item",
+      "original_dimensions": null,
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
+      "verification_source": "not found under proposed path in local 1.8.9 JAR",
+      "verified": false,
+      "requires_optifine": false
+    },
+    {
+      "id": "golden_carrot",
+      "expected_path": "assets/minecraft/textures/items/golden_carrot.png",
+      "category": "item",
+      "original_dimensions": null,
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
+      "verification_source": "not found under proposed path in local 1.8.9 JAR",
+      "verified": false,
+      "requires_optifine": false
+    },
+    {
+      "id": "potion",
+      "expected_path": "assets/minecraft/textures/items/potion.png",
+      "category": "item",
+      "original_dimensions": null,
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
+      "verification_source": "not found under proposed path in local 1.8.9 JAR",
+      "verified": false,
+      "requires_optifine": false
+    },
+    {
+      "id": "wool_colored_white",
+      "expected_path": "assets/minecraft/textures/blocks/wool_colored_white.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "wool_colored_orange",
+      "expected_path": "assets/minecraft/textures/blocks/wool_colored_orange.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "wool_colored_magenta",
+      "expected_path": "assets/minecraft/textures/blocks/wool_colored_magenta.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "wool_colored_light_blue",
+      "expected_path": "assets/minecraft/textures/blocks/wool_colored_light_blue.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "wool_colored_yellow",
+      "expected_path": "assets/minecraft/textures/blocks/wool_colored_yellow.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "wool_colored_lime",
+      "expected_path": "assets/minecraft/textures/blocks/wool_colored_lime.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "wool_colored_pink",
+      "expected_path": "assets/minecraft/textures/blocks/wool_colored_pink.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "wool_colored_gray",
+      "expected_path": "assets/minecraft/textures/blocks/wool_colored_gray.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "wool_colored_silver",
+      "expected_path": "assets/minecraft/textures/blocks/wool_colored_silver.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "wool_colored_cyan",
+      "expected_path": "assets/minecraft/textures/blocks/wool_colored_cyan.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "wool_colored_purple",
+      "expected_path": "assets/minecraft/textures/blocks/wool_colored_purple.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "wool_colored_blue",
+      "expected_path": "assets/minecraft/textures/blocks/wool_colored_blue.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "wool_colored_brown",
+      "expected_path": "assets/minecraft/textures/blocks/wool_colored_brown.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "wool_colored_green",
+      "expected_path": "assets/minecraft/textures/blocks/wool_colored_green.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "wool_colored_red",
+      "expected_path": "assets/minecraft/textures/blocks/wool_colored_red.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "wool_colored_black",
+      "expected_path": "assets/minecraft/textures/blocks/wool_colored_black.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "end_stone",
+      "expected_path": "assets/minecraft/textures/blocks/end_stone.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "obsidian",
+      "expected_path": "assets/minecraft/textures/blocks/obsidian.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "planks_oak",
+      "expected_path": "assets/minecraft/textures/blocks/planks_oak.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "stone",
+      "expected_path": "assets/minecraft/textures/blocks/stone.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "bedrock",
+      "expected_path": "assets/minecraft/textures/blocks/bedrock.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": null,
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Special/legacy block texture; retain verified layout and dimensions.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "glass",
+      "expected_path": "assets/minecraft/textures/blocks/glass.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Single block tile; test repeated surfaces.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "fire_layer_0",
+      "expected_path": "assets/minecraft/textures/blocks/fire_layer_0.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        512
+      ],
+      "proposed_target_dimensions": null,
+      "animation_requirements": "mcmeta required",
+      "rendering_considerations": "Special/legacy block texture; retain verified layout and dimensions.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "bed_feet_end",
+      "expected_path": "assets/minecraft/textures/blocks/bed_feet_end.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": null,
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Special/legacy block texture; retain verified layout and dimensions.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "bed_feet_side",
+      "expected_path": "assets/minecraft/textures/blocks/bed_feet_side.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": null,
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Special/legacy block texture; retain verified layout and dimensions.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "bed_feet_top",
+      "expected_path": "assets/minecraft/textures/blocks/bed_feet_top.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": null,
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Special/legacy block texture; retain verified layout and dimensions.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "bed_head_end",
+      "expected_path": "assets/minecraft/textures/blocks/bed_head_end.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": null,
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Special/legacy block texture; retain verified layout and dimensions.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "bed_head_side",
+      "expected_path": "assets/minecraft/textures/blocks/bed_head_side.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": null,
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Special/legacy block texture; retain verified layout and dimensions.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "bed_head_top",
+      "expected_path": "assets/minecraft/textures/blocks/bed_head_top.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": null,
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Special/legacy block texture; retain verified layout and dimensions.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "widgets",
+      "expected_path": "assets/minecraft/textures/gui/widgets.png",
+      "category": "specialized",
+      "original_dimensions": [
+        256,
+        256
+      ],
+      "proposed_target_dimensions": [
+        256,
+        256
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "GUI atlas; UV regions are fixed, do not resize globally.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "icons",
+      "expected_path": "assets/minecraft/textures/gui/icons.png",
+      "category": "specialized",
+      "original_dimensions": [
+        256,
+        256
+      ],
+      "proposed_target_dimensions": [
+        256,
+        256
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "HUD atlas; fixed UV regions.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "particles",
+      "expected_path": "assets/minecraft/textures/particle/particles.png",
+      "category": "specialized",
+      "original_dimensions": [
+        128,
+        128
+      ],
+      "proposed_target_dimensions": [
+        128,
+        128
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Particle atlas; preserve sprite cells.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "fire_layer_0",
+      "expected_path": "assets/minecraft/textures/blocks/fire_layer_0.png",
+      "category": "specialized",
+      "original_dimensions": [
+        16,
+        512
+      ],
+      "proposed_target_dimensions": [
+        16,
+        512
+      ],
+      "animation_requirements": "mcmeta required",
+      "rendering_considerations": "Animated fire strip; animation frame slicing required.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "diamond_layer_1",
+      "expected_path": "assets/minecraft/textures/models/armor/diamond_layer_1.png",
+      "category": "specialized",
+      "original_dimensions": [
+        64,
+        32
+      ],
+      "proposed_target_dimensions": [
+        64,
+        32
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Armor UV atlas; maintain mapping dimensions.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "bed_feet_top",
+      "expected_path": "assets/minecraft/textures/blocks/bed_feet_top.png",
+      "category": "specialized",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        64,
+        64
+      ],
+      "animation_requirements": "none identified in local 1.8.9 JAR",
+      "rendering_considerations": "Model-face texture in a shared bed sheet layout.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "verified": true,
+      "requires_optifine": false
+    }
+  ]
+}
