@@ -9,3 +9,5 @@
 - Treat generated files in `Builds/` and `Gallery/previews/` as reproducible outputs.
 
 - For RafayShhh 8x8 art, follow `Documentation/8x8-pixel-art-guidelines.md`; keep matrices in `Source/design-specs/8x8/concepts/` and colors in `Source/palettes/rafayshhh_8x8_master.json`. Render review boards with `python -m Tools.artwork_concepts`. Concept status is not approval.
+
+- Prioritize quality over asset count. Batch relevant reads, inspect native, enlarged and tiled artwork, and retain editable production matrices. Check parity before regenerating assets. Keep unrelated editions intact. Review the diff, validate, commit and push completed milestones when requested.

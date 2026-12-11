@@ -6,18 +6,19 @@
       "id": "end_stone",
       "path": "assets/minecraft/textures/blocks/end_stone.png",
       "grid": [
+        "BBBAAABB",
+        "ABSSAAAA",
+        "AASAAAAA",
+        "AAAAAABB",
+        "BBAAABBS",
+        "BSSAAASA",
         "AAAAAAAA",
-        "AAAAABAA",
-        "AAAAAAAA",
-        "AAAAAAAA",
-        "AABAAAAA",
-        "AAAAAAAA",
-        "AAAAAAAA",
-        "AAAAAAAA"
+        "AAABBBAA"
       ],
       "palette": {
-        "A": "#CBBE7C",
-        "B": "#E2D89B"
+        "A": "#DBD497",
+        "B": "#E9E2AC",
+        "S": "#BDB881"
       },
       "dimensions": [
         8,
@@ -30,19 +31,19 @@
       "id": "obsidian",
       "path": "assets/minecraft/textures/blocks/obsidian.png",
       "grid": [
-        "PPPPPPPP",
-        "PPCPPPPP",
-        "PPCCPPPP",
-        "PPCCHPPP",
-        "PPCCPPPP",
-        "PPPCCPPP",
-        "PPPPPPPP",
-        "PPPPPPPP"
+        "CCPPPPCC",
+        "HCCPPCCP",
+        "PCPPPCPP",
+        "PPPHCCPP",
+        "PPPCCPPC",
+        "CPCCPPCC",
+        "CCPPPCCH",
+        "CPPPPCCP"
       ],
       "palette": {
-        "P": "#302548",
-        "C": "#493A67",
-        "H": "#B49AD0"
+        "P": "#302A40",
+        "C": "#423951",
+        "H": "#605473"
       },
       "dimensions": [
         8,
@@ -55,19 +56,20 @@
       "id": "planks_oak",
       "path": "assets/minecraft/textures/blocks/planks_oak.png",
       "grid": [
-        "BBBBBBBB",
-        "BBHBBBBB",
-        "BBBBBBBB",
-        "BBBBBBBB",
-        "BBBBBBBB",
-        "BBBBBHBB",
-        "BBBBBBBB",
-        "BBBBBBBB"
+        "HHHBJBBB",
+        "BBBBJHHB",
+        "BBBBJSBB",
+        "SSSSSSSS",
+        "BHJHHHHB",
+        "BBJBBBBB",
+        "SSJBBBBS",
+        "SSSSSSSS"
       ],
       "palette": {
-        "B": "#A86D3B",
-        "H": "#C99559",
-        "S": "#80502E"
+        "B": "#AF8050",
+        "H": "#C49961",
+        "J": "#825B39",
+        "S": "#967044"
       },
       "dimensions": [
         8,
@@ -80,18 +82,19 @@
       "id": "sandstone_normal",
       "path": "assets/minecraft/textures/blocks/sandstone_normal.png",
       "grid": [
+        "HHHAAAAH",
         "AAAAAAAA",
-        "AABAAAAA",
-        "AAAAAAAA",
-        "AAAAAAAB",
-        "AAAAAAAA",
-        "AAABAAAA",
-        "AAAAAAAA",
-        "AAAAAAAA"
+        "AABBBAAA",
+        "BBAAABBB",
+        "HHAAAAHH",
+        "AAAAHHAA",
+        "BBBBAABB",
+        "AAAABBAA"
       ],
       "palette": {
-        "A": "#D6C68B",
-        "B": "#BDAE77"
+        "A": "#D9C897",
+        "H": "#E6D7AC",
+        "B": "#C5B382"
       },
       "dimensions": [
         8,
@@ -104,18 +107,19 @@
       "id": "sandstone_top",
       "path": "assets/minecraft/textures/blocks/sandstone_top.png",
       "grid": [
+        "AAAHHHAA",
         "AAAAAAAA",
-        "AAAAAAAA",
-        "AABAAAAA",
-        "AAAAAAAA",
-        "AAAAAAAA",
+        "BBAAAAAA",
+        "AABBBAAA",
         "AAAAABAA",
-        "AAAAAAAA",
+        "HAAAAAHH",
+        "AAHHAAAA",
         "AAAAAAAA"
       ],
       "palette": {
-        "A": "#E1D5A1",
-        "B": "#C5B783"
+        "A": "#DFD0A2",
+        "H": "#E9DCB5",
+        "B": "#D2C293"
       },
       "dimensions": [
         8,
@@ -128,18 +132,19 @@
       "id": "sandstone_bottom",
       "path": "assets/minecraft/textures/blocks/sandstone_bottom.png",
       "grid": [
-        "AAAAAAAA",
-        "AAABAAAA",
-        "AAAAAAAA",
-        "AAAAABAA",
-        "AAAAAAAA",
-        "AABAAAAA",
-        "AAAAAAAA",
-        "AAAAAAAA"
+        "ABBAAAAA",
+        "AAABBAHH",
+        "AAAAABBA",
+        "BBBAAAAA",
+        "AABBBAAA",
+        "AAAAAABB",
+        "AAHHHAAA",
+        "AAAABBBA"
       ],
       "palette": {
-        "A": "#C7B781",
-        "B": "#AE9F6E"
+        "A": "#D0BE90",
+        "H": "#DDCEA2",
+        "B": "#BDAC80"
       },
       "dimensions": [
         8,
@@ -152,18 +157,18 @@
       "id": "glass",
       "path": "assets/minecraft/textures/blocks/glass.png",
       "grid": [
-        "CCCCCCCC",
-        "C......C",
-        "C.H....C",
-        "C..H...C",
-        "C...H..C",
-        "C....H.C",
-        "C......C",
+        "HHHHHHHC",
+        "H...H..C",
+        "H..H...C",
+        "H......C",
+        "H......C",
+        "H.H....C",
+        "HH.....C",
         "CCCCCCCC"
       ],
       "palette": {
-        "C": "#73B4C2",
-        "H": "#B2E1E5"
+        "H": "#9AC3C8",
+        "C": "#72989E"
       },
       "dimensions": [
         8,
@@ -176,17 +181,19 @@
       "id": "ladder",
       "path": "assets/minecraft/textures/blocks/ladder.png",
       "grid": [
-        "R......R",
-        "R......R",
-        "RRRRRRRR",
-        "R......R",
-        "R......R",
-        "RRRRRRRR",
-        "R......R",
-        "R......R"
+        "R......S",
+        "HHHHHHHR",
+        "RSSSSSSS",
+        "R......S",
+        "R......S",
+        "HHHHHHHR",
+        "RSSSSSSS",
+        "R......S"
       ],
       "palette": {
-        "R": "#A86D3B"
+        "R": "#AA7950",
+        "S": "#796044",
+        "H": "#CBA470"
       },
       "dimensions": [
         8,
@@ -199,19 +206,22 @@
       "id": "tnt_top",
       "path": "assets/minecraft/textures/blocks/tnt_top.png",
       "grid": [
-        "RRRRRRRR",
-        "RWWWWWWR",
-        "RWDDDDWR",
-        "RWDWWDWR",
-        "RWDWWDWR",
-        "RWDDDDWR",
-        "RWWWWWWR",
-        "RRRRRRRR"
+        "HHSDHHSD",
+        "HRRDHRRD",
+        "SRRDSRRD",
+        "DDDFFDDD",
+        "HHSFWHSD",
+        "HRRDHRRD",
+        "SRRDSRRD",
+        "DDDDDDDD"
       ],
       "palette": {
-        "R": "#D84848",
-        "W": "#E9E8DD",
-        "D": "#30343B"
+        "H": "#E46A55",
+        "R": "#C74C47",
+        "S": "#B13E41",
+        "D": "#98383F",
+        "F": "#55494B",
+        "W": "#D9C8A9"
       },
       "dimensions": [
         8,
@@ -224,19 +234,22 @@
       "id": "tnt_side",
       "path": "assets/minecraft/textures/blocks/tnt_side.png",
       "grid": [
-        "RRRRRRRR",
-        "RRRRRRRR",
+        "HRSRHRSR",
+        "HRSRHRSR",
         "WWWWWWWW",
-        "WDDDDDDW",
-        "WDDDDDDW",
-        "WWWWWWWW",
-        "RRRRRRRR",
-        "RRRRRRRR"
+        "WDDWWDDW",
+        "VVVVVVVV",
+        "HRSRHRSR",
+        "HRSRHRSR",
+        "RRSRRRSR"
       ],
       "palette": {
-        "R": "#D84848",
-        "W": "#E9E8DD",
-        "D": "#30343B"
+        "H": "#E46651",
+        "R": "#CA4944",
+        "S": "#963440",
+        "W": "#EAE3D3",
+        "V": "#C9C1B0",
+        "D": "#554D4C"
       },
       "dimensions": [
         8,
@@ -249,18 +262,20 @@
       "id": "tnt_bottom",
       "path": "assets/minecraft/textures/blocks/tnt_bottom.png",
       "grid": [
-        "RRRRRRRR",
-        "RDRDRDRR",
-        "RRRRRRRR",
-        "RDRDRDRR",
-        "RRRRRRRR",
-        "RDRDRDRR",
-        "RRRRRRRR",
-        "RRRRRRRR"
+        "HHSDHHSD",
+        "HRRDHRRD",
+        "SRRDSRRD",
+        "DDDDDDDD",
+        "HHSDHHSD",
+        "HRRDHRRD",
+        "SRRDSRRD",
+        "DDDDDDDD"
       ],
       "palette": {
-        "R": "#B83A42",
-        "D": "#8B2933"
+        "H": "#CE564A",
+        "R": "#B94442",
+        "S": "#A64040",
+        "D": "#94353C"
       },
       "dimensions": [
         8,

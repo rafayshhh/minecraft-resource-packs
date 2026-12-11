@@ -5,6 +5,16 @@ from PIL import Image
 from Tools.combat_assets import PACK,SOURCE,AssetSourceError,generate,load_source,expected_outputs
 from Tools.validate import PACKS,validate_pack
 ROOT=Path(__file__).resolve().parents[1]
+@pytest.fixture(autouse=True)
+def isolated_pack(tmp_path, monkeypatch):
+ from shutil import copytree
+ import sys
+ from Tools import combat_assets
+ sandbox = tmp_path / PACK.name
+ copytree(PACK, sandbox)
+ monkeypatch.setattr(combat_assets, "PACK", sandbox)
+ monkeypatch.setattr(sys.modules[__name__], "PACK", sandbox)
+
 def test_five_legacy_swords_resources_and_sixteen_wool_outputs():
  data=load_source(); out=expected_outputs(data)
  assert len(data["swords"])==5 and len(data["resources"])==4 and len(data["wool"])==16
@@ -13,7 +23,7 @@ def test_five_legacy_swords_resources_and_sixteen_wool_outputs():
  assert all(x["canvas"]==[8,8] for x in data["wool"])
  assert len(out)==25
 def test_generator_check_is_non_mutating_and_matches_sources():
- generate(); before={rel:(PACK/rel).read_bytes() for rel in expected_outputs(load_source())}; generate(check=True); after={rel:(PACK/rel).read_bytes() for rel in before}; assert before==after
+ generate(check=True); before={rel:(PACK/rel).read_bytes() for rel in expected_outputs(load_source())}; generate(check=True); after={rel:(PACK/rel).read_bytes() for rel in before}; assert before==after
 def test_outputs_are_deterministic():
  generate(); first={rel:(PACK/rel).read_bytes() for rel in expected_outputs(load_source())}; generate(); second={rel:(PACK/rel).read_bytes() for rel in first}; assert first==second
 def test_item_alpha_is_binary_and_wool_is_opaque():
@@ -33,7 +43,7 @@ def test_legacy_sword_paths_verified_by_reference():
 def test_bad_dimensions_symbol_and_output_path_rejected(tmp_path):
  source=json.loads(SOURCE.read_text()); source["swords"][0]["grid"][0]="bad"; path=tmp_path/"bad.json"; path.write_text(json.dumps(source))
  with pytest.raises(AssetSourceError,match="matrix dimensions"): load_source(path)
- source=json.loads(SOURCE.read_text()); source["swords"][0]["grid"][0]="......WX"; path.write_text(json.dumps(source))
+ source=json.loads(SOURCE.read_text()); source["swords"][0]["grid"][0]="X" + source["swords"][0]["grid"][0][1:]; path.write_text(json.dumps(source))
  with pytest.raises(AssetSourceError,match="undefined palette symbol"): load_source(path)
  source=json.loads(SOURCE.read_text()); source["swords"][0]["path"]="../../outside.png"; path.write_text(json.dumps(source))
  with pytest.raises(AssetSourceError,match="invalid or duplicate output path"): load_source(path)

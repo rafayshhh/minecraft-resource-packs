@@ -897,6 +897,132 @@
       "verification_source": "local Minecraft Java 1.8.9 JAR, direct read-only lookup",
       "verified": true,
       "requires_optifine": false
+    },
+    {
+      "id": "sandstone_normal",
+      "expected_path": "assets/minecraft/textures/blocks/sandstone_normal.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none",
+      "rendering_considerations": "Opaque repeating face.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR, direct read-only lookup",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "sandstone_top",
+      "expected_path": "assets/minecraft/textures/blocks/sandstone_top.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none",
+      "rendering_considerations": "Opaque repeating face.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR, direct read-only lookup",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "sandstone_bottom",
+      "expected_path": "assets/minecraft/textures/blocks/sandstone_bottom.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none",
+      "rendering_considerations": "Opaque repeating face.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR, direct read-only lookup",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "ladder",
+      "expected_path": "assets/minecraft/textures/blocks/ladder.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none",
+      "rendering_considerations": "Use binary cutout.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR, direct read-only lookup",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "tnt_top",
+      "expected_path": "assets/minecraft/textures/blocks/tnt_top.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none",
+      "rendering_considerations": "Opaque repeating face.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR, direct read-only lookup",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "tnt_side",
+      "expected_path": "assets/minecraft/textures/blocks/tnt_side.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none",
+      "rendering_considerations": "Opaque repeating face.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR, direct read-only lookup",
+      "verified": true,
+      "requires_optifine": false
+    },
+    {
+      "id": "tnt_bottom",
+      "expected_path": "assets/minecraft/textures/blocks/tnt_bottom.png",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "none",
+      "rendering_considerations": "Opaque repeating face.",
+      "verification_source": "local Minecraft Java 1.8.9 JAR, direct read-only lookup",
+      "verified": true,
+      "requires_optifine": false
     }
   ]
 }
