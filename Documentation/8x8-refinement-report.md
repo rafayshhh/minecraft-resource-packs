@@ -18,7 +18,24 @@ Open the [complete baseline](../Gallery/previews/8x8-refinement/complete-before.
 
 The installed vanilla 1.8.9 client loaded the built ZIP in an isolated game directory. Two local Creative worlds exposed all 16 wool colors, a bridge, adjacent defense materials, TNT and sandstone tops and undersides, glass cutouts and the mounted ladder. All nine item icons appeared in inventory and hotbar. All four resources appeared as drops. The diamond sword was inspected in first and third person. The client log confirmed the ZIP was active and showed no missing-texture errors. See the [original Minecraft screenshots](../Gallery/screenshots/8x8-refinement/).
 
-Owner review should focus on guard size in motion, the visibility of wool tufts over a long bridge, and the contrast between obsidian and black wool in low light. Held views for the other four swords, night lighting, competitive match play and performance measurements remain untested.
+### Held swords in Minecraft 1.8.9
+
+In the daylight Creative world, all four swords left the crosshair and bridge ahead clear. The crossguard was visible at the lower-right edge in first person. From the front-facing third-person camera the blade appeared nearly edge-on. Material color was easier to read than guard shape at that distance.
+
+| Sword | First person | Third person | Observation |
+| --- | --- | --- | --- |
+| Wood | [Held view](../Gallery/screenshots/8x8-refinement/wood-first-person.png) | [Avatar view](../Gallery/screenshots/8x8-refinement/wood-third-person.png) | The warm brown blade stayed distinct against grass. Its grip blended most with the avatar’s hand. |
+| Stone | [Held view](../Gallery/screenshots/8x8-refinement/stone-first-person.png) | [Avatar view](../Gallery/screenshots/8x8-refinement/stone-third-person.png) | The subdued gray edge was visible in hand. It appeared darker than iron in both views. |
+| Iron | [Held view](../Gallery/screenshots/8x8-refinement/iron-first-person.png) | [Avatar view](../Gallery/screenshots/8x8-refinement/iron-third-person.png) | The pale bevel separated the silver blade from the gray shadow even at avatar scale. |
+| Gold | [Held view](../Gallery/screenshots/8x8-refinement/gold-first-person.png) | [Avatar view](../Gallery/screenshots/8x8-refinement/gold-third-person.png) | The yellow edge and amber shadow made gold easy to distinguish from wood in both views. |
+
+### Wool at midnight
+
+In a separate Creative world, the clock was held at tick 18000. All 16 wool strips faced the same direction under open sky with no placed lights. In the screenshot, left to right, they are black, red, green, brown, blue, purple, cyan, light gray, gray, pink, lime, yellow, light blue, magenta, orange and white. Compare the [midnight wall](../Gallery/screenshots/8x8-refinement/wool-midnight.png) with the [daylight color wall](../Gallery/screenshots/8x8-refinement/color-and-face-study.png).
+
+Black, gray, light gray and white kept their brightness order. Red and orange retained a visible hue difference. Lime was lighter than green, and pink was lighter than magenta. Blue and purple were harder to tell apart, as were cyan and light blue. At this light level the fiber detail largely disappeared. Inspecting central patches in the original screenshot confirmed how narrow some differences were: cyan averaged RGB (8, 23, 39) and light blue (14, 24, 46).
+
+The client log confirmed the active pack, and the installed test ZIP matched the development build byte for byte. The screenshots are original 854×480 Minecraft captures. Owner review should focus on third-person material recognition and the cool wool colors in low light. Competitive match performance and player preference remain open.
 
 ## Reproduction and checks
 
