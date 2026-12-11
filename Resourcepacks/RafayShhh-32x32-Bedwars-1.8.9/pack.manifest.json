@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "RafayShhh-32x32-Bedwars-1.8.9",
+  "name": "RafayShhh 32x32 Bedwars",
+  "edition": "Bedwars",
+  "minecraft_version": "1.8.9",
+  "pack_format": 1,
+  "nominal_resolution": 32,
+  "status": "development",
+  "assets": [
+    {
+      "path": "assets/minecraft/textures/blocks/wool_colored_white.png",
+      "type": "block",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "sample",
+      "source": "original generated pixel art"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/planks_oak.png",
+      "type": "block",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "sample",
+      "source": "original generated pixel art"
+    },
+    {
+      "path": "assets/minecraft/textures/items/diamond_sword.png",
+      "type": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "status": "sample",
+      "source": "original generated pixel art"
+    }
+  ]
+}

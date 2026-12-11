@@ -1,0 +1,71 @@
+"""Validate source pack structure and Minecraft-specific metadata."""
+import argparse, json, re, sys
+from pathlib import Path
+from PIL import Image
+ROOT=Path(__file__).resolve().parents[1]
+PACKS=ROOT/"Resourcepacks"
+EXPECTED={"1.8.9":1}
+ID_RE=re.compile(r"^[a-z0-9_.-]+$")
+def validate_pack(pack):
+    errors=[]
+    for required in ("pack.mcmeta","pack.png","assets","pack.manifest.json"):
+        if not (pack/required).exists(): errors.append(f"missing required {required}")
+    if errors: return errors
+    try:
+        meta=json.loads((pack/"pack.mcmeta").read_text(encoding="utf8"))
+        manifest=json.loads((pack/"pack.manifest.json").read_text(encoding="utf8"))
+    except (OSError, json.JSONDecodeError) as exc: return [f"invalid JSON or unreadable file: {exc}"]
+    version=manifest.get("minecraft_version")
+    expected=EXPECTED.get(version)
+    if expected is None: errors.append(f"unsupported/unregistered Minecraft version {version!r}; add explicit compatibility mapping")
+    elif meta.get("pack",{}).get("pack_format") != expected: errors.append(f"pack_format must be {expected} for Minecraft {version}")
+    desc=meta.get("pack",{}).get("description")
+    if not isinstance(desc,str) or not desc.strip(): errors.append("pack description must be a non-empty string")
+    if manifest.get("id") != pack.name: errors.append("manifest id must match pack folder name")
+    if manifest.get("pack_format") != meta.get("pack",{}).get("pack_format"): errors.append("manifest pack_format disagrees with pack.mcmeta")
+    if manifest.get("status") not in {"development","preview","released","archived"}: errors.append("invalid manifest status")
+    icon=pack/"pack.png"
+    try:
+        with Image.open(icon) as im:
+            im.verify()
+        with Image.open(icon) as im:
+            if im.format!="PNG": errors.append("pack.png must be PNG")
+            if im.size!=(64,64): errors.append("pack.png must be 64x64")
+    except Exception as exc: errors.append(f"corrupt pack.png: {exc}")
+    assets=manifest.get("assets")
+    if not isinstance(assets,list) or not assets: errors.append("manifest assets must be a non-empty list")
+    else:
+      seen=set()
+      for entry in assets:
+        rel=entry.get("path","")
+        if not isinstance(rel,str) or not rel.startswith("assets/minecraft/") or "\\" in rel or ".." in Path(rel).parts or any(not ID_RE.fullmatch(part.lower()) for part in rel.split("/")):
+            errors.append(f"invalid resource path {rel!r}"); continue
+        if rel in seen: errors.append(f"duplicate manifest asset {rel}")
+        seen.add(rel)
+        if version=="1.8.9" and rel.startswith("assets/minecraft/textures/"):
+          sub=rel.removeprefix("assets/minecraft/textures/")
+          legacy_dirs={"blocks","items","gui","entity","environment","misc","map"}
+          if sub.split("/",1)[0] not in legacy_dirs:
+            errors.append(f"non-legacy texture directory for 1.8.9: {rel}")
+        target=pack/rel
+        if not target.is_file(): errors.append(f"missing manifest asset {rel}"); continue
+        if target.suffix.lower()==".png":
+          try:
+            with Image.open(target) as im: im.verify()
+            with Image.open(target) as im:
+              dims=entry.get("dimensions")
+              if dims and dims != list(im.size): errors.append(f"manifest dimensions mismatch for {rel}: {dims} vs {list(im.size)}")
+              if im.width<1 or im.height<1: errors.append(f"invalid dimensions for {rel}")
+          except Exception as exc: errors.append(f"corrupt PNG {rel}: {exc}")
+    return errors
+def main():
+    ap=argparse.ArgumentParser(); ap.add_argument("pack",nargs="?"); ap.add_argument("--all",action="store_true"); args=ap.parse_args()
+    packs=sorted(p for p in PACKS.iterdir() if p.is_dir() and (p/"pack.manifest.json").exists()) if args.all or not args.pack else [Path(args.pack)]
+    failed=False
+    for pack in packs:
+      if not pack.is_dir(): print(f"FAIL {pack}: not a directory"); failed=True; continue
+      errors=validate_pack(pack)
+      if errors: failed=True; print(f"FAIL {pack.name}"); [print(f"  - {e}") for e in errors]
+      else: print(f"OK   {pack.name}")
+    return 1 if failed else 0
+if __name__=="__main__": sys.exit(main())
