@@ -2934,6 +2934,318 @@
       "status": "Generated",
       "validation_status": "Source parity checked",
       "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gui_icons",
+      "path": "assets/minecraft/textures/gui/icons.png",
+      "category": "gui",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/icons",
+      "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gui_widgets",
+      "path": "assets/minecraft/textures/gui/widgets.png",
+      "category": "gui",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/widgets",
+      "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "particle_particles",
+      "path": "assets/minecraft/textures/particle/particles.png",
+      "category": "particle",
+      "dimensions": [
+        128,
+        128
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#particle/particles",
+      "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "entity_explosion",
+      "path": "assets/minecraft/textures/entity/explosion.png",
+      "category": "entity",
+      "dimensions": [
+        128,
+        128
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#entity/explosion",
+      "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "misc_enchanted_item_glint",
+      "path": "assets/minecraft/textures/misc/enchanted_item_glint.png",
+      "category": "misc",
+      "dimensions": [
+        32,
+        32
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#misc/enchanted_item_glint",
+      "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gui_container_inventory",
+      "path": "assets/minecraft/textures/gui/container/inventory.png",
+      "category": "gui",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/inventory",
+      "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gui_container_generic_54",
+      "path": "assets/minecraft/textures/gui/container/generic_54.png",
+      "category": "gui",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/generic_54",
+      "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gui_container_crafting_table",
+      "path": "assets/minecraft/textures/gui/container/crafting_table.png",
+      "category": "gui",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/crafting_table",
+      "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gui_container_furnace",
+      "path": "assets/minecraft/textures/gui/container/furnace.png",
+      "category": "gui",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/furnace",
+      "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gui_container_hopper",
+      "path": "assets/minecraft/textures/gui/container/hopper.png",
+      "category": "gui",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/hopper",
+      "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gui_container_dispenser",
+      "path": "assets/minecraft/textures/gui/container/dispenser.png",
+      "category": "gui",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/dispenser",
+      "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gui_container_creative_inventory_tab_items",
+      "path": "assets/minecraft/textures/gui/container/creative_inventory/tab_items.png",
+      "category": "gui",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/creative_inventory/tab_items",
+      "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gui_container_creative_inventory_tab_item_search",
+      "path": "assets/minecraft/textures/gui/container/creative_inventory/tab_item_search.png",
+      "category": "gui",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/creative_inventory/tab_item_search",
+      "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gui_container_creative_inventory_tab_inventory",
+      "path": "assets/minecraft/textures/gui/container/creative_inventory/tab_inventory.png",
+      "category": "gui",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/creative_inventory/tab_inventory",
+      "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gui_container_creative_inventory_tabs",
+      "path": "assets/minecraft/textures/gui/container/creative_inventory/tabs.png",
+      "category": "gui",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/creative_inventory/tabs",
+      "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "environment_sun",
+      "path": "assets/minecraft/textures/environment/sun.png",
+      "category": "environment",
+      "dimensions": [
+        32,
+        32
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#environment/sun",
+      "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "environment_moon_phases",
+      "path": "assets/minecraft/textures/environment/moon_phases.png",
+      "category": "environment",
+      "dimensions": [
+        128,
+        64
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#environment/moon_phases",
+      "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "blocks_fire_layer_0",
+      "path": "assets/minecraft/textures/blocks/fire_layer_0.png",
+      "category": "blocks",
+      "dimensions": [
+        8,
+        256
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#blocks/fire_layer_0",
+      "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "blocks_fire_layer_1",
+      "path": "assets/minecraft/textures/blocks/fire_layer_1.png",
+      "category": "blocks",
+      "dimensions": [
+        8,
+        256
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#blocks/fire_layer_1",
+      "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "blocks_water_still",
+      "path": "assets/minecraft/textures/blocks/water_still.png",
+      "category": "blocks",
+      "dimensions": [
+        8,
+        256
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#blocks/water_still",
+      "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "blocks_water_flow",
+      "path": "assets/minecraft/textures/blocks/water_flow.png",
+      "category": "blocks",
+      "dimensions": [
+        16,
+        512
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#blocks/water_flow",
+      "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "blocks_lava_still",
+      "path": "assets/minecraft/textures/blocks/lava_still.png",
+      "category": "blocks",
+      "dimensions": [
+        8,
+        160
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#blocks/lava_still",
+      "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "blocks_lava_flow",
+      "path": "assets/minecraft/textures/blocks/lava_flow.png",
+      "category": "blocks",
+      "dimensions": [
+        16,
+        256
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#blocks/lava_flow",
+      "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "environment_clouds",
+      "path": "assets/minecraft/textures/environment/clouds.png",
+      "category": "environment",
+      "dimensions": [
+        256,
+        256
+      ],
+      "source_definition": "Source/design-specs/8x8/competitive-atlases.json#environment/clouds",
+      "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
+      "status": "Generated",
+      "review_status": "Awaiting owner review"
     }
   ],
   "art_direction_status": "provisional; generated assets await owner review",

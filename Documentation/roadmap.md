@@ -1,6 +1,5 @@
 # Development roadmap
 
-1. Owner review of the [completed armor and interaction batch](8x8-armor-design.md). Collect competitive match feedback on identification distance and inventory readability.
-2. Preserve 1.8.9 widget coordinates while prototyping the hotbar, selection frame and inventory slots. Compare the crosshair, hearts, hunger and armor indicators against dark and bright backgrounds. Use charcoal surfaces and a restrained crimson selection accent.
-3. Preserve animation timing and visibility for low fire, critical hits, potion effects and glint. Test the sky in daylight and at night. Particle artwork changes appearance while the engine controls counts.
-4. Run controlled frame-time trials, collect owner review, and settle artwork licensing before release.
+1. Collect owner and Bedwars player feedback on the provisional Phase 5 artwork. Start with health and hunger at GUI scale 1, named shop menus, hit feedback and low fire during combat. Track specific defects against the [current handoff](CURRENT_STATE.md).
+2. Benchmark default, the armor checkpoint and the current ZIP with the same fixed camera and frame-presentation tracer. Follow the [performance audit](8x8-performance-audit.md).
+3. Settle artwork licensing and remaining release criteria with the owner.

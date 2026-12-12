@@ -41,4 +41,6 @@ def test_gameplay_audit_excludes_brand_from_decoded_estimate():
     assert stats["textures"] == len(manifest["assets"])
     assert stats["texels"] == sum(a["dimensions"][0]*a["dimensions"][1] for a in manifest["assets"])
     assert stats["rgba_bytes"] == 4*stats["texels"]
-    assert stats["alpha"]["translucent"] == 16
+    phase4_names = {a["path"] for a in manifest["assets"] if "competitive-atlases.json#" not in a["source_definition"]}
+    phase4 = measure(phase4_names, lambda n: (art.PACK/n).open("rb"))
+    assert phase4["alpha"]["translucent"] == 16

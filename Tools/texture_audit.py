@@ -1,5 +1,6 @@
 """Report distributed PNG storage and decoded RGBA estimates."""
 import argparse
+import json
 from collections import Counter
 from pathlib import Path
 from zipfile import ZipFile
@@ -30,7 +31,9 @@ def measure(names, open_file):
             png_bytes += length
             values = set(image.convert("RGBA").getchannel("A").tobytes())
             alpha["opaque" if values=={255} else "cutout" if values<={0,255} else "translucent"] += 1
-            animations += int(name+".mcmeta" in names)
+            if name+".mcmeta" in names:
+                with open_file(name+".mcmeta") as sidecar:
+                    animations += int("animation" in json.load(sidecar))
             if max(image.size)>16:
                 oversized.append(name)
     return dict(textures=sum(sizes.values()),sizes=dict(sizes),texels=pixels,rgba_bytes=pixels*4,

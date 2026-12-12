@@ -1,5 +1,7 @@
 # Repository instructions
 
+- Read `Documentation/CURRENT_STATE.md` first. Use it to identify the milestone, verified baseline and next priority. Read only relevant sources and roadmap entries. Avoid full repository rescans and routine rereading of historical reports. Preserve completed artwork and update the handoff after every milestone.
+
 - Keep distributable packs independently installable and scoped to their Minecraft version.
 - For Minecraft Java 1.8.9, use `pack_format: 1` and legacy paths such as `textures/blocks` and `textures/items`; verify names before adding assets.
 - Keep source manifests and development-only files out of ZIPs. ZIP root must contain `pack.mcmeta`, `pack.png`, and `assets/`.

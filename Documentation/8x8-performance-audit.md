@@ -20,8 +20,22 @@ Build first, then run `python -m Tools.texture_audit Resourcepacks/RafayShhh-8x8
 The gameplay captures used Intel HD Graphics 520 at 854×480, render distance 3, vanilla Java 1.8.9 and the launcher's legacy Java runtime. VSync was active. No controlled frame-time trace was collected, so FPS, 1% lows and runtime memory differences are unmeasured.
 
 1. Use a fresh copy of the same single-player save for each trial. Fix time and weather, disable spawning and clear loose entities. Record world, coordinates, yaw, pitch, resolution, graphics and particle settings, render distance, mipmap level and driver version.
-2. Compare default, the previous ZIP alone and Phase 4 alone. Restart with the same Java executable, JVM flags and heap. Disable VSync, set the same high FPS cap and disable overlays. Use the same display, power mode and background workload.
+2. Compare default, the previous ZIP alone and the updated ZIP alone. Restart with the same Java executable, JVM flags and heap. Disable VSync, set the same high FPS cap and disable overlays. Use the same display, power mode and background workload.
 3. Warm the same loaded chunks for two minutes. Record a 90-second fixed-camera run with a compatible frame-presentation tracer. Repeat at least five times per pack, rotating order. Run identical movement trials separately.
 4. Report per-run median frame time, 99th percentile frame time, average FPS and 1% lows with the calculation method. Compare trial-to-trial spread. Time reloads separately, recording cache state and atlas dimensions. Sample process memory at the same post-warm-up point.
 
 The subsequent armor build contains 209 gameplay PNGs and 73,408 decoded gameplay texels (293,632 RGBA bytes). Its ZIP is 81,534 bytes. See the [armor follow-up](8x8-armor-design.md).
+
+
+## Phase 5 GUI and effects
+
+| Metric | Armor checkpoint | Phase 5 | Change |
+|---|---:|---:|---:|
+| Gameplay PNGs | 209 | 233 | +24 |
+| ZIP bytes | 81,534 | 103,330 | +21,796 |
+| Decoded gameplay texels | 73,408 | 988,096 | +914,688 |
+| Estimated RGBA bytes | 293,632 | 3,952,384 | +3,658,752 |
+
+Twelve GUI atlases retain the 256×256 legacy coordinate space. Those atlases and the native cloud grid account for 851,968 added texels. The audit counts distributed PNGs. The client also loads vanilla fallback textures, so the table cannot predict the change in total GPU memory. The new fire and still liquids use 8-pixel frames. Flowing liquids use 16-pixel frames to support the rotated UV window.
+
+The build contains seven indexed block/item animations including the existing compass. Glint filtering is recorded separately from animation timing. Compression reduces storage. The client controls particle counts. Average FPS, frame times and 1% lows remain unmeasured.

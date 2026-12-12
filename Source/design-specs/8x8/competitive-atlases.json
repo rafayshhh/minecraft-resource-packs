@@ -1,0 +1,346 @@
+{
+  "gui/icons": {
+    "original_dimensions": [
+      256,
+      256
+    ],
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  "gui/widgets": {
+    "original_dimensions": [
+      256,
+      256
+    ],
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  "particle/particles": {
+    "original_dimensions": [
+      128,
+      128
+    ],
+    "dimensions": [
+      128,
+      128
+    ]
+  },
+  "entity/explosion": {
+    "original_dimensions": [
+      128,
+      128
+    ],
+    "dimensions": [
+      128,
+      128
+    ]
+  },
+  "misc/enchanted_item_glint": {
+    "original_dimensions": [
+      64,
+      64
+    ],
+    "dimensions": [
+      32,
+      32
+    ],
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    }
+  },
+  "gui/container/inventory": {
+    "original_dimensions": [
+      256,
+      256
+    ],
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  "gui/container/generic_54": {
+    "original_dimensions": [
+      256,
+      256
+    ],
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  "gui/container/crafting_table": {
+    "original_dimensions": [
+      256,
+      256
+    ],
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  "gui/container/furnace": {
+    "original_dimensions": [
+      256,
+      256
+    ],
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  "gui/container/hopper": {
+    "original_dimensions": [
+      256,
+      256
+    ],
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  "gui/container/dispenser": {
+    "original_dimensions": [
+      256,
+      256
+    ],
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  "gui/container/creative_inventory/tab_items": {
+    "original_dimensions": [
+      256,
+      256
+    ],
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  "gui/container/creative_inventory/tab_item_search": {
+    "original_dimensions": [
+      256,
+      256
+    ],
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  "gui/container/creative_inventory/tab_inventory": {
+    "original_dimensions": [
+      256,
+      256
+    ],
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  "gui/container/creative_inventory/tabs": {
+    "original_dimensions": [
+      256,
+      256
+    ],
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  "environment/sun": {
+    "original_dimensions": [
+      32,
+      32
+    ],
+    "dimensions": [
+      32,
+      32
+    ]
+  },
+  "environment/moon_phases": {
+    "original_dimensions": [
+      128,
+      64
+    ],
+    "dimensions": [
+      128,
+      64
+    ]
+  },
+  "blocks/fire_layer_0": {
+    "original_dimensions": [
+      16,
+      512
+    ],
+    "dimensions": [
+      8,
+      256
+    ],
+    "metadata": {
+      "animation": {
+        "frames": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    }
+  },
+  "blocks/fire_layer_1": {
+    "original_dimensions": [
+      16,
+      512
+    ],
+    "dimensions": [
+      8,
+      256
+    ],
+    "metadata": {
+      "animation": {}
+    }
+  },
+  "blocks/water_still": {
+    "original_dimensions": [
+      16,
+      512
+    ],
+    "dimensions": [
+      8,
+      256
+    ],
+    "metadata": {
+      "animation": {
+        "frametime": 2
+      }
+    }
+  },
+  "blocks/water_flow": {
+    "original_dimensions": [
+      32,
+      1024
+    ],
+    "dimensions": [
+      16,
+      512
+    ],
+    "metadata": {
+      "animation": {}
+    }
+  },
+  "blocks/lava_still": {
+    "original_dimensions": [
+      16,
+      320
+    ],
+    "dimensions": [
+      8,
+      160
+    ],
+    "metadata": {
+      "animation": {
+        "frametime": 2,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      }
+    }
+  },
+  "blocks/lava_flow": {
+    "original_dimensions": [
+      32,
+      512
+    ],
+    "dimensions": [
+      16,
+      256
+    ],
+    "metadata": {
+      "animation": {
+        "frametime": 3
+      }
+    }
+  },
+  "environment/clouds": {
+    "original_dimensions": [
+      256,
+      256
+    ],
+    "dimensions": [
+      256,
+      256
+    ]
+  }
+}

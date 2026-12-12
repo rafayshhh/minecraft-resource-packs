@@ -56,7 +56,7 @@ def validate_pack(pack):
         if version=="1.8.9" and rel.startswith("assets/minecraft/textures/"):
           sub=rel.removeprefix("assets/minecraft/textures/")
           legacy_dirs={"blocks","items","gui","entity","environment","misc","map","combat"}
-          if sub.split("/",1)[0] not in legacy_dirs and not re.fullmatch(r"models/armor/(?:(?:chainmail|diamond|gold|iron|leather)_layer_[12]|leather_layer_[12]_overlay)\.png",sub):
+          if sub.split("/",1)[0] not in legacy_dirs and sub != "particle/particles.png" and not re.fullmatch(r"models/armor/(?:(?:chainmail|diamond|gold|iron|leather)_layer_[12]|leather_layer_[12]_overlay)\.png",sub):
             errors.append(f"non-legacy texture directory for 1.8.9: {rel}")
         target=pack/rel
         if not target.is_file(): errors.append(f"missing manifest asset {rel}"); continue
@@ -70,6 +70,30 @@ def validate_pack(pack):
           except Exception as exc: errors.append(f"corrupt PNG {rel}: {exc}")
       if pack.name == "RafayShhh-8x8-Bedwars-1.8.9":
         permitted = seen | {path+".mcmeta" for path in seen if path.endswith("/items/compass.png")}
+        specs=json.loads((ROOT/"Source/design-specs/8x8/competitive-atlases.json").read_text())
+        gui_prefix="assets/minecraft/textures/gui/"
+        gui_paths={"assets/minecraft/textures/"+key+".png" for key in specs if key.startswith("gui/")}
+        errors.extend(f"unverified GUI atlas {path}" for path in sorted(seen)
+                      if path.startswith(gui_prefix) and path not in gui_paths)
+        for key,spec in specs.items():
+            path="assets/minecraft/textures/"+key+".png"
+            if path not in seen:
+                continue
+            if "metadata" in spec:
+                sidecar=path+".mcmeta"
+                permitted.add(sidecar)
+                try:
+                    data=json.loads((pack/sidecar).read_text())
+                    if json.dumps(data,sort_keys=True)!=json.dumps(spec["metadata"],sort_keys=True):
+                        errors.append(f"incorrect legacy metadata for {path}")
+                except (ValueError,OSError) as exc:
+                    errors.append(f"invalid metadata for {path}: {exc}")
+            try:
+                with Image.open(pack/path) as im:
+                    if list(im.size)!=spec["dimensions"]:
+                        errors.append(f"incorrect legacy dimensions for {path}")
+            except OSError as exc:
+                errors.append(f"invalid legacy atlas {path}: {exc}")
         actual = {file.relative_to(pack).as_posix() for file in (pack/"assets").rglob("*") if file.is_file()}
         errors.extend(f"unexpected distributed file {path}" for path in sorted(actual-permitted))
         if any(path.endswith("/items/compass.png") for path in seen) and permitted-actual:

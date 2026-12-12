@@ -8,7 +8,9 @@
     "surface_raised": "#303844",
     "border": "#46505E",
     "text_muted": "#A8B2C1",
-    "text_primary": "#F1F5F9"
+    "text_primary": "#F1F5F9",
+    "crimson": "#BF304B",
+    "crimson_light": "#FF8091"
   },
   "diamond": {
     "deep": "#155E75",
@@ -196,5 +198,20 @@
       "base": "#30343B",
       "shadow": "#20242B"
     }
+  },
+  "flame": {
+    "tip": "#DA512E",
+    "body": "#FF9138",
+    "core": "#FFD474"
+  },
+  "water": {
+    "deep": "#285DAD",
+    "body": "#3272C9",
+    "crest": "#498CD5"
+  },
+  "lava": {
+    "deep": "#A53724",
+    "body": "#E95C26",
+    "crest": "#FFAB42"
   }
 }
