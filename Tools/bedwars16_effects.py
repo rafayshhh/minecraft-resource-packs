@@ -1,5 +1,7 @@
 """Independent native-grid 16x16 animations; legacy timing lives in artwork.json."""
 import math
+import json
+from pathlib import Path
 from PIL import Image, ImageDraw
 from Tools.competitive_effects import rgb
 from Tools.competitive_gui import PALETTE
@@ -7,10 +9,11 @@ from Tools.competitive_gui import PALETTE
 
 def fire(layer):
     im=Image.new('RGBA',(16,512))
+    # Explicit production heights avoid platform-dependent rounding at half-pixels.
+    heights=json.loads((Path(__file__).resolve().parents[1]/'Source/design-specs/16x16/fire-heights.json').read_text())[str(layer)]
     for t in range(32):
         for x in range(16):
-            phase=math.tau*t/32
-            height=round(5.5+2*math.sin(math.tau*x/16+phase+layer)+2*math.sin(math.tau*3*x/16-phase+layer))
+            height=heights[t][x]
             for depth in range(height):
                 tone='tip' if depth>=height-2 else 'core' if depth<2 else 'body'
                 im.putpixel((x,t*16+15-depth),rgb(PALETTE['flame'][tone]))

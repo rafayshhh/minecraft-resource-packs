@@ -42,3 +42,5 @@ Observed correct slot alignment, readable title backing, health/absorption/armor
 53 automated tests passed. Gameplay, Phase 5 and 16x16 source-parity checks passed; all three editions validate and build. The new tests cover path parity, native texel detail, animation contracts, visibility bounds, malformed payload rejection and deterministic standalone ZIPs. Validator restrictions extend narrowly to the verified 16x16 inventory. CI now checks its generator explicitly.
 
 No controlled FPS, frame-time or 1% low results were collected. PNG compression reduces storage, not particle counts or demonstrated frame time. Owner review, live Bedwars playtesting, broader container/status-state checks and controlled benchmarks remain pending. Phase 8 priority: finish original 32x32 coverage, then review and benchmark all three editions before a joint approved release.
+
+Fire heights are explicit integer production matrices in `Source/design-specs/16x16/fire-heights.json`, avoiding cross-platform trigonometric rounding differences while preserving the reviewed PNGs and ZIP hash.

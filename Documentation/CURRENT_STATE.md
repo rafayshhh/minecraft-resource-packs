@@ -26,3 +26,5 @@
 **Exact next priority:** Phase 8 — replace the 32x32 sample with original native art matching the 233-path inventory, preserving completed 8x8/16x16 payloads. Inspect only relevant sources; do not reload historical reports or scan all prior textures.
 
 **Checks:** `python -m Tools.bedwars16 --check --previews`, `python -m Tools.gameplay_essentials --check`, `python -m Tools.phase5_art --check`, `python -m pytest`, `python -m Tools.validate --all`, `python -m Tools.build --all`, `python -m Tools.texture_audit --all`.
+
+Fire heights are explicit integer production matrices in `Source/design-specs/16x16/fire-heights.json`, avoiding cross-platform trigonometric rounding differences while preserving the reviewed PNGs and ZIP hash.
