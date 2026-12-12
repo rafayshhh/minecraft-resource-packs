@@ -172,9 +172,9 @@
         16,
         16
       ],
-      "animation_requirements": "none identified in local 1.8.9 JAR",
-      "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
-      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility",
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
       "verified": true,
       "requires_optifine": false
     },
@@ -205,9 +205,9 @@
         16,
         16
       ],
-      "animation_requirements": "none identified in local 1.8.9 JAR",
-      "rendering_considerations": "Item icon commonly uses a 16x16 atlas canvas; preserve empty margins and transparent pixels.",
-      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility",
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
       "verified": true,
       "requires_optifine": false
     },
@@ -610,9 +610,9 @@
         8,
         8
       ],
-      "animation_requirements": "none identified in local 1.8.9 JAR",
-      "rendering_considerations": "Single block tile; test repeated surfaces.",
-      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building",
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
       "verified": true,
       "requires_optifine": false
     },
@@ -624,10 +624,13 @@
         16,
         16
       ],
-      "proposed_target_dimensions": null,
-      "animation_requirements": "none identified in local 1.8.9 JAR",
-      "rendering_considerations": "Special/legacy block texture; retain verified layout and dimensions.",
-      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building",
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
       "verified": true,
       "requires_optifine": false
     },
@@ -650,21 +653,6 @@
       "requires_optifine": false
     },
     {
-      "id": "fire_layer_0",
-      "expected_path": "assets/minecraft/textures/blocks/fire_layer_0.png",
-      "category": "block",
-      "original_dimensions": [
-        16,
-        512
-      ],
-      "proposed_target_dimensions": null,
-      "animation_requirements": "mcmeta required",
-      "rendering_considerations": "Special/legacy block texture; retain verified layout and dimensions.",
-      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
-      "verified": true,
-      "requires_optifine": false
-    },
-    {
       "id": "bed_feet_end",
       "expected_path": "assets/minecraft/textures/blocks/bed_feet_end.png",
       "category": "block",
@@ -672,10 +660,13 @@
         16,
         16
       ],
-      "proposed_target_dimensions": null,
-      "animation_requirements": "none identified in local 1.8.9 JAR",
-      "rendering_considerations": "Special/legacy block texture; retain verified layout and dimensions.",
-      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Bed",
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
       "verified": true,
       "requires_optifine": false
     },
@@ -687,10 +678,13 @@
         16,
         16
       ],
-      "proposed_target_dimensions": null,
-      "animation_requirements": "none identified in local 1.8.9 JAR",
-      "rendering_considerations": "Special/legacy block texture; retain verified layout and dimensions.",
-      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Bed",
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
       "verified": true,
       "requires_optifine": false
     },
@@ -702,10 +696,13 @@
         16,
         16
       ],
-      "proposed_target_dimensions": null,
-      "animation_requirements": "none identified in local 1.8.9 JAR",
-      "rendering_considerations": "Special/legacy block texture; retain verified layout and dimensions.",
-      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Bed",
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
       "verified": true,
       "requires_optifine": false
     },
@@ -717,10 +714,13 @@
         16,
         16
       ],
-      "proposed_target_dimensions": null,
-      "animation_requirements": "none identified in local 1.8.9 JAR",
-      "rendering_considerations": "Special/legacy block texture; retain verified layout and dimensions.",
-      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Bed",
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
       "verified": true,
       "requires_optifine": false
     },
@@ -732,10 +732,13 @@
         16,
         16
       ],
-      "proposed_target_dimensions": null,
-      "animation_requirements": "none identified in local 1.8.9 JAR",
-      "rendering_considerations": "Special/legacy block texture; retain verified layout and dimensions.",
-      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Bed",
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
       "verified": true,
       "requires_optifine": false
     },
@@ -747,10 +750,13 @@
         16,
         16
       ],
-      "proposed_target_dimensions": null,
-      "animation_requirements": "none identified in local 1.8.9 JAR",
-      "rendering_considerations": "Special/legacy block texture; retain verified layout and dimensions.",
-      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Bed",
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
       "verified": true,
       "requires_optifine": false
     },
@@ -840,24 +846,6 @@
       ],
       "animation_requirements": "none identified in local 1.8.9 JAR",
       "rendering_considerations": "Armor UV atlas; maintain mapping dimensions.",
-      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
-      "verified": true,
-      "requires_optifine": false
-    },
-    {
-      "id": "bed_feet_top",
-      "expected_path": "assets/minecraft/textures/blocks/bed_feet_top.png",
-      "category": "specialized",
-      "original_dimensions": [
-        16,
-        16
-      ],
-      "proposed_target_dimensions": [
-        64,
-        64
-      ],
-      "animation_requirements": "none identified in local 1.8.9 JAR",
-      "rendering_considerations": "Model-face texture in a shared bed sheet layout.",
       "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
       "verified": true,
       "requires_optifine": false
@@ -1023,6 +1011,2292 @@
       "verification_source": "local Minecraft Java 1.8.9 JAR, direct read-only lookup",
       "verified": true,
       "requires_optifine": false
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/cobblestone.png",
+      "id": "cobblestone",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/stonebrick.png",
+      "id": "stonebrick",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/stonebrick_cracked.png",
+      "id": "stonebrick_cracked",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/stonebrick_carved.png",
+      "id": "stonebrick_carved",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/dirt.png",
+      "id": "dirt",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/grass_top.png",
+      "id": "grass_top",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/gravel.png",
+      "id": "gravel",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/sand.png",
+      "id": "sand",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/hardened_clay.png",
+      "id": "hardened_clay",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/brick.png",
+      "id": "brick",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/quartz_block_side.png",
+      "id": "quartz_block_side",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/quartz_block_top.png",
+      "id": "quartz_block_top",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/quartz_block_bottom.png",
+      "id": "quartz_block_bottom",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/stonebrick_mossy.png",
+      "id": "stonebrick_mossy",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/grass_side.png",
+      "id": "grass_side",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/grass_side_overlay.png",
+      "id": "grass_side_overlay",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Building"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/hardened_clay_stained_white.png",
+      "id": "hardened_clay_stained_white",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Clay"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/glass_white.png",
+      "id": "glass_white",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Glass"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/hardened_clay_stained_orange.png",
+      "id": "hardened_clay_stained_orange",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Clay"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/glass_orange.png",
+      "id": "glass_orange",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Glass"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/hardened_clay_stained_magenta.png",
+      "id": "hardened_clay_stained_magenta",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Clay"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/glass_magenta.png",
+      "id": "glass_magenta",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Glass"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/hardened_clay_stained_light_blue.png",
+      "id": "hardened_clay_stained_light_blue",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Clay"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/glass_light_blue.png",
+      "id": "glass_light_blue",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Glass"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/hardened_clay_stained_yellow.png",
+      "id": "hardened_clay_stained_yellow",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Clay"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/glass_yellow.png",
+      "id": "glass_yellow",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Glass"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/hardened_clay_stained_lime.png",
+      "id": "hardened_clay_stained_lime",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Clay"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/glass_lime.png",
+      "id": "glass_lime",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Glass"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/hardened_clay_stained_pink.png",
+      "id": "hardened_clay_stained_pink",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Clay"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/glass_pink.png",
+      "id": "glass_pink",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Glass"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/hardened_clay_stained_gray.png",
+      "id": "hardened_clay_stained_gray",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Clay"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/glass_gray.png",
+      "id": "glass_gray",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Glass"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/hardened_clay_stained_silver.png",
+      "id": "hardened_clay_stained_silver",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Clay"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/glass_silver.png",
+      "id": "glass_silver",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Glass"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/hardened_clay_stained_cyan.png",
+      "id": "hardened_clay_stained_cyan",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Clay"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/glass_cyan.png",
+      "id": "glass_cyan",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Glass"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/hardened_clay_stained_purple.png",
+      "id": "hardened_clay_stained_purple",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Clay"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/glass_purple.png",
+      "id": "glass_purple",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Glass"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/hardened_clay_stained_blue.png",
+      "id": "hardened_clay_stained_blue",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Clay"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/glass_blue.png",
+      "id": "glass_blue",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Glass"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/hardened_clay_stained_brown.png",
+      "id": "hardened_clay_stained_brown",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Clay"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/glass_brown.png",
+      "id": "glass_brown",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Glass"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/hardened_clay_stained_green.png",
+      "id": "hardened_clay_stained_green",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Clay"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/glass_green.png",
+      "id": "glass_green",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Glass"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/hardened_clay_stained_red.png",
+      "id": "hardened_clay_stained_red",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Clay"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/glass_red.png",
+      "id": "glass_red",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Glass"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/hardened_clay_stained_black.png",
+      "id": "hardened_clay_stained_black",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Clay"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/glass_black.png",
+      "id": "glass_black",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Glass"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/log_oak.png",
+      "id": "log_oak",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Timber"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/log_oak_top.png",
+      "id": "log_oak_top",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Timber"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/planks_spruce.png",
+      "id": "planks_spruce",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Timber"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/log_spruce.png",
+      "id": "log_spruce",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Timber"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/log_spruce_top.png",
+      "id": "log_spruce_top",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Timber"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/planks_birch.png",
+      "id": "planks_birch",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Timber"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/log_birch.png",
+      "id": "log_birch",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Timber"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/log_birch_top.png",
+      "id": "log_birch_top",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Timber"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/planks_jungle.png",
+      "id": "planks_jungle",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Timber"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/log_jungle.png",
+      "id": "log_jungle",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Timber"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/log_jungle_top.png",
+      "id": "log_jungle_top",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Timber"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/planks_acacia.png",
+      "id": "planks_acacia",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Timber"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/log_acacia.png",
+      "id": "log_acacia",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Timber"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/log_acacia_top.png",
+      "id": "log_acacia_top",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Timber"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/planks_big_oak.png",
+      "id": "planks_big_oak",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Timber"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/log_big_oak.png",
+      "id": "log_big_oak",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Timber"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/log_big_oak_top.png",
+      "id": "log_big_oak_top",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Timber"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/coal_ore.png",
+      "id": "coal_ore",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Ores"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/coal_block.png",
+      "id": "coal_block",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Minerals"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/iron_ore.png",
+      "id": "iron_ore",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Ores"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/iron_block.png",
+      "id": "iron_block",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Minerals"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/gold_ore.png",
+      "id": "gold_ore",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Ores"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/gold_block.png",
+      "id": "gold_block",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Minerals"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/diamond_ore.png",
+      "id": "diamond_ore",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Ores"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/diamond_block.png",
+      "id": "diamond_block",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Minerals"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/emerald_ore.png",
+      "id": "emerald_ore",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Ores"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/emerald_block.png",
+      "id": "emerald_block",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Minerals"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/redstone_ore.png",
+      "id": "redstone_ore",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Ores"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/redstone_block.png",
+      "id": "redstone_block",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Minerals"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/lapis_ore.png",
+      "id": "lapis_ore",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Ores"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/lapis_block.png",
+      "id": "lapis_block",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Minerals"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/blocks/quartz_ore.png",
+      "id": "quartz_ore",
+      "category": "block",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        8,
+        8
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Ores"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/wood_pickaxe.png",
+      "id": "wood_pickaxe",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/wood_axe.png",
+      "id": "wood_axe",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/wood_shovel.png",
+      "id": "wood_shovel",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/wood_hoe.png",
+      "id": "wood_hoe",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/stone_pickaxe.png",
+      "id": "stone_pickaxe",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/stone_axe.png",
+      "id": "stone_axe",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/stone_shovel.png",
+      "id": "stone_shovel",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/stone_hoe.png",
+      "id": "stone_hoe",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/iron_pickaxe.png",
+      "id": "iron_pickaxe",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/iron_axe.png",
+      "id": "iron_axe",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/iron_shovel.png",
+      "id": "iron_shovel",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/iron_hoe.png",
+      "id": "iron_hoe",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/gold_pickaxe.png",
+      "id": "gold_pickaxe",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/gold_axe.png",
+      "id": "gold_axe",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/gold_shovel.png",
+      "id": "gold_shovel",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/gold_hoe.png",
+      "id": "gold_hoe",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/diamond_pickaxe.png",
+      "id": "diamond_pickaxe",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/diamond_axe.png",
+      "id": "diamond_axe",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/diamond_shovel.png",
+      "id": "diamond_shovel",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/diamond_hoe.png",
+      "id": "diamond_hoe",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/shears.png",
+      "id": "shears",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Tools"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/bow_standby.png",
+      "id": "bow_standby",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Ranged"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/bow_pulling_0.png",
+      "id": "bow_pulling_0",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Ranged"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/bow_pulling_1.png",
+      "id": "bow_pulling_1",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Ranged"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/bow_pulling_2.png",
+      "id": "bow_pulling_2",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Ranged"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/arrow.png",
+      "id": "arrow",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Ranged"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/apple_golden.png",
+      "id": "apple_golden",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/fireball.png",
+      "id": "fireball",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/bucket_empty.png",
+      "id": "bucket_empty",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/bucket_water.png",
+      "id": "bucket_water",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/stick.png",
+      "id": "stick",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/feather.png",
+      "id": "feather",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/string.png",
+      "id": "string",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/snowball.png",
+      "id": "snowball",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/egg.png",
+      "id": "egg",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/flint_and_steel.png",
+      "id": "flint_and_steel",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/bread.png",
+      "id": "bread",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/beef_cooked.png",
+      "id": "beef_cooked",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/potion_bottle_drinkable.png",
+      "id": "potion_bottle_drinkable",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/potion_bottle_empty.png",
+      "id": "potion_bottle_empty",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/potion_bottle_splash.png",
+      "id": "potion_bottle_splash",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/potion_overlay.png",
+      "id": "potion_overlay",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Utility"
+    },
+    {
+      "expected_path": "assets/minecraft/textures/items/bed.png",
+      "id": "bed",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local 1.8.9 client JAR, read-only path and PNG header.",
+      "animation_requirements": "Static sprite",
+      "rendering_considerations": "Bed"
+    },
+    {
+      "id": "entity_chest_normal",
+      "expected_path": "assets/minecraft/textures/entity/chest/normal.png",
+      "category": "entity",
+      "original_dimensions": [
+        64,
+        64
+      ],
+      "proposed_target_dimensions": [
+        64,
+        64
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local Minecraft 1.8.9 client JAR, read-only",
+      "animation_requirements": "none",
+      "rendering_considerations": "Preserve legacy sheet layout."
+    },
+    {
+      "id": "entity_chest_normal_double",
+      "expected_path": "assets/minecraft/textures/entity/chest/normal_double.png",
+      "category": "entity",
+      "original_dimensions": [
+        128,
+        64
+      ],
+      "proposed_target_dimensions": [
+        128,
+        64
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local Minecraft 1.8.9 client JAR, read-only",
+      "animation_requirements": "none",
+      "rendering_considerations": "Preserve legacy sheet layout."
+    },
+    {
+      "id": "entity_arrow",
+      "expected_path": "assets/minecraft/textures/entity/arrow.png",
+      "category": "entity",
+      "original_dimensions": [
+        32,
+        32
+      ],
+      "proposed_target_dimensions": [
+        32,
+        32
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local Minecraft 1.8.9 client JAR, read-only",
+      "animation_requirements": "none",
+      "rendering_considerations": "Preserve legacy sheet layout."
+    },
+    {
+      "id": "items_compass",
+      "expected_path": "assets/minecraft/textures/items/compass.png",
+      "category": "items",
+      "original_dimensions": [
+        16,
+        512
+      ],
+      "proposed_target_dimensions": [
+        16,
+        512
+      ],
+      "verified": true,
+      "requires_optifine": false,
+      "verification_source": "Local Minecraft 1.8.9 client JAR, read-only",
+      "animation_requirements": "32 directional frames",
+      "rendering_considerations": "Preserve legacy sheet layout."
     }
   ]
 }

@@ -1,0 +1,2092 @@
+{
+  "matrices": {
+    "stone": [
+      "BBBHHBBB",
+      "BBHHBBBB",
+      "BBBBBSSB",
+      "BBBBSSBB",
+      "HHBBBBBB",
+      "HBBBBBBH",
+      "BBBSSBBB",
+      "BBSSBBBB"
+    ],
+    "cobblestone": [
+      "BBSHHBSH",
+      "BBSBBBSB",
+      "SSBBBBSS",
+      "HHSBSSHH",
+      "BBSHHSBB",
+      "BBSBBSSB",
+      "SSBBBSHH",
+      "HHSSSBBB"
+    ],
+    "stonebrick": [
+      "HHHSHHHH",
+      "BBBSBBBB",
+      "BBBSBBBB",
+      "SSSSSSSS",
+      "HHHHHHSH",
+      "BBBBBBSB",
+      "BBBBBBSB",
+      "SSSSSSSS"
+    ],
+    "stonebrick_cracked": [
+      "HHHSHHHH",
+      "BBSSBSBB",
+      "BBBSBBBB",
+      "SSSSSSSS",
+      "HHHHHHSH",
+      "BBBSBBSB",
+      "BBBBBBSB",
+      "SSSSSSSS"
+    ],
+    "stonebrick_carved": [
+      "SSSSSSSS",
+      "SHHHHHHS",
+      "SHSSSSBS",
+      "SHSHHSBS",
+      "SHSBBSBS",
+      "SHSSSBBS",
+      "SBBBBBBS",
+      "SSSSSSSS"
+    ],
+    "bedrock": [
+      "SSHBBSSS",
+      "SBBHHSSB",
+      "BBSSSBHH",
+      "HSSBBBSB",
+      "BBHHBSSS",
+      "SSSHBBSB",
+      "HBSSSSBB",
+      "BSHHBBSS"
+    ],
+    "dirt": [
+      "BBHHBBBS",
+      "BHBBBBSS",
+      "BBSSBBBB",
+      "BSSBBHHB",
+      "BBBBHHBB",
+      "HBBBBSSB",
+      "BBBHBSBB",
+      "SBBBBBBB"
+    ],
+    "grass_top": [
+      "BBHHBBBS",
+      "BHHBBBSS",
+      "BBBSSBBB",
+      "BBBSBBBH",
+      "HBBBBBHH",
+      "BBHHBBBB",
+      "BBSBBBSS",
+      "BBBBBSSB"
+    ],
+    "gravel": [
+      "HHBSSBHH",
+      "BBSBBSSH",
+      "SBBBHHBB",
+      "HHSSBBBB",
+      "BSBBSSHH",
+      "BBHHBBBS",
+      "SSBBBHHS",
+      "BBSBBBSB"
+    ],
+    "sand": [
+      "BBBHHBBB",
+      "BBBBBBBB",
+      "BBBBBBSS",
+      "SBBBBBBB",
+      "BBBBBBBB",
+      "HHBBBBBB",
+      "BBBSSBBB",
+      "BBBBBBBB"
+    ],
+    "hardened_clay": [
+      "BBBHHBBB",
+      "BBBBBBBB",
+      "BBBBBBSS",
+      "SBBBBBBB",
+      "BBBBBBBB",
+      "HHBBBBBB",
+      "BBBSSBBB",
+      "BBBBBBBB"
+    ],
+    "brick": [
+      "HHHSHHHH",
+      "BBBSBBBB",
+      "BBBSBBBB",
+      "SSSSSSSS",
+      "HHHHHHSH",
+      "BBBBBBSB",
+      "BBBBBBSB",
+      "SSSSSSSS"
+    ],
+    "quartz_block_side": [
+      "BBBHHBBB",
+      "BBHHBBBB",
+      "BBBBBSSB",
+      "BBBBSSBB",
+      "HHBBBBBB",
+      "HBBBBBBH",
+      "BBBSSBBB",
+      "BBSSBBBB"
+    ],
+    "quartz_block_top": [
+      "BBBHHBBB",
+      "BBBBBBBB",
+      "BBBBBBSS",
+      "SBBBBBBB",
+      "BBBBBBBB",
+      "HHBBBBBB",
+      "BBBSSBBB",
+      "BBBBBBBB"
+    ],
+    "quartz_block_bottom": [
+      "BBBHHBBB",
+      "BBBBBBBB",
+      "BBBBBBSS",
+      "SBBBBBBB",
+      "BBBBBBBB",
+      "HHBBBBBB",
+      "BBBSSBBB",
+      "BBBBBBBB"
+    ],
+    "stonebrick_mossy": [
+      "HHHSHHHH",
+      "BBBSBBBB",
+      "MMBSBBBM",
+      "SMSSSSSM",
+      "HMMHHHSH",
+      "BBBBBBSB",
+      "BBBBBBSB",
+      "SSSSSSSS"
+    ],
+    "grass_side": [
+      "GGLGGGLG",
+      "GGGLGGGL",
+      "BBGBBGGB",
+      "BHBBBHBB",
+      "BBSSBBBB",
+      "BSSBBHHB",
+      "BBBBHHBB",
+      "HBBBBSSB"
+    ],
+    "grass_side_overlay": [
+      "BBHBBBHB",
+      "BBBHBBBH",
+      "..B..BB.",
+      "........",
+      "........",
+      "........",
+      "........",
+      "........"
+    ],
+    "fired_clay": [
+      "BBBHHBBB",
+      "BBBBBBBB",
+      "BBBBBBSS",
+      "SBBBBBBB",
+      "BBBBBBBB",
+      "HHBBBBBB",
+      "BBBSSBBB",
+      "BBBBBBBB"
+    ],
+    "tinted_pane": [
+      "HHHHHHHB",
+      "HCCCCHCB",
+      "HCCHHCCB",
+      "HCCCCCCB",
+      "HCCCCCCB",
+      "HCCHCCCB",
+      "HCHCCCCB",
+      "BBBBBBBB"
+    ],
+    "bark": [
+      "BHBSBHBS",
+      "BHBSBBSB",
+      "BBSBHBSB",
+      "SBSBHBSB",
+      "SHBBHBBS",
+      "BHBBBHBS",
+      "BHBSBHBS",
+      "BBSBBHBS"
+    ],
+    "end_grain": [
+      "SSSSSSSS",
+      "SHHHHHBS",
+      "SHSSSSBS",
+      "SHSHBSBS",
+      "SHSBBSBS",
+      "SHSSSSBS",
+      "SBBBBBBS",
+      "SSSSSSSS"
+    ],
+    "board": [
+      "HHHBJBBB",
+      "BBBBJHHB",
+      "BBBBJSBB",
+      "SSSSSSSS",
+      "BHJHHHHB",
+      "BBJBBBBB",
+      "SSJBBBBS",
+      "SSSSSSSS"
+    ],
+    "birch_bark": [
+      "HHBBBHHH",
+      "BBSSBHHB",
+      "BBBBBHHB",
+      "HHBBBBBB",
+      "HBBBSBBB",
+      "BBBBSSSB",
+      "HHHBBBBB",
+      "BHHBBHHB"
+    ],
+    "deposit0": [
+      "BBHHBBBB",
+      "BHFGBBSS",
+      "BBQGBSBB",
+      "BBBBBBBH",
+      "HHBBBFFB",
+      "BBBBFQGB",
+      "BBSSBGBB",
+      "BSBBBBBB"
+    ],
+    "ingot_face": [
+      "HHHHHHHB",
+      "HHHBBBBB",
+      "HHBBBBBS",
+      "HBBBBBBS",
+      "HBBBBBBS",
+      "HBBBBBBS",
+      "HBBBBBSS",
+      "BBSSSSSS"
+    ],
+    "deposit1": [
+      "BBHHBBFB",
+      "BHHBBFGB",
+      "BBBBBQGB",
+      "BBSSBBBB",
+      "BFFBBBHH",
+      "BFQGBHHB",
+      "BBQGBBSB",
+      "BSBBBBBB"
+    ],
+    "deposit2": [
+      "BBHBBFFB",
+      "BHHBFQGB",
+      "BBBBBGBB",
+      "BBSBBBSB",
+      "BFFBBBHH",
+      "FQQGBHHB",
+      "BBGBBBBB",
+      "BSBBBBBB"
+    ],
+    "pickaxe": [
+      "..HHHB..",
+      "...BBHS.",
+      "....WSHS",
+      "...Ww.BS",
+      "..Ww...S",
+      ".Ww.....",
+      "Ww......",
+      "w......."
+    ],
+    "axe": [
+      "....H...",
+      "..HHBW..",
+      ".HHBBSH.",
+      ".HBBSSS.",
+      "..SSw...",
+      "..Ww....",
+      ".Ww.....",
+      "w......."
+    ],
+    "shovel": [
+      ".....HH.",
+      "....HBBS",
+      "....HBBS",
+      "....WBS.",
+      "...Ww...",
+      "..Ww....",
+      ".Ww.....",
+      "w......."
+    ],
+    "hoe": [
+      "...HHHB.",
+      ".....HBS",
+      "....Ww.S",
+      "...Ww...",
+      "..Ww....",
+      ".Ww.....",
+      "Ww......",
+      "w......."
+    ],
+    "shears": [
+      ".....HH.",
+      "..H.HBS.",
+      "..HBBBS.",
+      "...HBS..",
+      "..RBS...",
+      ".RR.RR..",
+      "R.RR.R..",
+      "RR..RR.."
+    ],
+    "bow_standby": [
+      "...HHBB.",
+      "..T...HB",
+      ".T....BS",
+      "T....BS.",
+      "H...BS..",
+      "HB.BS...",
+      ".BBS....",
+      "........"
+    ],
+    "bow_pulling_0": [
+      "....HHB.",
+      "...T..HB",
+      "..T...BS",
+      ".T..A.BS",
+      "HDDAABS.",
+      ".H.BBS..",
+      "..BBS...",
+      "........"
+    ],
+    "bow_pulling_1": [
+      ".....HHB",
+      "...TT.BS",
+      ".TT...BS",
+      "THDDDABS",
+      ".TT..ABS",
+      "...TTBS.",
+      "....BS..",
+      "...BS..."
+    ],
+    "bow_pulling_2": [
+      ".....HHB",
+      "..TTT.BS",
+      "TT....BS",
+      "TDDDDAAS",
+      "TT....BS",
+      "..TTT.BS",
+      ".....HBS",
+      "....BBS."
+    ],
+    "arrow": [
+      ".....HHH",
+      ".....BHH",
+      "....W.BH",
+      "...W....",
+      "..W.....",
+      "HD......",
+      "HDD.....",
+      ".DD....."
+    ],
+    "apple": [
+      "....TL..",
+      "...LT...",
+      ".HHBBBS.",
+      "HHBBBBSB",
+      "HBBBBBBS",
+      "BBBBBBBS",
+      ".BBBSSS.",
+      "..SS.S.."
+    ],
+    "apple_golden": [
+      "....TL..",
+      "...LT...",
+      ".HHBBBS.",
+      "HHBBBBSB",
+      "HBBBBBBS",
+      "BBBBBBBS",
+      ".BBBSSS.",
+      "..SS.S.."
+    ],
+    "fireball": [
+      "...H..B.",
+      "..HH.BB.",
+      ".HYHBBS.",
+      "HYHHBSS.",
+      "HYBBSSSB",
+      ".BBSSSSB",
+      ".SSBBSS.",
+      "..SSSS.."
+    ],
+    "ender_pearl": [
+      "..HHBB..",
+      ".HLBBBS.",
+      "HLLHBBSB",
+      "HBBBBSBB",
+      "BBBBSBBS",
+      ".BBSBSS.",
+      ".BSSSSS.",
+      "..SSSS.."
+    ],
+    "bucket_empty": [
+      ".HHHHHH.",
+      "HBBBBBBS",
+      "HSSSSSSS",
+      ".HBBBBS.",
+      ".HBBBBS.",
+      ".HBBBBS.",
+      "..HBBS..",
+      "..SSSS.."
+    ],
+    "bucket_water": [
+      ".HHHHHH.",
+      "HLLLLLBS",
+      "HWWWWWSS",
+      ".HBBBBS.",
+      ".HBBBBS.",
+      ".HBBBBS.",
+      "..HBBS..",
+      "..SSSS.."
+    ],
+    "stick": [
+      "......HB",
+      ".....HB.",
+      "....HB..",
+      "...HB...",
+      "..HB....",
+      ".HB.....",
+      "HB......",
+      "B......."
+    ],
+    "feather": [
+      ".....HHH",
+      "....HHBS",
+      "...HHBBS",
+      "..HHBBS.",
+      ".HHBBBS.",
+      ".HBBS...",
+      ".BS.....",
+      "S......."
+    ],
+    "string": [
+      "..HHH...",
+      ".HB.BB..",
+      "HBB..B..",
+      "HB..HB..",
+      ".BBHB...",
+      "..BB..HB",
+      "..B..HB.",
+      "...BBB.."
+    ],
+    "snowball": [
+      "..HHHH..",
+      ".HHHHHB.",
+      "HHHHHHBB",
+      "HHHHHBBB",
+      "HHHHBBBS",
+      ".BBBBSS.",
+      "..BSSS..",
+      "........"
+    ],
+    "egg": [
+      "...HH...",
+      "..HHHB..",
+      "..HHHBB.",
+      ".HHHHBB.",
+      ".HHHBBBS",
+      ".BBBBBBS",
+      "..BBSSS.",
+      "...SSS.."
+    ],
+    "flint_and_steel": [
+      "..HHH...",
+      ".HB.BB..",
+      ".HB..B..",
+      "..HBB.S.",
+      "...B.SHS",
+      "....SHBS",
+      "....SBS.",
+      ".....S.."
+    ],
+    "bread": [
+      ".....HH.",
+      "...HHBBS",
+      "..HHBHBS",
+      ".HHBHBSB",
+      "HHBHBSBS",
+      "HBBBBBS.",
+      ".BBBSS..",
+      "..SS...."
+    ],
+    "beef_cooked": [
+      "....HHB.",
+      "..HHBBBS",
+      ".HBBBBBS",
+      "HBBHBBBS",
+      "HBBBHBS.",
+      ".BBBBS..",
+      "..SSS...",
+      "........"
+    ],
+    "potion_bottle_drinkable": [
+      "..TTTT..",
+      "...HH...",
+      "...HB...",
+      "..H..B..",
+      ".H....B.",
+      "H......B",
+      "HB....BB",
+      ".BBBBBB."
+    ],
+    "potion_bottle_empty": [
+      "..HHHH..",
+      "...HH...",
+      "...HB...",
+      "..H..B..",
+      ".H....B.",
+      "H......B",
+      "HB....BB",
+      ".BBBBBB."
+    ],
+    "potion_bottle_splash": [
+      ".TTT....",
+      "..HBB...",
+      "...HB...",
+      "..H..B..",
+      ".H....B.",
+      "H......B",
+      "HB....BB",
+      ".BBBBBB."
+    ],
+    "potion_overlay": [
+      "........",
+      "........",
+      "........",
+      "........",
+      "..HHBB..",
+      ".HBBBBS.",
+      "..BBBS..",
+      "........"
+    ],
+    "bed_head_top": [
+      "HBBSPPPP",
+      "HHBBPPPP",
+      "HBBBPWWP",
+      "HBBBPWWP",
+      "HBBBPWWP",
+      "HBBBPWWP",
+      "HBBBPWWP",
+      "SBBSPPPP"
+    ],
+    "bed_feet_top": [
+      "BBBBBBBH",
+      "HHHBBBBH",
+      "HBBBBBBH",
+      "HBBBBBBH",
+      "HBBBBBBH",
+      "HBBBBBBH",
+      "HBBBBBBH",
+      "SBBBBBBS"
+    ],
+    "bed_head_side": [
+      "........",
+      "........",
+      "........",
+      "BBBBPPPP",
+      "SSSSPPPP",
+      "TTTTTTTT",
+      "DDDDDDDD",
+      "......TD"
+    ],
+    "bed_feet_side": [
+      "........",
+      "........",
+      "........",
+      "BBBBBBBB",
+      "SSSSSSSS",
+      "TTTTTTTT",
+      "DDDDDDDD",
+      "TD......"
+    ],
+    "bed_head_end": [
+      "........",
+      "........",
+      "........",
+      "WWWWWWWW",
+      "PPPPPPPP",
+      "TTTTTTTT",
+      "DDDDDDDD",
+      "TD....TD"
+    ],
+    "bed_feet_end": [
+      "........",
+      "........",
+      "........",
+      "BBBBBBBB",
+      "SSSSSSSS",
+      "TTTTTTTT",
+      "DDDDDDDD",
+      "TD....TD"
+    ],
+    "bed": [
+      "........",
+      ".....WW.",
+      "...HWWPP",
+      "..HHBBPT",
+      ".HBBBTTD",
+      "HBBTTD..",
+      "TTTD....",
+      "TD......"
+    ],
+    "iron_block": [
+      "HHHHHHHB",
+      "HHHBBBBB",
+      "HHBBBBBB",
+      "HBBBBBBS",
+      "HBBBBBBS",
+      "HBBBBBBS",
+      "HBBBBBBS",
+      "BSSSSSSS"
+    ],
+    "diamond_block": [
+      "BBHHHHBB",
+      "BHHBBBBS",
+      "HHBBBBBS",
+      "HBBBBBBS",
+      "HBBBBBSS",
+      "BBBBBSSB",
+      "BBBBSSBB",
+      "BSSSSBBB"
+    ],
+    "emerald_block": [
+      "HHHHHHHB",
+      "HBBHHBBS",
+      "HBHHBBBS",
+      "HBHBBBSS",
+      "HBHBBBSS",
+      "HBBBBBSS",
+      "BBBBBSSS",
+      "BSSSSSSS"
+    ],
+    "coal_block": [
+      "BBBBHHBB",
+      "BBBHHBBB",
+      "BBBBBSSB",
+      "BBSBBSSB",
+      "BSSBBBBB",
+      "BBBBHHBB",
+      "HBBBBBBB",
+      "BBBSSBBB"
+    ],
+    "lapis_block": [
+      "BBBHHBBB",
+      "BBHHBBBS",
+      "BBBBSSSB",
+      "BBSBBBBB",
+      "HBBBHHBB",
+      "HBBHHBBB",
+      "BBBBBBSS",
+      "BSSBBBBB"
+    ],
+    "redstone_block": [
+      "BBBBHHBB",
+      "BBBHHBBB",
+      "BHHBBBBB",
+      "HBBBSSBB",
+      "BBSSBBBB",
+      "BSBBBBHH",
+      "BBBBHHHB",
+      "SBBBBBBB"
+    ]
+  },
+  "assets": {
+    "assets/minecraft/textures/blocks/stone.png": {
+      "group": "Building",
+      "matrix": "stone",
+      "palette": {
+        "H": "#92949A",
+        "B": "#84878F",
+        "S": "#757982"
+      }
+    },
+    "assets/minecraft/textures/blocks/cobblestone.png": {
+      "group": "Building",
+      "matrix": "cobblestone",
+      "palette": {
+        "H": "#A0A1A2",
+        "B": "#83868A",
+        "S": "#62666D"
+      }
+    },
+    "assets/minecraft/textures/blocks/stonebrick.png": {
+      "group": "Building",
+      "matrix": "stonebrick",
+      "palette": {
+        "H": "#9B9D9F",
+        "B": "#888A8E",
+        "S": "#666A70"
+      }
+    },
+    "assets/minecraft/textures/blocks/stonebrick_cracked.png": {
+      "group": "Building",
+      "matrix": "stonebrick_cracked",
+      "palette": {
+        "H": "#999A9B",
+        "B": "#88898D",
+        "S": "#69696D"
+      }
+    },
+    "assets/minecraft/textures/blocks/stonebrick_carved.png": {
+      "group": "Building",
+      "matrix": "stonebrick_carved",
+      "palette": {
+        "H": "#A2A1A1",
+        "B": "#85878A",
+        "S": "#676970"
+      }
+    },
+    "assets/minecraft/textures/blocks/bedrock.png": {
+      "group": "Building",
+      "matrix": "bedrock",
+      "palette": {
+        "H": "#77757B",
+        "B": "#504F57",
+        "S": "#393840"
+      }
+    },
+    "assets/minecraft/textures/blocks/dirt.png": {
+      "group": "Building",
+      "matrix": "dirt",
+      "palette": {
+        "H": "#9A7052",
+        "B": "#876044",
+        "S": "#704D38"
+      }
+    },
+    "assets/minecraft/textures/blocks/grass_top.png": {
+      "group": "Building",
+      "matrix": "grass_top",
+      "palette": {
+        "H": "#C0C0C0",
+        "B": "#B4B4B4",
+        "S": "#A6A6A6"
+      }
+    },
+    "assets/minecraft/textures/blocks/gravel.png": {
+      "group": "Building",
+      "matrix": "gravel",
+      "palette": {
+        "H": "#A8A4A1",
+        "B": "#908C8D",
+        "S": "#77747C"
+      }
+    },
+    "assets/minecraft/textures/blocks/sand.png": {
+      "group": "Building",
+      "matrix": "sand",
+      "palette": {
+        "H": "#E6D9AF",
+        "B": "#DCD0A7",
+        "S": "#CEC29A"
+      }
+    },
+    "assets/minecraft/textures/blocks/hardened_clay.png": {
+      "group": "Building",
+      "matrix": "hardened_clay",
+      "palette": {
+        "H": "#AE7962",
+        "B": "#A57058",
+        "S": "#98674F"
+      }
+    },
+    "assets/minecraft/textures/blocks/brick.png": {
+      "group": "Building",
+      "matrix": "brick",
+      "palette": {
+        "H": "#C38569",
+        "B": "#AE6553",
+        "S": "#795850"
+      }
+    },
+    "assets/minecraft/textures/blocks/quartz_block_side.png": {
+      "group": "Building",
+      "matrix": "quartz_block_side",
+      "palette": {
+        "H": "#F2EAE2",
+        "B": "#E6DDD5",
+        "S": "#DBCEC8"
+      }
+    },
+    "assets/minecraft/textures/blocks/quartz_block_top.png": {
+      "group": "Building",
+      "matrix": "quartz_block_top",
+      "palette": {
+        "H": "#F7F0E6",
+        "B": "#EDE5DA",
+        "S": "#DDD4CB"
+      }
+    },
+    "assets/minecraft/textures/blocks/quartz_block_bottom.png": {
+      "group": "Building",
+      "matrix": "quartz_block_bottom",
+      "palette": {
+        "H": "#E6DED5",
+        "B": "#DAD1C8",
+        "S": "#CBC1B9"
+      }
+    },
+    "assets/minecraft/textures/blocks/stonebrick_mossy.png": {
+      "group": "Building",
+      "matrix": "stonebrick_mossy",
+      "palette": {
+        "H": "#9A9C99",
+        "B": "#85898A",
+        "S": "#676C70",
+        "M": "#78805C"
+      }
+    },
+    "assets/minecraft/textures/blocks/grass_side.png": {
+      "group": "Building",
+      "matrix": "grass_side",
+      "palette": {
+        "H": "#997351",
+        "B": "#876044",
+        "S": "#704D38",
+        "G": "#809C54",
+        "L": "#92A65E"
+      }
+    },
+    "assets/minecraft/textures/blocks/grass_side_overlay.png": {
+      "group": "Building",
+      "matrix": "grass_side_overlay",
+      "palette": {
+        "H": "#B8B8B8",
+        "B": "#AAAAAA"
+      }
+    },
+    "assets/minecraft/textures/blocks/hardened_clay_stained_white.png": {
+      "group": "Clay",
+      "matrix": "fired_clay",
+      "palette": {
+        "H": "#D4BEAB",
+        "B": "#CDB6A5",
+        "S": "#AC988E"
+      }
+    },
+    "assets/minecraft/textures/blocks/glass_white.png": {
+      "group": "Glass",
+      "matrix": "tinted_pane",
+      "palette": {
+        "H": "#EBE8DA",
+        "C": "#E9E8DD",
+        "B": "#C3C0BB"
+      },
+      "opacity": {
+        "H": 184,
+        "B": 162,
+        "C": 82
+      }
+    },
+    "assets/minecraft/textures/blocks/hardened_clay_stained_orange.png": {
+      "group": "Clay",
+      "matrix": "fired_clay",
+      "palette": {
+        "H": "#D48C58",
+        "B": "#CD7B42",
+        "S": "#AC693F"
+      }
+    },
+    "assets/minecraft/textures/blocks/glass_orange.png": {
+      "group": "Glass",
+      "matrix": "tinted_pane",
+      "palette": {
+        "H": "#EB944D",
+        "C": "#E98435",
+        "B": "#C37034"
+      },
+      "opacity": {
+        "H": 184,
+        "B": 162,
+        "C": 82
+      }
+    },
+    "assets/minecraft/textures/blocks/hardened_clay_stained_magenta.png": {
+      "group": "Clay",
+      "matrix": "fired_clay",
+      "palette": {
+        "H": "#C4788B",
+        "B": "#BA637F",
+        "S": "#9D5570"
+      }
+    },
+    "assets/minecraft/textures/blocks/glass_magenta.png": {
+      "group": "Glass",
+      "matrix": "tinted_pane",
+      "palette": {
+        "H": "#D072A5",
+        "C": "#C85C9D",
+        "B": "#A85088"
+      },
+      "opacity": {
+        "H": 184,
+        "B": 162,
+        "C": 82
+      }
+    },
+    "assets/minecraft/textures/blocks/hardened_clay_stained_light_blue.png": {
+      "group": "Clay",
+      "matrix": "fired_clay",
+      "palette": {
+        "H": "#A0ADAC",
+        "B": "#90A2A6",
+        "S": "#7B888F"
+      }
+    },
+    "assets/minecraft/textures/blocks/glass_light_blue.png": {
+      "group": "Glass",
+      "matrix": "tinted_pane",
+      "palette": {
+        "H": "#95CBDC",
+        "C": "#82C6DF",
+        "B": "#70A5BC"
+      },
+      "opacity": {
+        "H": 184,
+        "B": 162,
+        "C": 82
+      }
+    },
+    "assets/minecraft/textures/blocks/hardened_clay_stained_yellow.png": {
+      "group": "Clay",
+      "matrix": "fired_clay",
+      "palette": {
+        "H": "#D4AE63",
+        "B": "#CDA34F",
+        "S": "#AC8949"
+      }
+    },
+    "assets/minecraft/textures/blocks/glass_yellow.png": {
+      "group": "Glass",
+      "matrix": "tinted_pane",
+      "palette": {
+        "H": "#EBCE60",
+        "C": "#E9C94B",
+        "B": "#C3A746"
+      },
+      "opacity": {
+        "H": 184,
+        "B": 162,
+        "C": 82
+      }
+    },
+    "assets/minecraft/textures/blocks/hardened_clay_stained_lime.png": {
+      "group": "Clay",
+      "matrix": "fired_clay",
+      "palette": {
+        "H": "#A1AE63",
+        "B": "#91A34F",
+        "S": "#7C8949"
+      }
+    },
+    "assets/minecraft/textures/blocks/glass_lime.png": {
+      "group": "Glass",
+      "matrix": "tinted_pane",
+      "palette": {
+        "H": "#96CD60",
+        "C": "#83C84B",
+        "B": "#71A646"
+      },
+      "opacity": {
+        "H": 184,
+        "B": 162,
+        "C": 82
+      }
+    },
+    "assets/minecraft/textures/blocks/hardened_clay_stained_pink.png": {
+      "group": "Clay",
+      "matrix": "fired_clay",
+      "palette": {
+        "H": "#D49592",
+        "B": "#CD8587",
+        "S": "#AC7176"
+      }
+    },
+    "assets/minecraft/textures/blocks/glass_pink.png": {
+      "group": "Glass",
+      "matrix": "tinted_pane",
+      "palette": {
+        "H": "#EAA2B0",
+        "C": "#E895AA",
+        "B": "#C27D92"
+      },
+      "opacity": {
+        "H": 184,
+        "B": 162,
+        "C": 82
+      }
+    },
+    "assets/minecraft/textures/blocks/hardened_clay_stained_gray.png": {
+      "group": "Clay",
+      "matrix": "fired_clay",
+      "palette": {
+        "H": "#98867E",
+        "B": "#86736F",
+        "S": "#736263"
+      }
+    },
+    "assets/minecraft/textures/blocks/glass_gray.png": {
+      "group": "Glass",
+      "matrix": "tinted_pane",
+      "palette": {
+        "H": "#86898D",
+        "C": "#707781",
+        "B": "#626571"
+      },
+      "opacity": {
+        "H": 184,
+        "B": 162,
+        "C": 82
+      }
+    },
+    "assets/minecraft/textures/blocks/hardened_clay_stained_silver.png": {
+      "group": "Clay",
+      "matrix": "fired_clay",
+      "palette": {
+        "H": "#B6A49A",
+        "B": "#AA9790",
+        "S": "#907F7D"
+      }
+    },
+    "assets/minecraft/textures/blocks/glass_silver.png": {
+      "group": "Glass",
+      "matrix": "tinted_pane",
+      "palette": {
+        "H": "#BABCBC",
+        "C": "#AEB4B9",
+        "B": "#93969E"
+      },
+      "opacity": {
+        "H": 184,
+        "B": 162,
+        "C": 82
+      }
+    },
+    "assets/minecraft/textures/blocks/hardened_clay_stained_cyan.png": {
+      "group": "Clay",
+      "matrix": "fired_clay",
+      "palette": {
+        "H": "#749086",
+        "B": "#5B8079",
+        "S": "#516D6B"
+      }
+    },
+    "assets/minecraft/textures/blocks/glass_cyan.png": {
+      "group": "Glass",
+      "matrix": "tinted_pane",
+      "palette": {
+        "H": "#489C9B",
+        "C": "#278E92",
+        "B": "#27787F"
+      },
+      "opacity": {
+        "H": 184,
+        "B": 162,
+        "C": 82
+      }
+    },
+    "assets/minecraft/textures/blocks/hardened_clay_stained_purple.png": {
+      "group": "Clay",
+      "matrix": "fired_clay",
+      "palette": {
+        "H": "#B27694",
+        "B": "#A56189",
+        "S": "#8C5478"
+      }
+    },
+    "assets/minecraft/textures/blocks/glass_purple.png": {
+      "group": "Glass",
+      "matrix": "tinted_pane",
+      "palette": {
+        "H": "#B26FB2",
+        "C": "#A558AD",
+        "B": "#8C4D94"
+      },
+      "opacity": {
+        "H": 184,
+        "B": 162,
+        "C": 82
+      }
+    },
+    "assets/minecraft/textures/blocks/hardened_clay_stained_blue.png": {
+      "group": "Clay",
+      "matrix": "fired_clay",
+      "palette": {
+        "H": "#837CA4",
+        "B": "#6D689C",
+        "S": "#5F5987"
+      }
+    },
+    "assets/minecraft/textures/blocks/glass_blue.png": {
+      "group": "Glass",
+      "matrix": "tinted_pane",
+      "palette": {
+        "H": "#6279CE",
+        "C": "#4664CE",
+        "B": "#4056AF"
+      },
+      "opacity": {
+        "H": 184,
+        "B": 162,
+        "C": 82
+      }
+    },
+    "assets/minecraft/textures/blocks/hardened_clay_stained_brown.png": {
+      "group": "Clay",
+      "matrix": "fired_clay",
+      "palette": {
+        "H": "#A6795C",
+        "B": "#966446",
+        "S": "#805642"
+      }
+    },
+    "assets/minecraft/textures/blocks/glass_brown.png": {
+      "group": "Glass",
+      "matrix": "tinted_pane",
+      "palette": {
+        "H": "#9D7352",
+        "C": "#8C5D3B",
+        "B": "#785139"
+      },
+      "opacity": {
+        "H": 184,
+        "B": 162,
+        "C": 82
+      }
+    },
+    "assets/minecraft/textures/blocks/hardened_clay_stained_green.png": {
+      "group": "Clay",
+      "matrix": "fired_clay",
+      "palette": {
+        "H": "#869768",
+        "B": "#708855",
+        "S": "#62734E"
+      }
+    },
+    "assets/minecraft/textures/blocks/glass_green.png": {
+      "group": "Glass",
+      "matrix": "tinted_pane",
+      "palette": {
+        "H": "#67A668",
+        "C": "#4C9A55",
+        "B": "#45814E"
+      },
+      "opacity": {
+        "H": 184,
+        "B": 162,
+        "C": 82
+      }
+    },
+    "assets/minecraft/textures/blocks/hardened_clay_stained_red.png": {
+      "group": "Clay",
+      "matrix": "fired_clay",
+      "palette": {
+        "H": "#CB6E61",
+        "B": "#C3574D",
+        "S": "#A44C48"
+      }
+    },
+    "assets/minecraft/textures/blocks/glass_red.png": {
+      "group": "Glass",
+      "matrix": "tinted_pane",
+      "palette": {
+        "H": "#DD615D",
+        "C": "#D84848",
+        "B": "#B54044"
+      },
+      "opacity": {
+        "H": 184,
+        "B": 162,
+        "C": 82
+      }
+    },
+    "assets/minecraft/textures/blocks/hardened_clay_stained_black.png": {
+      "group": "Clay",
+      "matrix": "fired_clay",
+      "palette": {
+        "H": "#78645C",
+        "B": "#604B46",
+        "S": "#554242"
+      }
+    },
+    "assets/minecraft/textures/blocks/glass_black.png": {
+      "group": "Glass",
+      "matrix": "tinted_pane",
+      "palette": {
+        "H": "#505152",
+        "C": "#30343B",
+        "B": "#2F3039"
+      },
+      "opacity": {
+        "H": 184,
+        "B": 162,
+        "C": 82
+      }
+    },
+    "assets/minecraft/textures/blocks/log_oak.png": {
+      "group": "Timber",
+      "matrix": "bark",
+      "palette": {
+        "H": "#7D6852",
+        "B": "#66503B",
+        "S": "#5A4639"
+      }
+    },
+    "assets/minecraft/textures/blocks/log_oak_top.png": {
+      "group": "Timber",
+      "matrix": "end_grain",
+      "palette": {
+        "H": "#BB9064",
+        "B": "#AF8050",
+        "S": "#946D4A"
+      }
+    },
+    "assets/minecraft/textures/blocks/planks_spruce.png": {
+      "group": "Timber",
+      "matrix": "board",
+      "palette": {
+        "H": "#8C6E53",
+        "B": "#78573C",
+        "S": "#684C3A",
+        "J": "#5D4534"
+      }
+    },
+    "assets/minecraft/textures/blocks/log_spruce.png": {
+      "group": "Timber",
+      "matrix": "bark",
+      "palette": {
+        "H": "#6C5C4C",
+        "B": "#514234",
+        "S": "#493B34"
+      }
+    },
+    "assets/minecraft/textures/blocks/log_spruce_top.png": {
+      "group": "Timber",
+      "matrix": "end_grain",
+      "palette": {
+        "H": "#8C6E53",
+        "B": "#78573C",
+        "S": "#684C3A"
+      }
+    },
+    "assets/minecraft/textures/blocks/planks_birch.png": {
+      "group": "Timber",
+      "matrix": "board",
+      "palette": {
+        "H": "#DEC99B",
+        "B": "#D9C392",
+        "S": "#B6A27F",
+        "J": "#9B8A6B"
+      }
+    },
+    "assets/minecraft/textures/blocks/log_birch.png": {
+      "group": "Timber",
+      "matrix": "birch_bark",
+      "palette": {
+        "H": "#DDDCD2",
+        "B": "#CFCFC6",
+        "S": "#645E5B"
+      }
+    },
+    "assets/minecraft/textures/blocks/log_birch_top.png": {
+      "group": "Timber",
+      "matrix": "end_grain",
+      "palette": {
+        "H": "#DEC99B",
+        "B": "#D9C392",
+        "S": "#B6A27F"
+      }
+    },
+    "assets/minecraft/textures/blocks/planks_jungle.png": {
+      "group": "Timber",
+      "matrix": "board",
+      "palette": {
+        "H": "#C19374",
+        "B": "#B78363",
+        "S": "#9B6F59",
+        "J": "#85614D"
+      }
+    },
+    "assets/minecraft/textures/blocks/log_jungle.png": {
+      "group": "Timber",
+      "matrix": "bark",
+      "palette": {
+        "H": "#897857",
+        "B": "#746341",
+        "S": "#65553E"
+      }
+    },
+    "assets/minecraft/textures/blocks/log_jungle_top.png": {
+      "group": "Timber",
+      "matrix": "end_grain",
+      "palette": {
+        "H": "#C19374",
+        "B": "#B78363",
+        "S": "#9B6F59"
+      }
+    },
+    "assets/minecraft/textures/blocks/planks_acacia.png": {
+      "group": "Timber",
+      "matrix": "board",
+      "palette": {
+        "H": "#C27B57",
+        "B": "#B86741",
+        "S": "#9B593E",
+        "J": "#864F37"
+      }
+    },
+    "assets/minecraft/textures/blocks/log_acacia.png": {
+      "group": "Timber",
+      "matrix": "bark",
+      "palette": {
+        "H": "#817B71",
+        "B": "#6A665F",
+        "S": "#5D5856"
+      }
+    },
+    "assets/minecraft/textures/blocks/log_acacia_top.png": {
+      "group": "Timber",
+      "matrix": "end_grain",
+      "palette": {
+        "H": "#C27B57",
+        "B": "#B86741",
+        "S": "#9B593E"
+      }
+    },
+    "assets/minecraft/textures/blocks/planks_big_oak.png": {
+      "group": "Timber",
+      "matrix": "board",
+      "palette": {
+        "H": "#785F49",
+        "B": "#604530",
+        "S": "#553D30",
+        "J": "#4D392C"
+      }
+    },
+    "assets/minecraft/textures/blocks/log_big_oak.png": {
+      "group": "Timber",
+      "matrix": "bark",
+      "palette": {
+        "H": "#6A5B4D",
+        "B": "#4F4035",
+        "S": "#473934"
+      }
+    },
+    "assets/minecraft/textures/blocks/log_big_oak_top.png": {
+      "group": "Timber",
+      "matrix": "end_grain",
+      "palette": {
+        "H": "#785F49",
+        "B": "#604530",
+        "S": "#553D30"
+      }
+    },
+    "assets/minecraft/textures/blocks/coal_ore.png": {
+      "group": "Ores",
+      "matrix": "deposit0",
+      "palette": {
+        "H": "#94969B",
+        "B": "#85888F",
+        "S": "#767B84",
+        "F": "#505058",
+        "Q": "#32343B",
+        "G": "#23252B"
+      }
+    },
+    "assets/minecraft/textures/blocks/coal_block.png": {
+      "group": "Minerals",
+      "matrix": "coal_block",
+      "palette": {
+        "H": "#505058",
+        "B": "#32343B",
+        "S": "#23252B"
+      }
+    },
+    "assets/minecraft/textures/blocks/iron_ore.png": {
+      "group": "Ores",
+      "matrix": "deposit1",
+      "palette": {
+        "H": "#94969B",
+        "B": "#85888F",
+        "S": "#767B84",
+        "F": "#E0B5A0",
+        "Q": "#BF9281",
+        "G": "#977768"
+      }
+    },
+    "assets/minecraft/textures/blocks/iron_block.png": {
+      "group": "Minerals",
+      "matrix": "iron_block",
+      "palette": {
+        "H": "#DAE0E2",
+        "B": "#BEC8CC",
+        "S": "#9AA9B1"
+      }
+    },
+    "assets/minecraft/textures/blocks/gold_ore.png": {
+      "group": "Ores",
+      "matrix": "deposit2",
+      "palette": {
+        "H": "#94969B",
+        "B": "#85888F",
+        "S": "#767B84",
+        "F": "#FADD68",
+        "Q": "#DCB34C",
+        "G": "#9A782E"
+      }
+    },
+    "assets/minecraft/textures/blocks/gold_block.png": {
+      "group": "Minerals",
+      "matrix": "ingot_face",
+      "palette": {
+        "H": "#FADD68",
+        "B": "#DCB34C",
+        "S": "#9A782E"
+      }
+    },
+    "assets/minecraft/textures/blocks/diamond_ore.png": {
+      "group": "Ores",
+      "matrix": "deposit0",
+      "palette": {
+        "H": "#94969B",
+        "B": "#85888F",
+        "S": "#767B84",
+        "F": "#94EFEC",
+        "Q": "#38CADA",
+        "G": "#247C94"
+      }
+    },
+    "assets/minecraft/textures/blocks/diamond_block.png": {
+      "group": "Minerals",
+      "matrix": "diamond_block",
+      "palette": {
+        "H": "#94EFEC",
+        "B": "#38CADA",
+        "S": "#247C94"
+      }
+    },
+    "assets/minecraft/textures/blocks/emerald_ore.png": {
+      "group": "Ores",
+      "matrix": "deposit1",
+      "palette": {
+        "H": "#94969B",
+        "B": "#85888F",
+        "S": "#767B84",
+        "F": "#78DBA3",
+        "Q": "#32B477",
+        "G": "#1B805D"
+      }
+    },
+    "assets/minecraft/textures/blocks/emerald_block.png": {
+      "group": "Minerals",
+      "matrix": "emerald_block",
+      "palette": {
+        "H": "#78DBA3",
+        "B": "#32B477",
+        "S": "#1B805D"
+      }
+    },
+    "assets/minecraft/textures/blocks/redstone_ore.png": {
+      "group": "Ores",
+      "matrix": "deposit2",
+      "palette": {
+        "H": "#94969B",
+        "B": "#85888F",
+        "S": "#767B84",
+        "F": "#EB7065",
+        "Q": "#C24447",
+        "G": "#852F3C"
+      }
+    },
+    "assets/minecraft/textures/blocks/redstone_block.png": {
+      "group": "Minerals",
+      "matrix": "redstone_block",
+      "palette": {
+        "H": "#EB7065",
+        "B": "#C24447",
+        "S": "#852F3C"
+      }
+    },
+    "assets/minecraft/textures/blocks/lapis_ore.png": {
+      "group": "Ores",
+      "matrix": "deposit0",
+      "palette": {
+        "H": "#94969B",
+        "B": "#85888F",
+        "S": "#767B84",
+        "F": "#6B94D7",
+        "Q": "#416CB2",
+        "G": "#30477C"
+      }
+    },
+    "assets/minecraft/textures/blocks/lapis_block.png": {
+      "group": "Minerals",
+      "matrix": "lapis_block",
+      "palette": {
+        "H": "#6B94D7",
+        "B": "#416CB2",
+        "S": "#30477C"
+      }
+    },
+    "assets/minecraft/textures/blocks/quartz_ore.png": {
+      "group": "Ores",
+      "matrix": "deposit1",
+      "palette": {
+        "H": "#A35B52",
+        "B": "#874640",
+        "S": "#71383C",
+        "F": "#F4E7DF",
+        "Q": "#D8C7BD",
+        "G": "#A99499"
+      }
+    },
+    "assets/minecraft/textures/items/wood_pickaxe.png": {
+      "group": "Tools",
+      "matrix": "pickaxe",
+      "palette": {
+        "H": "#D09F69",
+        "B": "#AC7C4D",
+        "S": "#805636",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/wood_axe.png": {
+      "group": "Tools",
+      "matrix": "axe",
+      "palette": {
+        "H": "#D09F69",
+        "B": "#AC7C4D",
+        "S": "#805636",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/wood_shovel.png": {
+      "group": "Tools",
+      "matrix": "shovel",
+      "palette": {
+        "H": "#D09F69",
+        "B": "#AC7C4D",
+        "S": "#805636",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/wood_hoe.png": {
+      "group": "Tools",
+      "matrix": "hoe",
+      "palette": {
+        "H": "#D09F69",
+        "B": "#AC7C4D",
+        "S": "#805636",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/stone_pickaxe.png": {
+      "group": "Tools",
+      "matrix": "pickaxe",
+      "palette": {
+        "H": "#ADB1B7",
+        "B": "#838995",
+        "S": "#545B68",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/stone_axe.png": {
+      "group": "Tools",
+      "matrix": "axe",
+      "palette": {
+        "H": "#ADB1B7",
+        "B": "#838995",
+        "S": "#545B68",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/stone_shovel.png": {
+      "group": "Tools",
+      "matrix": "shovel",
+      "palette": {
+        "H": "#ADB1B7",
+        "B": "#838995",
+        "S": "#545B68",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/stone_hoe.png": {
+      "group": "Tools",
+      "matrix": "hoe",
+      "palette": {
+        "H": "#ADB1B7",
+        "B": "#838995",
+        "S": "#545B68",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/iron_pickaxe.png": {
+      "group": "Tools",
+      "matrix": "pickaxe",
+      "palette": {
+        "H": "#EEF2F4",
+        "B": "#BECBD4",
+        "S": "#728795",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/iron_axe.png": {
+      "group": "Tools",
+      "matrix": "axe",
+      "palette": {
+        "H": "#EEF2F4",
+        "B": "#BECBD4",
+        "S": "#728795",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/iron_shovel.png": {
+      "group": "Tools",
+      "matrix": "shovel",
+      "palette": {
+        "H": "#EEF2F4",
+        "B": "#BECBD4",
+        "S": "#728795",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/iron_hoe.png": {
+      "group": "Tools",
+      "matrix": "hoe",
+      "palette": {
+        "H": "#EEF2F4",
+        "B": "#BECBD4",
+        "S": "#728795",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/gold_pickaxe.png": {
+      "group": "Tools",
+      "matrix": "pickaxe",
+      "palette": {
+        "H": "#FBEA89",
+        "B": "#DEB044",
+        "S": "#97662D",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/gold_axe.png": {
+      "group": "Tools",
+      "matrix": "axe",
+      "palette": {
+        "H": "#FBEA89",
+        "B": "#DEB044",
+        "S": "#97662D",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/gold_shovel.png": {
+      "group": "Tools",
+      "matrix": "shovel",
+      "palette": {
+        "H": "#FBEA89",
+        "B": "#DEB044",
+        "S": "#97662D",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/gold_hoe.png": {
+      "group": "Tools",
+      "matrix": "hoe",
+      "palette": {
+        "H": "#FBEA89",
+        "B": "#DEB044",
+        "S": "#97662D",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/diamond_pickaxe.png": {
+      "group": "Tools",
+      "matrix": "pickaxe",
+      "palette": {
+        "H": "#B0F3F3",
+        "B": "#38CEDA",
+        "S": "#167C93",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/diamond_axe.png": {
+      "group": "Tools",
+      "matrix": "axe",
+      "palette": {
+        "H": "#B0F3F3",
+        "B": "#38CEDA",
+        "S": "#167C93",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/diamond_shovel.png": {
+      "group": "Tools",
+      "matrix": "shovel",
+      "palette": {
+        "H": "#B0F3F3",
+        "B": "#38CEDA",
+        "S": "#167C93",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/diamond_hoe.png": {
+      "group": "Tools",
+      "matrix": "hoe",
+      "palette": {
+        "H": "#B0F3F3",
+        "B": "#38CEDA",
+        "S": "#167C93",
+        "W": "#AA794E",
+        "w": "#664832"
+      }
+    },
+    "assets/minecraft/textures/items/shears.png": {
+      "group": "Tools",
+      "matrix": "shears",
+      "palette": {
+        "H": "#EFF2F4",
+        "B": "#B2C2CE",
+        "S": "#698090",
+        "R": "#AA574C"
+      }
+    },
+    "assets/minecraft/textures/items/bow_standby.png": {
+      "group": "Ranged",
+      "matrix": "bow_standby",
+      "palette": {
+        "H": "#D9A26B",
+        "B": "#9B6849",
+        "S": "#634631",
+        "T": "#E8DACA",
+        "A": "#BDC7C9",
+        "D": "#A17D5D"
+      }
+    },
+    "assets/minecraft/textures/items/bow_pulling_0.png": {
+      "group": "Ranged",
+      "matrix": "bow_pulling_0",
+      "palette": {
+        "H": "#D9A26B",
+        "B": "#9B6849",
+        "S": "#634631",
+        "T": "#E8DACA",
+        "A": "#BDC7C9",
+        "D": "#A17D5D"
+      }
+    },
+    "assets/minecraft/textures/items/bow_pulling_1.png": {
+      "group": "Ranged",
+      "matrix": "bow_pulling_1",
+      "palette": {
+        "H": "#D9A26B",
+        "B": "#9B6849",
+        "S": "#634631",
+        "T": "#E8DACA",
+        "A": "#BDC7C9",
+        "D": "#A17D5D"
+      }
+    },
+    "assets/minecraft/textures/items/bow_pulling_2.png": {
+      "group": "Ranged",
+      "matrix": "bow_pulling_2",
+      "palette": {
+        "H": "#D9A26B",
+        "B": "#9B6849",
+        "S": "#634631",
+        "T": "#E8DACA",
+        "A": "#BDC7C9",
+        "D": "#A17D5D"
+      }
+    },
+    "assets/minecraft/textures/items/arrow.png": {
+      "group": "Ranged",
+      "matrix": "arrow",
+      "palette": {
+        "H": "#DCE4E6",
+        "B": "#8B9DA9",
+        "W": "#A17D5D",
+        "D": "#AFB6B7"
+      }
+    },
+    "assets/minecraft/textures/items/apple.png": {
+      "group": "Utility",
+      "matrix": "apple",
+      "palette": {
+        "H": "#ED7962",
+        "B": "#CD493F",
+        "S": "#8F3340",
+        "T": "#5C4134",
+        "L": "#809552"
+      }
+    },
+    "assets/minecraft/textures/items/apple_golden.png": {
+      "group": "Utility",
+      "matrix": "apple_golden",
+      "palette": {
+        "H": "#FFF0A3",
+        "B": "#EABB4C",
+        "S": "#AB772D",
+        "T": "#735536",
+        "L": "#98A052"
+      }
+    },
+    "assets/minecraft/textures/items/fireball.png": {
+      "group": "Utility",
+      "matrix": "fireball",
+      "palette": {
+        "H": "#F08337",
+        "Y": "#FADD76",
+        "B": "#C85233",
+        "S": "#694049"
+      }
+    },
+    "assets/minecraft/textures/items/ender_pearl.png": {
+      "group": "Utility",
+      "matrix": "ender_pearl",
+      "palette": {
+        "H": "#65C8B3",
+        "L": "#A2E1CF",
+        "B": "#298C83",
+        "S": "#23565F"
+      }
+    },
+    "assets/minecraft/textures/items/bucket_empty.png": {
+      "group": "Utility",
+      "matrix": "bucket_empty",
+      "palette": {
+        "H": "#D9E3E7",
+        "B": "#A1AFBA",
+        "S": "#637381"
+      }
+    },
+    "assets/minecraft/textures/items/bucket_water.png": {
+      "group": "Utility",
+      "matrix": "bucket_water",
+      "palette": {
+        "H": "#D9E3E7",
+        "B": "#A1AFBA",
+        "S": "#637381",
+        "L": "#8AD7F4",
+        "W": "#478BBF"
+      }
+    },
+    "assets/minecraft/textures/items/stick.png": {
+      "group": "Utility",
+      "matrix": "stick",
+      "palette": {
+        "H": "#BA8D60",
+        "B": "#7D573D"
+      }
+    },
+    "assets/minecraft/textures/items/feather.png": {
+      "group": "Utility",
+      "matrix": "feather",
+      "palette": {
+        "H": "#E5EAE4",
+        "B": "#BBC7C7",
+        "S": "#819299"
+      }
+    },
+    "assets/minecraft/textures/items/string.png": {
+      "group": "Utility",
+      "matrix": "string",
+      "palette": {
+        "H": "#E5E5DC",
+        "B": "#A6ACAC"
+      }
+    },
+    "assets/minecraft/textures/items/snowball.png": {
+      "group": "Utility",
+      "matrix": "snowball",
+      "palette": {
+        "H": "#F0F5F1",
+        "B": "#C7DCE0",
+        "S": "#94B1BD"
+      }
+    },
+    "assets/minecraft/textures/items/egg.png": {
+      "group": "Utility",
+      "matrix": "egg",
+      "palette": {
+        "H": "#F7E9CB",
+        "B": "#E1CEAB",
+        "S": "#BDA084"
+      }
+    },
+    "assets/minecraft/textures/items/flint_and_steel.png": {
+      "group": "Utility",
+      "matrix": "flint_and_steel",
+      "palette": {
+        "H": "#CFD5D4",
+        "B": "#8B999E",
+        "S": "#48505B"
+      }
+    },
+    "assets/minecraft/textures/items/bread.png": {
+      "group": "Utility",
+      "matrix": "bread",
+      "palette": {
+        "H": "#E9B875",
+        "B": "#C59353",
+        "S": "#94603B"
+      }
+    },
+    "assets/minecraft/textures/items/beef_cooked.png": {
+      "group": "Utility",
+      "matrix": "beef_cooked",
+      "palette": {
+        "H": "#C48664",
+        "B": "#9B614B",
+        "S": "#6D4440"
+      }
+    },
+    "assets/minecraft/textures/items/potion_bottle_drinkable.png": {
+      "group": "Utility",
+      "matrix": "potion_bottle_drinkable",
+      "palette": {
+        "T": "#96704F",
+        "H": "#CADCDF",
+        "B": "#93A7B1"
+      }
+    },
+    "assets/minecraft/textures/items/potion_bottle_empty.png": {
+      "group": "Utility",
+      "matrix": "potion_bottle_empty",
+      "palette": {
+        "T": "#96704F",
+        "H": "#CADCDF",
+        "B": "#93A7B1"
+      }
+    },
+    "assets/minecraft/textures/items/potion_bottle_splash.png": {
+      "group": "Utility",
+      "matrix": "potion_bottle_splash",
+      "palette": {
+        "T": "#96704F",
+        "H": "#CADCDF",
+        "B": "#93A7B1"
+      }
+    },
+    "assets/minecraft/textures/items/potion_overlay.png": {
+      "group": "Utility",
+      "matrix": "potion_overlay",
+      "palette": {
+        "H": "#F0F0F0",
+        "B": "#DDDDDD",
+        "S": "#B9B9B9"
+      }
+    },
+    "assets/minecraft/textures/blocks/bed_head_top.png": {
+      "group": "Bed",
+      "matrix": "bed_head_top",
+      "palette": {
+        "H": "#E1584F",
+        "B": "#BC3B40",
+        "S": "#8F3039",
+        "W": "#F1ECE3",
+        "P": "#D1CFC8",
+        "T": "#AA7853",
+        "D": "#74523E"
+      }
+    },
+    "assets/minecraft/textures/blocks/bed_feet_top.png": {
+      "group": "Bed",
+      "matrix": "bed_feet_top",
+      "palette": {
+        "H": "#E1584F",
+        "B": "#BC3B40",
+        "S": "#8F3039",
+        "W": "#F1ECE3",
+        "P": "#D1CFC8",
+        "T": "#AA7853",
+        "D": "#74523E"
+      }
+    },
+    "assets/minecraft/textures/blocks/bed_head_side.png": {
+      "group": "Bed",
+      "matrix": "bed_head_side",
+      "palette": {
+        "H": "#E1584F",
+        "B": "#BC3B40",
+        "S": "#8F3039",
+        "W": "#F1ECE3",
+        "P": "#D1CFC8",
+        "T": "#AA7853",
+        "D": "#74523E"
+      }
+    },
+    "assets/minecraft/textures/blocks/bed_feet_side.png": {
+      "group": "Bed",
+      "matrix": "bed_feet_side",
+      "palette": {
+        "H": "#E1584F",
+        "B": "#BC3B40",
+        "S": "#8F3039",
+        "W": "#F1ECE3",
+        "P": "#D1CFC8",
+        "T": "#AA7853",
+        "D": "#74523E"
+      }
+    },
+    "assets/minecraft/textures/blocks/bed_head_end.png": {
+      "group": "Bed",
+      "matrix": "bed_head_end",
+      "palette": {
+        "H": "#E1584F",
+        "B": "#BC3B40",
+        "S": "#8F3039",
+        "W": "#F1ECE3",
+        "P": "#D1CFC8",
+        "T": "#AA7853",
+        "D": "#74523E"
+      }
+    },
+    "assets/minecraft/textures/blocks/bed_feet_end.png": {
+      "group": "Bed",
+      "matrix": "bed_feet_end",
+      "palette": {
+        "H": "#E1584F",
+        "B": "#BC3B40",
+        "S": "#8F3039",
+        "W": "#F1ECE3",
+        "P": "#D1CFC8",
+        "T": "#AA7853",
+        "D": "#74523E"
+      }
+    },
+    "assets/minecraft/textures/items/bed.png": {
+      "group": "Bed",
+      "matrix": "bed",
+      "palette": {
+        "H": "#E1584F",
+        "B": "#BC3B40",
+        "S": "#8F3039",
+        "W": "#F1ECE3",
+        "P": "#D1CFC8",
+        "T": "#AA7853",
+        "D": "#74523E"
+      }
+    }
+  }
+}

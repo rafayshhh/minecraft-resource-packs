@@ -1,6 +1,6 @@
 # RafayShhh 8x8 Bedwars art direction
 
-**Status: provisional; repository owner review required.** The visual direction is a quiet deep-charcoal interface paired with crisp cyan diamond signals, controlled warm material colors, and deliberately sparse pixel clusters. The pack should feel modern and competitive through silhouette and value contrast, not through texture noise or excessive saturation. No in-game approval has occurred.
+**Gameplay artwork remains provisional.** The official pack identity is the owner-supplied crimson and charcoal portrait. The visual direction is a quiet deep-charcoal interface paired with crisp cyan diamond signals, controlled warm material colors, and deliberately sparse pixel clusters. The pack should feel modern and competitive through silhouette and value contrast, not through texture noise or excessive saturation. No in-game approval has occurred.
 
 ## Visual language
 

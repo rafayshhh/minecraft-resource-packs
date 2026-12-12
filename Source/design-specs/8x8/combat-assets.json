@@ -690,9 +690,9 @@
         "AAABAAAA"
       ],
       "palette": {
-        "A": "#69B8CE",
-        "B": "#5DAAC2",
-        "H": "#74BDD0"
+        "A": "#82C6DF",
+        "B": "#7AB7D0",
+        "H": "#8AC9DF"
       },
       "transparent_symbol": null,
       "expected_transparency": "opaque",
@@ -876,9 +876,9 @@
         "AAABAAAA"
       ],
       "palette": {
-        "A": "#3EABB0",
-        "B": "#379CA2",
-        "H": "#4CB1B4"
+        "A": "#278E92",
+        "B": "#27848A",
+        "H": "#369597"
       },
       "transparent_symbol": null,
       "expected_transparency": "opaque",
@@ -907,9 +907,9 @@
         "AAABAAAA"
       ],
       "palette": {
-        "A": "#8058B4",
-        "B": "#754FA7",
-        "H": "#8964B8"
+        "A": "#A558AD",
+        "B": "#9A53A2",
+        "H": "#AB62B1"
       },
       "transparent_symbol": null,
       "expected_transparency": "opaque",
@@ -938,9 +938,9 @@
         "AAABAAAA"
       ],
       "palette": {
-        "A": "#456FD0",
-        "B": "#3E65C0",
-        "H": "#5379D2"
+        "A": "#4664CE",
+        "B": "#435EC0",
+        "H": "#526DCF"
       },
       "transparent_symbol": null,
       "expected_transparency": "opaque",

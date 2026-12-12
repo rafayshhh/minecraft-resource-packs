@@ -10,11 +10,11 @@ A maintainable workspace for original Minecraft Java resource packs by RafayShhh
 | RafayShhh Bedwars | 1.8.9 | 16x16 | Development |
 | RafayShhh Bedwars | 1.8.9 | 32x32 | Development |
 
-Each includes one wool sample, oak planks, a short diamond sword, and an original pack icon. Native previews: [8x8](previews/RafayShhh-8x8-Bedwars-1.8.9.png), [16x16](previews/RafayShhh-16x16-Bedwars-1.8.9.png), [32x32](previews/RafayShhh-32x32-Bedwars-1.8.9.png). These are generated art previews, not screenshots of Minecraft.
+The 8x8 development pack contains 173 gameplay textures and the official crimson portrait icon. See the [Phase 4 gallery](Gallery/previews/8x8-phase-4/), [Minecraft screenshots](Gallery/screenshots/8x8-phase-4/) and [coverage report](Documentation/8x8-phase-4-report.md). The [16x16](Gallery/previews/RafayShhh-16x16-Bedwars-1.8.9.png) and [32x32](Gallery/previews/RafayShhh-32x32-Bedwars-1.8.9.png) editions remain sample packs.
 
 ## Compatibility and installation
 
-Target: Minecraft Java 1.8.9, resource pack format 1. Copy a built ZIP from `Builds/` into `.minecraft/resourcepacks`, open **Options → Resource Packs**, and activate it. The ZIP root contains `pack.mcmeta`, `pack.png`, and `assets/`. No Minecraft runtime test has been performed.
+Target: Minecraft Java 1.8.9, resource pack format 1. Copy a built ZIP from `Builds/` into `.minecraft/resourcepacks`, open **Options → Resource Packs**, and activate it. The ZIP root contains `pack.mcmeta`, `pack.png`, and `assets/`. The 8x8 ZIP has been tested in vanilla Java 1.8.9.
 
 ## Development
 
@@ -38,7 +38,7 @@ See [getting started](Documentation/getting-started.md), [architecture](Document
 - `Tools/`: deterministic image, preview, validation, build, audit, and scaffolding tools
 - `Tests/`: automated structural and reproducibility checks
 - `Documentation/`: contributor and technical guidance
-- `Gallery/`: generated previews and future in-game screenshots
+- `Gallery/`: generated previews and genuine in-game screenshots
 - `Builds/`: reproducible ZIPs and checksums (ignored by Git)
 
 ## Contributing and licensing
@@ -47,9 +47,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). MIT licensing applies to original toolin
 
 ## Roadmap
 
-1. Review the three visual directions in-game on Java 1.8.9.
-2. Expand approved samples across Bedwars blocks, ores, core items, particles, and GUI.
-3. Publish only after artwork licensing and full visual QA are resolved.
+See the [development roadmap](Documentation/roadmap.md) for armor, GUI and effects work.
 
 ## Credits
 

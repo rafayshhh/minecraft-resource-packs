@@ -512,11 +512,1938 @@
       "validation_status": "Awaiting owner review",
       "known_limitations": "Owner review and competitive match testing pending.",
       "provenance": "Original RafayShhh project pixel art."
+    },
+    {
+      "id": "stone",
+      "path": "assets/minecraft/textures/blocks/stone.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/stone.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "cobblestone",
+      "path": "assets/minecraft/textures/blocks/cobblestone.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/cobblestone.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "stonebrick",
+      "path": "assets/minecraft/textures/blocks/stonebrick.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/stonebrick.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "stonebrick_cracked",
+      "path": "assets/minecraft/textures/blocks/stonebrick_cracked.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/stonebrick_cracked.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "stonebrick_carved",
+      "path": "assets/minecraft/textures/blocks/stonebrick_carved.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/stonebrick_carved.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "bedrock",
+      "path": "assets/minecraft/textures/blocks/bedrock.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/bedrock.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "dirt",
+      "path": "assets/minecraft/textures/blocks/dirt.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/dirt.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "grass_top",
+      "path": "assets/minecraft/textures/blocks/grass_top.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/grass_top.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gravel",
+      "path": "assets/minecraft/textures/blocks/gravel.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/gravel.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "sand",
+      "path": "assets/minecraft/textures/blocks/sand.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/sand.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "hardened_clay",
+      "path": "assets/minecraft/textures/blocks/hardened_clay.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/hardened_clay.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "brick",
+      "path": "assets/minecraft/textures/blocks/brick.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/brick.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "quartz_block_side",
+      "path": "assets/minecraft/textures/blocks/quartz_block_side.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/quartz_block_side.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "quartz_block_top",
+      "path": "assets/minecraft/textures/blocks/quartz_block_top.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/quartz_block_top.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "quartz_block_bottom",
+      "path": "assets/minecraft/textures/blocks/quartz_block_bottom.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/quartz_block_bottom.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "stonebrick_mossy",
+      "path": "assets/minecraft/textures/blocks/stonebrick_mossy.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/stonebrick_mossy.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "grass_side",
+      "path": "assets/minecraft/textures/blocks/grass_side.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/grass_side.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "grass_side_overlay",
+      "path": "assets/minecraft/textures/blocks/grass_side_overlay.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/grass_side_overlay.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "hardened_clay_stained_white",
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_white.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/hardened_clay_stained_white.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "glass_white",
+      "path": "assets/minecraft/textures/blocks/glass_white.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/glass_white.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "hardened_clay_stained_orange",
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_orange.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/hardened_clay_stained_orange.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "glass_orange",
+      "path": "assets/minecraft/textures/blocks/glass_orange.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/glass_orange.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "hardened_clay_stained_magenta",
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_magenta.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/hardened_clay_stained_magenta.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "glass_magenta",
+      "path": "assets/minecraft/textures/blocks/glass_magenta.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/glass_magenta.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "hardened_clay_stained_light_blue",
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_light_blue.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/hardened_clay_stained_light_blue.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "glass_light_blue",
+      "path": "assets/minecraft/textures/blocks/glass_light_blue.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/glass_light_blue.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "hardened_clay_stained_yellow",
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_yellow.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/hardened_clay_stained_yellow.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "glass_yellow",
+      "path": "assets/minecraft/textures/blocks/glass_yellow.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/glass_yellow.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "hardened_clay_stained_lime",
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_lime.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/hardened_clay_stained_lime.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "glass_lime",
+      "path": "assets/minecraft/textures/blocks/glass_lime.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/glass_lime.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "hardened_clay_stained_pink",
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_pink.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/hardened_clay_stained_pink.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "glass_pink",
+      "path": "assets/minecraft/textures/blocks/glass_pink.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/glass_pink.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "hardened_clay_stained_gray",
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_gray.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/hardened_clay_stained_gray.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "glass_gray",
+      "path": "assets/minecraft/textures/blocks/glass_gray.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/glass_gray.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "hardened_clay_stained_silver",
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_silver.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/hardened_clay_stained_silver.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "glass_silver",
+      "path": "assets/minecraft/textures/blocks/glass_silver.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/glass_silver.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "hardened_clay_stained_cyan",
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_cyan.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/hardened_clay_stained_cyan.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "glass_cyan",
+      "path": "assets/minecraft/textures/blocks/glass_cyan.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/glass_cyan.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "hardened_clay_stained_purple",
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_purple.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/hardened_clay_stained_purple.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "glass_purple",
+      "path": "assets/minecraft/textures/blocks/glass_purple.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/glass_purple.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "hardened_clay_stained_blue",
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_blue.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/hardened_clay_stained_blue.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "glass_blue",
+      "path": "assets/minecraft/textures/blocks/glass_blue.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/glass_blue.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "hardened_clay_stained_brown",
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_brown.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/hardened_clay_stained_brown.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "glass_brown",
+      "path": "assets/minecraft/textures/blocks/glass_brown.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/glass_brown.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "hardened_clay_stained_green",
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_green.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/hardened_clay_stained_green.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "glass_green",
+      "path": "assets/minecraft/textures/blocks/glass_green.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/glass_green.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "hardened_clay_stained_red",
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_red.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/hardened_clay_stained_red.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "glass_red",
+      "path": "assets/minecraft/textures/blocks/glass_red.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/glass_red.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "hardened_clay_stained_black",
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_black.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/hardened_clay_stained_black.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "glass_black",
+      "path": "assets/minecraft/textures/blocks/glass_black.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/glass_black.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "log_oak",
+      "path": "assets/minecraft/textures/blocks/log_oak.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/log_oak.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "log_oak_top",
+      "path": "assets/minecraft/textures/blocks/log_oak_top.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/log_oak_top.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "planks_spruce",
+      "path": "assets/minecraft/textures/blocks/planks_spruce.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/planks_spruce.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "log_spruce",
+      "path": "assets/minecraft/textures/blocks/log_spruce.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/log_spruce.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "log_spruce_top",
+      "path": "assets/minecraft/textures/blocks/log_spruce_top.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/log_spruce_top.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "planks_birch",
+      "path": "assets/minecraft/textures/blocks/planks_birch.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/planks_birch.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "log_birch",
+      "path": "assets/minecraft/textures/blocks/log_birch.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/log_birch.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "log_birch_top",
+      "path": "assets/minecraft/textures/blocks/log_birch_top.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/log_birch_top.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "planks_jungle",
+      "path": "assets/minecraft/textures/blocks/planks_jungle.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/planks_jungle.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "log_jungle",
+      "path": "assets/minecraft/textures/blocks/log_jungle.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/log_jungle.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "log_jungle_top",
+      "path": "assets/minecraft/textures/blocks/log_jungle_top.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/log_jungle_top.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "planks_acacia",
+      "path": "assets/minecraft/textures/blocks/planks_acacia.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/planks_acacia.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "log_acacia",
+      "path": "assets/minecraft/textures/blocks/log_acacia.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/log_acacia.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "log_acacia_top",
+      "path": "assets/minecraft/textures/blocks/log_acacia_top.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/log_acacia_top.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "planks_big_oak",
+      "path": "assets/minecraft/textures/blocks/planks_big_oak.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/planks_big_oak.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "log_big_oak",
+      "path": "assets/minecraft/textures/blocks/log_big_oak.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/log_big_oak.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "log_big_oak_top",
+      "path": "assets/minecraft/textures/blocks/log_big_oak_top.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/log_big_oak_top.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "coal_ore",
+      "path": "assets/minecraft/textures/blocks/coal_ore.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/coal_ore.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "coal_block",
+      "path": "assets/minecraft/textures/blocks/coal_block.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/coal_block.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "iron_ore",
+      "path": "assets/minecraft/textures/blocks/iron_ore.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/iron_ore.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "iron_block",
+      "path": "assets/minecraft/textures/blocks/iron_block.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/iron_block.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gold_ore",
+      "path": "assets/minecraft/textures/blocks/gold_ore.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/gold_ore.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gold_block",
+      "path": "assets/minecraft/textures/blocks/gold_block.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/gold_block.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "diamond_ore",
+      "path": "assets/minecraft/textures/blocks/diamond_ore.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/diamond_ore.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "diamond_block",
+      "path": "assets/minecraft/textures/blocks/diamond_block.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/diamond_block.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "emerald_ore",
+      "path": "assets/minecraft/textures/blocks/emerald_ore.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/emerald_ore.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "emerald_block",
+      "path": "assets/minecraft/textures/blocks/emerald_block.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/emerald_block.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "redstone_ore",
+      "path": "assets/minecraft/textures/blocks/redstone_ore.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/redstone_ore.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "redstone_block",
+      "path": "assets/minecraft/textures/blocks/redstone_block.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/redstone_block.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "lapis_ore",
+      "path": "assets/minecraft/textures/blocks/lapis_ore.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/lapis_ore.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "lapis_block",
+      "path": "assets/minecraft/textures/blocks/lapis_block.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/lapis_block.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "quartz_ore",
+      "path": "assets/minecraft/textures/blocks/quartz_ore.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/quartz_ore.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "wood_pickaxe",
+      "path": "assets/minecraft/textures/items/wood_pickaxe.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/wood_pickaxe.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "wood_axe",
+      "path": "assets/minecraft/textures/items/wood_axe.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/wood_axe.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "wood_shovel",
+      "path": "assets/minecraft/textures/items/wood_shovel.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/wood_shovel.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "wood_hoe",
+      "path": "assets/minecraft/textures/items/wood_hoe.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/wood_hoe.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "stone_pickaxe",
+      "path": "assets/minecraft/textures/items/stone_pickaxe.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/stone_pickaxe.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "stone_axe",
+      "path": "assets/minecraft/textures/items/stone_axe.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/stone_axe.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "stone_shovel",
+      "path": "assets/minecraft/textures/items/stone_shovel.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/stone_shovel.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "stone_hoe",
+      "path": "assets/minecraft/textures/items/stone_hoe.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/stone_hoe.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "iron_pickaxe",
+      "path": "assets/minecraft/textures/items/iron_pickaxe.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/iron_pickaxe.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "iron_axe",
+      "path": "assets/minecraft/textures/items/iron_axe.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/iron_axe.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "iron_shovel",
+      "path": "assets/minecraft/textures/items/iron_shovel.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/iron_shovel.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "iron_hoe",
+      "path": "assets/minecraft/textures/items/iron_hoe.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/iron_hoe.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gold_pickaxe",
+      "path": "assets/minecraft/textures/items/gold_pickaxe.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/gold_pickaxe.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gold_axe",
+      "path": "assets/minecraft/textures/items/gold_axe.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/gold_axe.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gold_shovel",
+      "path": "assets/minecraft/textures/items/gold_shovel.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/gold_shovel.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gold_hoe",
+      "path": "assets/minecraft/textures/items/gold_hoe.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/gold_hoe.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "diamond_pickaxe",
+      "path": "assets/minecraft/textures/items/diamond_pickaxe.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/diamond_pickaxe.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "diamond_axe",
+      "path": "assets/minecraft/textures/items/diamond_axe.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/diamond_axe.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "diamond_shovel",
+      "path": "assets/minecraft/textures/items/diamond_shovel.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/diamond_shovel.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "diamond_hoe",
+      "path": "assets/minecraft/textures/items/diamond_hoe.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/diamond_hoe.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "shears",
+      "path": "assets/minecraft/textures/items/shears.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/shears.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "bow_standby",
+      "path": "assets/minecraft/textures/items/bow_standby.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/bow_standby.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "bow_pulling_0",
+      "path": "assets/minecraft/textures/items/bow_pulling_0.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/bow_pulling_0.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "bow_pulling_1",
+      "path": "assets/minecraft/textures/items/bow_pulling_1.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/bow_pulling_1.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "bow_pulling_2",
+      "path": "assets/minecraft/textures/items/bow_pulling_2.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/bow_pulling_2.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "arrow",
+      "path": "assets/minecraft/textures/items/arrow.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/arrow.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "apple",
+      "path": "assets/minecraft/textures/items/apple.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/apple.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "apple_golden",
+      "path": "assets/minecraft/textures/items/apple_golden.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/apple_golden.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "fireball",
+      "path": "assets/minecraft/textures/items/fireball.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/fireball.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "ender_pearl",
+      "path": "assets/minecraft/textures/items/ender_pearl.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/ender_pearl.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "bucket_empty",
+      "path": "assets/minecraft/textures/items/bucket_empty.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/bucket_empty.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "bucket_water",
+      "path": "assets/minecraft/textures/items/bucket_water.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/bucket_water.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "stick",
+      "path": "assets/minecraft/textures/items/stick.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/stick.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "feather",
+      "path": "assets/minecraft/textures/items/feather.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/feather.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "string",
+      "path": "assets/minecraft/textures/items/string.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/string.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "snowball",
+      "path": "assets/minecraft/textures/items/snowball.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/snowball.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "egg",
+      "path": "assets/minecraft/textures/items/egg.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/egg.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "flint_and_steel",
+      "path": "assets/minecraft/textures/items/flint_and_steel.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/flint_and_steel.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "bread",
+      "path": "assets/minecraft/textures/items/bread.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/bread.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "beef_cooked",
+      "path": "assets/minecraft/textures/items/beef_cooked.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/beef_cooked.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "potion_bottle_drinkable",
+      "path": "assets/minecraft/textures/items/potion_bottle_drinkable.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/potion_bottle_drinkable.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "potion_bottle_empty",
+      "path": "assets/minecraft/textures/items/potion_bottle_empty.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/potion_bottle_empty.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "potion_bottle_splash",
+      "path": "assets/minecraft/textures/items/potion_bottle_splash.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/potion_bottle_splash.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "potion_overlay",
+      "path": "assets/minecraft/textures/items/potion_overlay.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/potion_overlay.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "bed_head_top",
+      "path": "assets/minecraft/textures/blocks/bed_head_top.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/bed_head_top.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "bed_feet_top",
+      "path": "assets/minecraft/textures/blocks/bed_feet_top.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/bed_feet_top.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "bed_head_side",
+      "path": "assets/minecraft/textures/blocks/bed_head_side.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/bed_head_side.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "bed_feet_side",
+      "path": "assets/minecraft/textures/blocks/bed_feet_side.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/bed_feet_side.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "bed_head_end",
+      "path": "assets/minecraft/textures/blocks/bed_head_end.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/bed_head_end.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "bed_feet_end",
+      "path": "assets/minecraft/textures/blocks/bed_feet_end.png",
+      "category": "block",
+      "dimensions": [
+        8,
+        8
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/blocks/bed_feet_end.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "bed",
+      "path": "assets/minecraft/textures/items/bed.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Source/design-specs/8x8/gameplay-essentials.json#assets/assets/minecraft/textures/items/bed.png",
+      "provenance": "Original RafayShhh project matrix and palette.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "entity_chest_normal",
+      "path": "assets/minecraft/textures/entity/chest/normal.png",
+      "category": "entity",
+      "dimensions": [
+        64,
+        64
+      ],
+      "source_definition": "Tools/legacy_sprites.py#entity_chest_normal",
+      "provenance": "Original RafayShhh project UV artwork.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "entity_chest_normal_double",
+      "path": "assets/minecraft/textures/entity/chest/normal_double.png",
+      "category": "entity",
+      "dimensions": [
+        128,
+        64
+      ],
+      "source_definition": "Tools/legacy_sprites.py#entity_chest_normal_double",
+      "provenance": "Original RafayShhh project UV artwork.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "entity_arrow",
+      "path": "assets/minecraft/textures/entity/arrow.png",
+      "category": "entity",
+      "dimensions": [
+        32,
+        32
+      ],
+      "source_definition": "Tools/legacy_sprites.py#entity_arrow",
+      "provenance": "Original RafayShhh project UV artwork.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "items_compass",
+      "path": "assets/minecraft/textures/items/compass.png",
+      "category": "items",
+      "dimensions": [
+        16,
+        512
+      ],
+      "source_definition": "Tools/legacy_sprites.py#items_compass",
+      "provenance": "Original RafayShhh project UV artwork.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
     }
   ],
   "art_direction_status": "provisional; generated assets await owner review",
   "palette_source": "Source/palettes/rafayshhh_8x8_master.json",
   "concept_source": "Source/design-specs/8x8/concepts/concepts.json",
   "minecraft_reference": "Source/design-specs/8x8/minecraft-1.8.9-asset-reference.json",
-  "combat_asset_source": "Source/design-specs/8x8/combat-assets.json"
+  "combat_asset_source": "Source/design-specs/8x8/combat-assets.json",
+  "branding": {
+    "source": "Gallery/branding/rafayshhh-bedwars.png",
+    "output": "pack.png",
+    "dimensions": [
+      64,
+      64
+    ],
+    "status": "Owner-supplied official artwork"
+  }
 }

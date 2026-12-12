@@ -1,6 +1,8 @@
 # 8x8 Phase 2 asset review
 
-All assets below are **Generated** and technically validated. None are owner-approved, in-game tested, or released. Automated validation does not substitute for artistic approval.
+Historical Phase 2 snapshot. Current artwork and gameplay checks are documented in the [Phase 4 report](8x8-phase-4-report.md).
+
+At the end of Phase 2, all assets below are **Generated** and technically validated. None are owner-approved, in-game tested, or released. Automated validation does not substitute for artistic approval.
 
 | Asset group | Count | Output / dimensions | Review status | Notes |
 |---|---:|---|---|---|

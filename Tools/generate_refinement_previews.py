@@ -67,16 +67,23 @@ def cube(top, side, bottom=False):
 
 def main():
     OUT.mkdir(parents=True,exist_ok=True)
-    manifest=json.loads((PACK/"pack.manifest.json").read_text())
+    # Reconstruct the two historical revisions even as the active pack grows.
+    final = "61270079e73fd531da0f3020f0b1b13efb351d2d"
+    folder = PACK.relative_to(ROOT)
+    archive_after = subprocess.check_output(["git","archive","--format=zip",final,folder.as_posix(),
+                                             "Source/design-specs/8x8/combat-assets.json"],cwd=ROOT)
+    with zipfile.ZipFile(io.BytesIO(archive_after)) as after:
+        manifest = json.loads(after.read((folder/"pack.manifest.json").as_posix()))
+        spec = json.loads(after.read("Source/design-specs/8x8/combat-assets.json"))
+        final_pngs = {p:after.read(p) for p in after.namelist() if p.endswith(".png")}
     archive=subprocess.check_output(["git","archive","--format=zip",BASE,PACK.relative_to(ROOT).as_posix()],cwd=ROOT)
     old,new={},{}
     with zipfile.ZipFile(io.BytesIO(archive)) as z:
         entries=[(a["id"],a["path"]) for a in manifest["assets"] if a["path"].startswith("assets/")]
         for name,path in entries+[("badge","pack.png")]:
             old[name]=Image.open(io.BytesIO(z.read((PACK.relative_to(ROOT)/path).as_posix()))).convert("RGBA")
-            new[name]=Image.open(PACK/path).convert("RGBA")
+            new[name]=Image.open(io.BytesIO(final_pngs[(folder/path).as_posix()])).convert("RGBA")
     names=[n for n,_ in entries]
-    spec=json.loads((ROOT/"Source/design-specs/8x8/combat-assets.json").read_text())
     groups=[[i["id"] for i in spec[g]] for g in ("swords","wool","resources")]
     swords,wool,resources=groups
     blocks=[n for n in names if all(n not in g for g in groups)]

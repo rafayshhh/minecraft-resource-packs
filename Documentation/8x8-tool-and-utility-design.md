@@ -1,3 +1,3 @@
-# Tool and utility design
+# Tools and utilities
 
-Not implemented in this increment. Next priority is verified legacy pickaxe, axe, shears, bow, and utility item paths with editable source matrices and native-size previews.
+Five material tiers share a leather-brown handle ramp. Picks have a sweeping tapered head, axes carry mass on one side, and spades taper into the grip. All use integer placement on transparent item canvases. Potion liquid is a grayscale tint layer. For editable sources, limitations and preview commands see the [Phase 4 report](8x8-phase-4-report.md).

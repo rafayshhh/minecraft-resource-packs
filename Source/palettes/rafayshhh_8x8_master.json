@@ -133,8 +133,8 @@
     },
     "light_blue": {
       "legacy_texture_id": "wool_colored_light_blue",
-      "base": "#69B8CE",
-      "shadow": "#438AA6"
+      "base": "#82C6DF",
+      "shadow": "#6EA1B9"
     },
     "yellow": {
       "legacy_texture_id": "wool_colored_yellow",
@@ -163,18 +163,18 @@
     },
     "cyan": {
       "legacy_texture_id": "wool_colored_cyan",
-      "base": "#3EABB0",
-      "shadow": "#287B83"
+      "base": "#278E92",
+      "shadow": "#27757D"
     },
     "purple": {
       "legacy_texture_id": "wool_colored_purple",
-      "base": "#8058B4",
-      "shadow": "#5C3A8A"
+      "base": "#A558AD",
+      "shadow": "#894B92"
     },
     "blue": {
       "legacy_texture_id": "wool_colored_blue",
-      "base": "#456FD0",
-      "shadow": "#304E9D"
+      "base": "#4664CE",
+      "shadow": "#3F54AC"
     },
     "brown": {
       "legacy_texture_id": "wool_colored_brown",

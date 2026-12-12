@@ -15,6 +15,8 @@ def validate_pack(pack):
         meta=json.loads((pack/"pack.mcmeta").read_text(encoding="utf8"))
         manifest=json.loads((pack/"pack.manifest.json").read_text(encoding="utf8"))
     except (OSError, json.JSONDecodeError) as exc: return [f"invalid JSON or unreadable file: {exc}"]
+    if not isinstance(meta,dict) or not isinstance(meta.get("pack"),dict) or not isinstance(manifest,dict):
+        return ["invalid pack metadata or manifest object"]
     version=manifest.get("minecraft_version")
     expected=EXPECTED.get(version)
     if expected is None: errors.append(f"unsupported/unregistered Minecraft version {version!r}; add explicit compatibility mapping")
@@ -37,6 +39,8 @@ def validate_pack(pack):
     else:
       seen=set()
       for entry in assets:
+        if not isinstance(entry,dict):
+            errors.append("invalid manifest entry"); continue
         rel=entry.get("path","")
         if not isinstance(rel,str) or not rel.startswith("assets/minecraft/") or "\\" in rel or ".." in Path(rel).parts or any(not ID_RE.fullmatch(part.lower()) for part in rel.split("/")):
             errors.append(f"invalid resource path {rel!r}"); continue
@@ -64,6 +68,12 @@ def validate_pack(pack):
               if dims and dims != list(im.size): errors.append(f"manifest dimensions mismatch for {rel}: {dims} vs {list(im.size)}")
               if im.width<1 or im.height<1: errors.append(f"invalid dimensions for {rel}")
           except Exception as exc: errors.append(f"corrupt PNG {rel}: {exc}")
+      if pack.name == "RafayShhh-8x8-Bedwars-1.8.9":
+        permitted = seen | {path+".mcmeta" for path in seen if path.endswith("/items/compass.png")}
+        actual = {file.relative_to(pack).as_posix() for file in (pack/"assets").rglob("*") if file.is_file()}
+        errors.extend(f"unexpected distributed file {path}" for path in sorted(actual-permitted))
+        if any(path.endswith("/items/compass.png") for path in seen) and permitted-actual:
+            errors.append("incomplete distributed asset set")
     return errors
 def main():
     ap=argparse.ArgumentParser(); ap.add_argument("pack",nargs="?"); ap.add_argument("--all",action="store_true"); args=ap.parse_args()
