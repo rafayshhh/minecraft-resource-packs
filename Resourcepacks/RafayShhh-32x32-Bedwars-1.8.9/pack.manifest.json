@@ -9,34 +9,2800 @@
   "status": "development",
   "assets": [
     {
-      "path": "assets/minecraft/textures/blocks/wool_colored_white.png",
-      "type": "block",
+      "path": "assets/minecraft/textures/items/wood_sword.png",
+      "id": "wood_sword",
       "dimensions": [
         32,
         32
       ],
-      "status": "sample",
-      "source": "original generated pixel art"
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/wood_sword.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
     },
     {
-      "path": "assets/minecraft/textures/blocks/planks_oak.png",
-      "type": "block",
+      "path": "assets/minecraft/textures/items/stone_sword.png",
+      "id": "stone_sword",
       "dimensions": [
         32,
         32
       ],
-      "status": "sample",
-      "source": "original generated pixel art"
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/stone_sword.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/iron_sword.png",
+      "id": "iron_sword",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/iron_sword.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/gold_sword.png",
+      "id": "gold_sword",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/gold_sword.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
     },
     {
       "path": "assets/minecraft/textures/items/diamond_sword.png",
-      "type": "item",
+      "id": "diamond_sword",
       "dimensions": [
-        16,
-        16
+        32,
+        32
       ],
-      "status": "sample",
-      "source": "original generated pixel art"
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/diamond_sword.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/diamond.png",
+      "id": "diamond",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/diamond.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/emerald.png",
+      "id": "emerald",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/emerald.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/iron_ingot.png",
+      "id": "iron_ingot",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/iron_ingot.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/gold_ingot.png",
+      "id": "gold_ingot",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/gold_ingot.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/wool_colored_white.png",
+      "id": "wool_colored_white",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/wool_colored_white.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/wool_colored_orange.png",
+      "id": "wool_colored_orange",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/wool_colored_orange.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/wool_colored_magenta.png",
+      "id": "wool_colored_magenta",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/wool_colored_magenta.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/wool_colored_light_blue.png",
+      "id": "wool_colored_light_blue",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/wool_colored_light_blue.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/wool_colored_yellow.png",
+      "id": "wool_colored_yellow",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/wool_colored_yellow.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/wool_colored_lime.png",
+      "id": "wool_colored_lime",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/wool_colored_lime.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/wool_colored_pink.png",
+      "id": "wool_colored_pink",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/wool_colored_pink.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/wool_colored_gray.png",
+      "id": "wool_colored_gray",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/wool_colored_gray.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/wool_colored_silver.png",
+      "id": "wool_colored_silver",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/wool_colored_silver.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/wool_colored_cyan.png",
+      "id": "wool_colored_cyan",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/wool_colored_cyan.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/wool_colored_purple.png",
+      "id": "wool_colored_purple",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/wool_colored_purple.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/wool_colored_blue.png",
+      "id": "wool_colored_blue",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/wool_colored_blue.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/wool_colored_brown.png",
+      "id": "wool_colored_brown",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/wool_colored_brown.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/wool_colored_green.png",
+      "id": "wool_colored_green",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/wool_colored_green.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/wool_colored_red.png",
+      "id": "wool_colored_red",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/wool_colored_red.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/wool_colored_black.png",
+      "id": "wool_colored_black",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/wool_colored_black.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/end_stone.png",
+      "id": "end_stone",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/end_stone.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/obsidian.png",
+      "id": "obsidian",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/obsidian.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/planks_oak.png",
+      "id": "planks_oak",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/planks_oak.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/sandstone_normal.png",
+      "id": "sandstone_normal",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/sandstone_normal.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/sandstone_top.png",
+      "id": "sandstone_top",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/sandstone_top.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/sandstone_bottom.png",
+      "id": "sandstone_bottom",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/sandstone_bottom.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/glass.png",
+      "id": "glass",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/glass.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/ladder.png",
+      "id": "ladder",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/ladder.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/tnt_top.png",
+      "id": "tnt_top",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/tnt_top.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/tnt_side.png",
+      "id": "tnt_side",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/tnt_side.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/tnt_bottom.png",
+      "id": "tnt_bottom",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/tnt_bottom.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/stone.png",
+      "id": "stone",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/stone.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/cobblestone.png",
+      "id": "cobblestone",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/cobblestone.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/stonebrick.png",
+      "id": "stonebrick",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/stonebrick.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/stonebrick_cracked.png",
+      "id": "stonebrick_cracked",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/stonebrick_cracked.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/stonebrick_carved.png",
+      "id": "stonebrick_carved",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/stonebrick_carved.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/bedrock.png",
+      "id": "bedrock",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/bedrock.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/dirt.png",
+      "id": "dirt",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/dirt.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/grass_top.png",
+      "id": "grass_top",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/grass_top.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/gravel.png",
+      "id": "gravel",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/gravel.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/sand.png",
+      "id": "sand",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/sand.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/hardened_clay.png",
+      "id": "hardened_clay",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/hardened_clay.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/brick.png",
+      "id": "brick",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/brick.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/quartz_block_side.png",
+      "id": "quartz_block_side",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/quartz_block_side.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/quartz_block_top.png",
+      "id": "quartz_block_top",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/quartz_block_top.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/quartz_block_bottom.png",
+      "id": "quartz_block_bottom",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/quartz_block_bottom.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/stonebrick_mossy.png",
+      "id": "stonebrick_mossy",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/stonebrick_mossy.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/grass_side.png",
+      "id": "grass_side",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/grass_side.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/grass_side_overlay.png",
+      "id": "grass_side_overlay",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/grass_side_overlay.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_white.png",
+      "id": "hardened_clay_stained_white",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/hardened_clay_stained_white.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/glass_white.png",
+      "id": "glass_white",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/glass_white.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_orange.png",
+      "id": "hardened_clay_stained_orange",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/hardened_clay_stained_orange.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/glass_orange.png",
+      "id": "glass_orange",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/glass_orange.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_magenta.png",
+      "id": "hardened_clay_stained_magenta",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/hardened_clay_stained_magenta.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/glass_magenta.png",
+      "id": "glass_magenta",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/glass_magenta.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_light_blue.png",
+      "id": "hardened_clay_stained_light_blue",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/hardened_clay_stained_light_blue.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/glass_light_blue.png",
+      "id": "glass_light_blue",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/glass_light_blue.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_yellow.png",
+      "id": "hardened_clay_stained_yellow",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/hardened_clay_stained_yellow.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/glass_yellow.png",
+      "id": "glass_yellow",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/glass_yellow.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_lime.png",
+      "id": "hardened_clay_stained_lime",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/hardened_clay_stained_lime.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/glass_lime.png",
+      "id": "glass_lime",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/glass_lime.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_pink.png",
+      "id": "hardened_clay_stained_pink",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/hardened_clay_stained_pink.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/glass_pink.png",
+      "id": "glass_pink",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/glass_pink.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_gray.png",
+      "id": "hardened_clay_stained_gray",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/hardened_clay_stained_gray.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/glass_gray.png",
+      "id": "glass_gray",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/glass_gray.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_silver.png",
+      "id": "hardened_clay_stained_silver",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/hardened_clay_stained_silver.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/glass_silver.png",
+      "id": "glass_silver",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/glass_silver.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_cyan.png",
+      "id": "hardened_clay_stained_cyan",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/hardened_clay_stained_cyan.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/glass_cyan.png",
+      "id": "glass_cyan",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/glass_cyan.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_purple.png",
+      "id": "hardened_clay_stained_purple",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/hardened_clay_stained_purple.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/glass_purple.png",
+      "id": "glass_purple",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/glass_purple.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_blue.png",
+      "id": "hardened_clay_stained_blue",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/hardened_clay_stained_blue.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/glass_blue.png",
+      "id": "glass_blue",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/glass_blue.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_brown.png",
+      "id": "hardened_clay_stained_brown",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/hardened_clay_stained_brown.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/glass_brown.png",
+      "id": "glass_brown",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/glass_brown.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_green.png",
+      "id": "hardened_clay_stained_green",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/hardened_clay_stained_green.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/glass_green.png",
+      "id": "glass_green",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/glass_green.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_red.png",
+      "id": "hardened_clay_stained_red",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/hardened_clay_stained_red.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/glass_red.png",
+      "id": "glass_red",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/glass_red.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/hardened_clay_stained_black.png",
+      "id": "hardened_clay_stained_black",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/hardened_clay_stained_black.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/glass_black.png",
+      "id": "glass_black",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/glass_black.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/log_oak.png",
+      "id": "log_oak",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/log_oak.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/log_oak_top.png",
+      "id": "log_oak_top",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/log_oak_top.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/planks_spruce.png",
+      "id": "planks_spruce",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/planks_spruce.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/log_spruce.png",
+      "id": "log_spruce",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/log_spruce.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/log_spruce_top.png",
+      "id": "log_spruce_top",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/log_spruce_top.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/planks_birch.png",
+      "id": "planks_birch",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/planks_birch.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/log_birch.png",
+      "id": "log_birch",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/log_birch.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/log_birch_top.png",
+      "id": "log_birch_top",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/log_birch_top.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/planks_jungle.png",
+      "id": "planks_jungle",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/planks_jungle.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/log_jungle.png",
+      "id": "log_jungle",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/log_jungle.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/log_jungle_top.png",
+      "id": "log_jungle_top",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/log_jungle_top.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/planks_acacia.png",
+      "id": "planks_acacia",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/planks_acacia.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/log_acacia.png",
+      "id": "log_acacia",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/log_acacia.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/log_acacia_top.png",
+      "id": "log_acacia_top",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/log_acacia_top.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/planks_big_oak.png",
+      "id": "planks_big_oak",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/planks_big_oak.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/log_big_oak.png",
+      "id": "log_big_oak",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/log_big_oak.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/log_big_oak_top.png",
+      "id": "log_big_oak_top",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/log_big_oak_top.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/coal_ore.png",
+      "id": "coal_ore",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/coal_ore.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/coal_block.png",
+      "id": "coal_block",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/coal_block.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/iron_ore.png",
+      "id": "iron_ore",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/iron_ore.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/iron_block.png",
+      "id": "iron_block",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/iron_block.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/gold_ore.png",
+      "id": "gold_ore",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/gold_ore.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/gold_block.png",
+      "id": "gold_block",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/gold_block.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/diamond_ore.png",
+      "id": "diamond_ore",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/diamond_ore.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/diamond_block.png",
+      "id": "diamond_block",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/diamond_block.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/emerald_ore.png",
+      "id": "emerald_ore",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/emerald_ore.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/emerald_block.png",
+      "id": "emerald_block",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/emerald_block.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/redstone_ore.png",
+      "id": "redstone_ore",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/redstone_ore.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/redstone_block.png",
+      "id": "redstone_block",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/redstone_block.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/lapis_ore.png",
+      "id": "lapis_ore",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/lapis_ore.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/lapis_block.png",
+      "id": "lapis_block",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/lapis_block.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/quartz_ore.png",
+      "id": "quartz_ore",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/quartz_ore.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/wood_pickaxe.png",
+      "id": "wood_pickaxe",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/wood_pickaxe.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/wood_axe.png",
+      "id": "wood_axe",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/wood_axe.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/wood_shovel.png",
+      "id": "wood_shovel",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/wood_shovel.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/wood_hoe.png",
+      "id": "wood_hoe",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/wood_hoe.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/stone_pickaxe.png",
+      "id": "stone_pickaxe",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/stone_pickaxe.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/stone_axe.png",
+      "id": "stone_axe",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/stone_axe.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/stone_shovel.png",
+      "id": "stone_shovel",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/stone_shovel.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/stone_hoe.png",
+      "id": "stone_hoe",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/stone_hoe.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/iron_pickaxe.png",
+      "id": "iron_pickaxe",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/iron_pickaxe.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/iron_axe.png",
+      "id": "iron_axe",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/iron_axe.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/iron_shovel.png",
+      "id": "iron_shovel",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/iron_shovel.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/iron_hoe.png",
+      "id": "iron_hoe",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/iron_hoe.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/gold_pickaxe.png",
+      "id": "gold_pickaxe",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/gold_pickaxe.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/gold_axe.png",
+      "id": "gold_axe",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/gold_axe.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/gold_shovel.png",
+      "id": "gold_shovel",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/gold_shovel.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/gold_hoe.png",
+      "id": "gold_hoe",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/gold_hoe.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/diamond_pickaxe.png",
+      "id": "diamond_pickaxe",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/diamond_pickaxe.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/diamond_axe.png",
+      "id": "diamond_axe",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/diamond_axe.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/diamond_shovel.png",
+      "id": "diamond_shovel",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/diamond_shovel.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/diamond_hoe.png",
+      "id": "diamond_hoe",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/diamond_hoe.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/shears.png",
+      "id": "shears",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/shears.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/bow_standby.png",
+      "id": "bow_standby",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/bow_standby.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/bow_pulling_0.png",
+      "id": "bow_pulling_0",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/bow_pulling_0.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/bow_pulling_1.png",
+      "id": "bow_pulling_1",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/bow_pulling_1.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/bow_pulling_2.png",
+      "id": "bow_pulling_2",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/bow_pulling_2.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/arrow.png",
+      "id": "arrow",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/arrow.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/apple.png",
+      "id": "apple",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/apple.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/apple_golden.png",
+      "id": "apple_golden",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/apple_golden.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/fireball.png",
+      "id": "fireball",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/fireball.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/ender_pearl.png",
+      "id": "ender_pearl",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/ender_pearl.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/bucket_empty.png",
+      "id": "bucket_empty",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/bucket_empty.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/bucket_water.png",
+      "id": "bucket_water",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/bucket_water.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/stick.png",
+      "id": "stick",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/stick.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/feather.png",
+      "id": "feather",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/feather.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/string.png",
+      "id": "string",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/string.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/snowball.png",
+      "id": "snowball",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/snowball.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/egg.png",
+      "id": "egg",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/egg.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/flint_and_steel.png",
+      "id": "flint_and_steel",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/flint_and_steel.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/bread.png",
+      "id": "bread",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/bread.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/beef_cooked.png",
+      "id": "beef_cooked",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/beef_cooked.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/potion_bottle_drinkable.png",
+      "id": "potion_bottle_drinkable",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/potion_bottle_drinkable.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/potion_bottle_empty.png",
+      "id": "potion_bottle_empty",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/potion_bottle_empty.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/potion_bottle_splash.png",
+      "id": "potion_bottle_splash",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/potion_bottle_splash.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/potion_overlay.png",
+      "id": "potion_overlay",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/potion_overlay.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/bed_head_top.png",
+      "id": "bed_head_top",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/bed_head_top.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/bed_feet_top.png",
+      "id": "bed_feet_top",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/bed_feet_top.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/bed_head_side.png",
+      "id": "bed_head_side",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/bed_head_side.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/bed_feet_side.png",
+      "id": "bed_feet_side",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/bed_feet_side.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/bed_head_end.png",
+      "id": "bed_head_end",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/bed_head_end.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/bed_feet_end.png",
+      "id": "bed_feet_end",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/bed_feet_end.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/bed.png",
+      "id": "bed",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/bed.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chest/normal.png",
+      "id": "normal",
+      "dimensions": [
+        64,
+        64
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/entity/chest/normal.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/chest/normal_double.png",
+      "id": "normal_double",
+      "dimensions": [
+        128,
+        64
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/entity/chest/normal_double.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/arrow.png",
+      "id": "arrow",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/entity/arrow.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/compass.png",
+      "id": "compass",
+      "dimensions": [
+        32,
+        1024
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/compass.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/models/armor/leather_layer_1.png",
+      "id": "leather_layer_1",
+      "dimensions": [
+        64,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/models/armor/leather_layer_1.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/models/armor/leather_layer_2.png",
+      "id": "leather_layer_2",
+      "dimensions": [
+        64,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/models/armor/leather_layer_2.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/leather_helmet.png",
+      "id": "leather_helmet",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/leather_helmet.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/leather_chestplate.png",
+      "id": "leather_chestplate",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/leather_chestplate.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/leather_leggings.png",
+      "id": "leather_leggings",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/leather_leggings.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/leather_boots.png",
+      "id": "leather_boots",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/leather_boots.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/models/armor/leather_layer_1_overlay.png",
+      "id": "leather_layer_1_overlay",
+      "dimensions": [
+        64,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/models/armor/leather_layer_1_overlay.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/models/armor/leather_layer_2_overlay.png",
+      "id": "leather_layer_2_overlay",
+      "dimensions": [
+        64,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/models/armor/leather_layer_2_overlay.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/leather_helmet_overlay.png",
+      "id": "leather_helmet_overlay",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/leather_helmet_overlay.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/leather_chestplate_overlay.png",
+      "id": "leather_chestplate_overlay",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/leather_chestplate_overlay.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/leather_leggings_overlay.png",
+      "id": "leather_leggings_overlay",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/leather_leggings_overlay.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/leather_boots_overlay.png",
+      "id": "leather_boots_overlay",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/leather_boots_overlay.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/models/armor/chainmail_layer_1.png",
+      "id": "chainmail_layer_1",
+      "dimensions": [
+        64,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/models/armor/chainmail_layer_1.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/models/armor/chainmail_layer_2.png",
+      "id": "chainmail_layer_2",
+      "dimensions": [
+        64,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/models/armor/chainmail_layer_2.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/chainmail_helmet.png",
+      "id": "chainmail_helmet",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/chainmail_helmet.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/chainmail_chestplate.png",
+      "id": "chainmail_chestplate",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/chainmail_chestplate.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/chainmail_leggings.png",
+      "id": "chainmail_leggings",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/chainmail_leggings.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/chainmail_boots.png",
+      "id": "chainmail_boots",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/chainmail_boots.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/models/armor/iron_layer_1.png",
+      "id": "iron_layer_1",
+      "dimensions": [
+        64,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/models/armor/iron_layer_1.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/models/armor/iron_layer_2.png",
+      "id": "iron_layer_2",
+      "dimensions": [
+        64,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/models/armor/iron_layer_2.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/iron_helmet.png",
+      "id": "iron_helmet",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/iron_helmet.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/iron_chestplate.png",
+      "id": "iron_chestplate",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/iron_chestplate.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/iron_leggings.png",
+      "id": "iron_leggings",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/iron_leggings.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/iron_boots.png",
+      "id": "iron_boots",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/iron_boots.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/models/armor/gold_layer_1.png",
+      "id": "gold_layer_1",
+      "dimensions": [
+        64,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/models/armor/gold_layer_1.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/models/armor/gold_layer_2.png",
+      "id": "gold_layer_2",
+      "dimensions": [
+        64,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/models/armor/gold_layer_2.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/gold_helmet.png",
+      "id": "gold_helmet",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/gold_helmet.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/gold_chestplate.png",
+      "id": "gold_chestplate",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/gold_chestplate.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/gold_leggings.png",
+      "id": "gold_leggings",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/gold_leggings.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/gold_boots.png",
+      "id": "gold_boots",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/gold_boots.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/models/armor/diamond_layer_1.png",
+      "id": "diamond_layer_1",
+      "dimensions": [
+        64,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/models/armor/diamond_layer_1.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/models/armor/diamond_layer_2.png",
+      "id": "diamond_layer_2",
+      "dimensions": [
+        64,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/models/armor/diamond_layer_2.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/diamond_helmet.png",
+      "id": "diamond_helmet",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/diamond_helmet.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/diamond_chestplate.png",
+      "id": "diamond_chestplate",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/diamond_chestplate.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/diamond_leggings.png",
+      "id": "diamond_leggings",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/diamond_leggings.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/items/diamond_boots.png",
+      "id": "diamond_boots",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/items/diamond_boots.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/gui/icons.png",
+      "id": "icons",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/gui/icons.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/gui/widgets.png",
+      "id": "widgets",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/gui/widgets.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/particle/particles.png",
+      "id": "particles",
+      "dimensions": [
+        128,
+        128
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/particle/particles.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/entity/explosion.png",
+      "id": "explosion",
+      "dimensions": [
+        128,
+        128
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/entity/explosion.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/misc/enchanted_item_glint.png",
+      "id": "enchanted_item_glint",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/misc/enchanted_item_glint.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/gui/container/inventory.png",
+      "id": "inventory",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/gui/container/inventory.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/gui/container/generic_54.png",
+      "id": "generic_54",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/gui/container/generic_54.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/gui/container/crafting_table.png",
+      "id": "crafting_table",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/gui/container/crafting_table.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/gui/container/furnace.png",
+      "id": "furnace",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/gui/container/furnace.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/gui/container/hopper.png",
+      "id": "hopper",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/gui/container/hopper.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/gui/container/dispenser.png",
+      "id": "dispenser",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/gui/container/dispenser.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/gui/container/creative_inventory/tab_items.png",
+      "id": "tab_items",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/gui/container/creative_inventory/tab_items.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/gui/container/creative_inventory/tab_item_search.png",
+      "id": "tab_item_search",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/gui/container/creative_inventory/tab_item_search.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/gui/container/creative_inventory/tab_inventory.png",
+      "id": "tab_inventory",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/gui/container/creative_inventory/tab_inventory.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/gui/container/creative_inventory/tabs.png",
+      "id": "tabs",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/gui/container/creative_inventory/tabs.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/environment/sun.png",
+      "id": "sun",
+      "dimensions": [
+        32,
+        32
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/environment/sun.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/environment/moon_phases.png",
+      "id": "moon_phases",
+      "dimensions": [
+        128,
+        64
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/environment/moon_phases.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/fire_layer_0.png",
+      "id": "fire_layer_0",
+      "dimensions": [
+        32,
+        1024
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/fire_layer_0.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/fire_layer_1.png",
+      "id": "fire_layer_1",
+      "dimensions": [
+        32,
+        1024
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/fire_layer_1.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/water_still.png",
+      "id": "water_still",
+      "dimensions": [
+        32,
+        1024
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/water_still.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/water_flow.png",
+      "id": "water_flow",
+      "dimensions": [
+        64,
+        2048
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/water_flow.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/lava_still.png",
+      "id": "lava_still",
+      "dimensions": [
+        32,
+        640
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/lava_still.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/blocks/lava_flow.png",
+      "id": "lava_flow",
+      "dimensions": [
+        64,
+        1024
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/blocks/lava_flow.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
+    },
+    {
+      "path": "assets/minecraft/textures/environment/clouds.png",
+      "id": "clouds",
+      "dimensions": [
+        256,
+        256
+      ],
+      "status": "Generated",
+      "source_definition": "Source/design-specs/32x32/artwork.json#assets/minecraft/textures/environment/clouds.png",
+      "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
+      "review_status": "Awaiting owner approval"
     }
   ]
 }

@@ -1,0 +1,7 @@
+[04:27:16] [Client thread/INFO]: Reloading ResourceManager: Default, RafayShhh-32x32-Bedwars-1.8.9.zip
+[04:27:30] [Client thread/INFO]: Created: 1024x512 textures-atlas
+single-chest gui=ayr
+double-chest gui=ayr
+[04:28:12] [Client thread/INFO]: Reloading ResourceManager: Default, RafayShhh-32x32-Bedwars-1.8.9.zip
+[04:28:16] [Client thread/INFO]: Created: 1024x512 textures-atlas
+PHASE8_QA_COMPLETE
