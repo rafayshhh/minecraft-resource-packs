@@ -56,7 +56,7 @@ def validate_pack(pack):
         if version=="1.8.9" and rel.startswith("assets/minecraft/textures/"):
           sub=rel.removeprefix("assets/minecraft/textures/")
           legacy_dirs={"blocks","items","gui","entity","environment","misc","map","combat"}
-          if sub.split("/",1)[0] not in legacy_dirs:
+          if sub.split("/",1)[0] not in legacy_dirs and not re.fullmatch(r"models/armor/(?:(?:chainmail|diamond|gold|iron|leather)_layer_[12]|leather_layer_[12]_overlay)\.png",sub):
             errors.append(f"non-legacy texture directory for 1.8.9: {rel}")
         target=pack/rel
         if not target.is_file(): errors.append(f"missing manifest asset {rel}"); continue

@@ -10,7 +10,7 @@ A maintainable workspace for original Minecraft Java resource packs by RafayShhh
 | RafayShhh Bedwars | 1.8.9 | 16x16 | Development |
 | RafayShhh Bedwars | 1.8.9 | 32x32 | Development |
 
-The 8x8 development pack contains 173 gameplay textures and the official crimson portrait icon. See the [Phase 4 gallery](Gallery/previews/8x8-phase-4/), [Minecraft screenshots](Gallery/screenshots/8x8-phase-4/) and [coverage report](Documentation/8x8-phase-4-report.md). The [16x16](Gallery/previews/RafayShhh-16x16-Bedwars-1.8.9.png) and [32x32](Gallery/previews/RafayShhh-32x32-Bedwars-1.8.9.png) editions remain sample packs.
+The 8x8 development pack contains 209 gameplay textures and the official crimson portrait icon. See the [Phase 4 gallery](Gallery/previews/8x8-phase-4/), [Minecraft screenshots](Gallery/screenshots/8x8-phase-4/) and [coverage report](Documentation/8x8-phase-4-report.md). See the [armor and interaction checks](Documentation/8x8-armor-design.md) for the latest extension. The [16x16](Gallery/previews/RafayShhh-16x16-Bedwars-1.8.9.png) and [32x32](Gallery/previews/RafayShhh-32x32-Bedwars-1.8.9.png) editions remain sample packs.
 
 ## Compatibility and installation
 

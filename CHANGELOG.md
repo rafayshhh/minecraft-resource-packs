@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added all five armor sets with dyeable leather, refined chest interiors, and captured equipped armor, tools, arrow flight, four compass headings and both chest sizes in Minecraft 1.8.9.
 - Adopted the official crimson portrait for the 8x8 edition. Added 137 verified gameplay textures, revised four cool wool ramps and recorded a vanilla client and texture-footprint audit.
 - Refined all 36 active 8x8 textures and verified the development ZIP in Minecraft 1.8.9. Added portable block verification, isolated generator tests and a before-and-after gallery.
 - Established the studio foundation and three original Bedwars artwork proofs of concept.

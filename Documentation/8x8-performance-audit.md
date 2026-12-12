@@ -23,3 +23,5 @@ The gameplay captures used Intel HD Graphics 520 at 854×480, render distance 3,
 2. Compare default, the previous ZIP alone and Phase 4 alone. Restart with the same Java executable, JVM flags and heap. Disable VSync, set the same high FPS cap and disable overlays. Use the same display, power mode and background workload.
 3. Warm the same loaded chunks for two minutes. Record a 90-second fixed-camera run with a compatible frame-presentation tracer. Repeat at least five times per pack, rotating order. Run identical movement trials separately.
 4. Report per-run median frame time, 99th percentile frame time, average FPS and 1% lows with the calculation method. Compare trial-to-trial spread. Time reloads separately, recording cache state and atlas dimensions. Sample process memory at the same post-warm-up point.
+
+The subsequent armor build contains 209 gameplay PNGs and 73,408 decoded gameplay texels (293,632 RGBA bytes). Its ZIP is 81,534 bytes. See the [armor follow-up](8x8-armor-design.md).

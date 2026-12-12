@@ -14,6 +14,10 @@ def chest(width):
             pen.rectangle((x,v,x+width-1,v+13),fill=oak,outline=band)
             for j in (4,9):
                 pen.line((x+1,v+j,x+width-2,v+j),fill=grain)
+        if v == 19:
+            # The body top becomes visible under the hinged lid.
+            pen.rectangle((16,v+2,14+width-3,v+11),fill="#342a29",outline="#4d3930")
+            pen.line((16,v+11,14+width-3,v+11),fill="#604535")
         x = 0
         for span in (14,width,14,width):
             y = v+14

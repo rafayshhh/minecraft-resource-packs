@@ -2430,6 +2430,510 @@
       "status": "Generated",
       "validation_status": "Source parity checked",
       "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "leather_layer_1",
+      "path": "assets/minecraft/textures/models/armor/leather_layer_1.png",
+      "category": "armor",
+      "dimensions": [
+        64,
+        32
+      ],
+      "source_definition": "Tools/armor_art.py#model",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "leather_layer_2",
+      "path": "assets/minecraft/textures/models/armor/leather_layer_2.png",
+      "category": "armor",
+      "dimensions": [
+        64,
+        32
+      ],
+      "source_definition": "Tools/armor_art.py#model",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "leather_helmet",
+      "path": "assets/minecraft/textures/items/leather_helmet.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "leather_chestplate",
+      "path": "assets/minecraft/textures/items/leather_chestplate.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "leather_leggings",
+      "path": "assets/minecraft/textures/items/leather_leggings.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "leather_boots",
+      "path": "assets/minecraft/textures/items/leather_boots.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "leather_layer_1_overlay",
+      "path": "assets/minecraft/textures/models/armor/leather_layer_1_overlay.png",
+      "category": "armor",
+      "dimensions": [
+        64,
+        32
+      ],
+      "source_definition": "Tools/armor_art.py#model",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "leather_layer_2_overlay",
+      "path": "assets/minecraft/textures/models/armor/leather_layer_2_overlay.png",
+      "category": "armor",
+      "dimensions": [
+        64,
+        32
+      ],
+      "source_definition": "Tools/armor_art.py#model",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "leather_helmet_overlay",
+      "path": "assets/minecraft/textures/items/leather_helmet_overlay.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "leather_chestplate_overlay",
+      "path": "assets/minecraft/textures/items/leather_chestplate_overlay.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "leather_leggings_overlay",
+      "path": "assets/minecraft/textures/items/leather_leggings_overlay.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "leather_boots_overlay",
+      "path": "assets/minecraft/textures/items/leather_boots_overlay.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "chainmail_layer_1",
+      "path": "assets/minecraft/textures/models/armor/chainmail_layer_1.png",
+      "category": "armor",
+      "dimensions": [
+        64,
+        32
+      ],
+      "source_definition": "Tools/armor_art.py#model",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "chainmail_layer_2",
+      "path": "assets/minecraft/textures/models/armor/chainmail_layer_2.png",
+      "category": "armor",
+      "dimensions": [
+        64,
+        32
+      ],
+      "source_definition": "Tools/armor_art.py#model",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "chainmail_helmet",
+      "path": "assets/minecraft/textures/items/chainmail_helmet.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "chainmail_chestplate",
+      "path": "assets/minecraft/textures/items/chainmail_chestplate.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "chainmail_leggings",
+      "path": "assets/minecraft/textures/items/chainmail_leggings.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "chainmail_boots",
+      "path": "assets/minecraft/textures/items/chainmail_boots.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "iron_layer_1",
+      "path": "assets/minecraft/textures/models/armor/iron_layer_1.png",
+      "category": "armor",
+      "dimensions": [
+        64,
+        32
+      ],
+      "source_definition": "Tools/armor_art.py#model",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "iron_layer_2",
+      "path": "assets/minecraft/textures/models/armor/iron_layer_2.png",
+      "category": "armor",
+      "dimensions": [
+        64,
+        32
+      ],
+      "source_definition": "Tools/armor_art.py#model",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "iron_helmet",
+      "path": "assets/minecraft/textures/items/iron_helmet.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "iron_chestplate",
+      "path": "assets/minecraft/textures/items/iron_chestplate.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "iron_leggings",
+      "path": "assets/minecraft/textures/items/iron_leggings.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "iron_boots",
+      "path": "assets/minecraft/textures/items/iron_boots.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gold_layer_1",
+      "path": "assets/minecraft/textures/models/armor/gold_layer_1.png",
+      "category": "armor",
+      "dimensions": [
+        64,
+        32
+      ],
+      "source_definition": "Tools/armor_art.py#model",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gold_layer_2",
+      "path": "assets/minecraft/textures/models/armor/gold_layer_2.png",
+      "category": "armor",
+      "dimensions": [
+        64,
+        32
+      ],
+      "source_definition": "Tools/armor_art.py#model",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gold_helmet",
+      "path": "assets/minecraft/textures/items/gold_helmet.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gold_chestplate",
+      "path": "assets/minecraft/textures/items/gold_chestplate.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gold_leggings",
+      "path": "assets/minecraft/textures/items/gold_leggings.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "gold_boots",
+      "path": "assets/minecraft/textures/items/gold_boots.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "diamond_layer_1",
+      "path": "assets/minecraft/textures/models/armor/diamond_layer_1.png",
+      "category": "armor",
+      "dimensions": [
+        64,
+        32
+      ],
+      "source_definition": "Tools/armor_art.py#model",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "diamond_layer_2",
+      "path": "assets/minecraft/textures/models/armor/diamond_layer_2.png",
+      "category": "armor",
+      "dimensions": [
+        64,
+        32
+      ],
+      "source_definition": "Tools/armor_art.py#model",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "diamond_helmet",
+      "path": "assets/minecraft/textures/items/diamond_helmet.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "diamond_chestplate",
+      "path": "assets/minecraft/textures/items/diamond_chestplate.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "diamond_leggings",
+      "path": "assets/minecraft/textures/items/diamond_leggings.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
+    },
+    {
+      "id": "diamond_boots",
+      "path": "assets/minecraft/textures/items/diamond_boots.png",
+      "category": "item",
+      "dimensions": [
+        16,
+        16
+      ],
+      "source_definition": "Tools/armor_art.py#ICONS",
+      "provenance": "Original RafayShhh armor panels and matrices.",
+      "status": "Generated",
+      "validation_status": "Source parity checked",
+      "review_status": "Awaiting owner review"
     }
   ],
   "art_direction_status": "provisional; generated assets await owner review",

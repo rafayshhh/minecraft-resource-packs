@@ -835,7 +835,7 @@
     {
       "id": "diamond_layer_1",
       "expected_path": "assets/minecraft/textures/models/armor/diamond_layer_1.png",
-      "category": "specialized",
+      "category": "armor",
       "original_dimensions": [
         64,
         32
@@ -844,9 +844,9 @@
         64,
         32
       ],
-      "animation_requirements": "none identified in local 1.8.9 JAR",
-      "rendering_considerations": "Armor UV atlas; maintain mapping dimensions.",
-      "verification_source": "local Minecraft Java 1.8.9 JAR (read-only)",
+      "animation_requirements": "None",
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers.",
+      "verification_source": "Local 1.8.9 client JAR, read-only",
       "verified": true,
       "requires_optifine": false
     },
@@ -3297,6 +3297,636 @@
       "verification_source": "Local Minecraft 1.8.9 client JAR, read-only",
       "animation_requirements": "32 directional frames",
       "rendering_considerations": "Preserve legacy sheet layout."
+    },
+    {
+      "id": "leather_layer_1",
+      "expected_path": "assets/minecraft/textures/models/armor/leather_layer_1.png",
+      "category": "armor",
+      "original_dimensions": [
+        64,
+        32
+      ],
+      "proposed_target_dimensions": [
+        64,
+        32
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "leather_layer_2",
+      "expected_path": "assets/minecraft/textures/models/armor/leather_layer_2.png",
+      "category": "armor",
+      "original_dimensions": [
+        64,
+        32
+      ],
+      "proposed_target_dimensions": [
+        64,
+        32
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "leather_helmet",
+      "expected_path": "assets/minecraft/textures/items/leather_helmet.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "leather_chestplate",
+      "expected_path": "assets/minecraft/textures/items/leather_chestplate.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "leather_leggings",
+      "expected_path": "assets/minecraft/textures/items/leather_leggings.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "leather_boots",
+      "expected_path": "assets/minecraft/textures/items/leather_boots.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "leather_layer_1_overlay",
+      "expected_path": "assets/minecraft/textures/models/armor/leather_layer_1_overlay.png",
+      "category": "armor",
+      "original_dimensions": [
+        64,
+        32
+      ],
+      "proposed_target_dimensions": [
+        64,
+        32
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "leather_layer_2_overlay",
+      "expected_path": "assets/minecraft/textures/models/armor/leather_layer_2_overlay.png",
+      "category": "armor",
+      "original_dimensions": [
+        64,
+        32
+      ],
+      "proposed_target_dimensions": [
+        64,
+        32
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "leather_helmet_overlay",
+      "expected_path": "assets/minecraft/textures/items/leather_helmet_overlay.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "leather_chestplate_overlay",
+      "expected_path": "assets/minecraft/textures/items/leather_chestplate_overlay.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "leather_leggings_overlay",
+      "expected_path": "assets/minecraft/textures/items/leather_leggings_overlay.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "leather_boots_overlay",
+      "expected_path": "assets/minecraft/textures/items/leather_boots_overlay.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "chainmail_layer_1",
+      "expected_path": "assets/minecraft/textures/models/armor/chainmail_layer_1.png",
+      "category": "armor",
+      "original_dimensions": [
+        64,
+        32
+      ],
+      "proposed_target_dimensions": [
+        64,
+        32
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "chainmail_layer_2",
+      "expected_path": "assets/minecraft/textures/models/armor/chainmail_layer_2.png",
+      "category": "armor",
+      "original_dimensions": [
+        64,
+        32
+      ],
+      "proposed_target_dimensions": [
+        64,
+        32
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "chainmail_helmet",
+      "expected_path": "assets/minecraft/textures/items/chainmail_helmet.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "chainmail_chestplate",
+      "expected_path": "assets/minecraft/textures/items/chainmail_chestplate.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "chainmail_leggings",
+      "expected_path": "assets/minecraft/textures/items/chainmail_leggings.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "chainmail_boots",
+      "expected_path": "assets/minecraft/textures/items/chainmail_boots.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "iron_layer_1",
+      "expected_path": "assets/minecraft/textures/models/armor/iron_layer_1.png",
+      "category": "armor",
+      "original_dimensions": [
+        64,
+        32
+      ],
+      "proposed_target_dimensions": [
+        64,
+        32
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "iron_layer_2",
+      "expected_path": "assets/minecraft/textures/models/armor/iron_layer_2.png",
+      "category": "armor",
+      "original_dimensions": [
+        64,
+        32
+      ],
+      "proposed_target_dimensions": [
+        64,
+        32
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "iron_helmet",
+      "expected_path": "assets/minecraft/textures/items/iron_helmet.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "iron_chestplate",
+      "expected_path": "assets/minecraft/textures/items/iron_chestplate.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "iron_leggings",
+      "expected_path": "assets/minecraft/textures/items/iron_leggings.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "iron_boots",
+      "expected_path": "assets/minecraft/textures/items/iron_boots.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "gold_layer_1",
+      "expected_path": "assets/minecraft/textures/models/armor/gold_layer_1.png",
+      "category": "armor",
+      "original_dimensions": [
+        64,
+        32
+      ],
+      "proposed_target_dimensions": [
+        64,
+        32
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "gold_layer_2",
+      "expected_path": "assets/minecraft/textures/models/armor/gold_layer_2.png",
+      "category": "armor",
+      "original_dimensions": [
+        64,
+        32
+      ],
+      "proposed_target_dimensions": [
+        64,
+        32
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "gold_helmet",
+      "expected_path": "assets/minecraft/textures/items/gold_helmet.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "gold_chestplate",
+      "expected_path": "assets/minecraft/textures/items/gold_chestplate.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "gold_leggings",
+      "expected_path": "assets/minecraft/textures/items/gold_leggings.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "gold_boots",
+      "expected_path": "assets/minecraft/textures/items/gold_boots.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "diamond_layer_2",
+      "expected_path": "assets/minecraft/textures/models/armor/diamond_layer_2.png",
+      "category": "armor",
+      "original_dimensions": [
+        64,
+        32
+      ],
+      "proposed_target_dimensions": [
+        64,
+        32
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "diamond_helmet",
+      "expected_path": "assets/minecraft/textures/items/diamond_helmet.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "diamond_chestplate",
+      "expected_path": "assets/minecraft/textures/items/diamond_chestplate.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "diamond_leggings",
+      "expected_path": "assets/minecraft/textures/items/diamond_leggings.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
+    },
+    {
+      "id": "diamond_boots",
+      "expected_path": "assets/minecraft/textures/items/diamond_boots.png",
+      "category": "item",
+      "original_dimensions": [
+        16,
+        16
+      ],
+      "proposed_target_dimensions": [
+        16,
+        16
+      ],
+      "verified": true,
+      "verification_source": "Local 1.8.9 client JAR, read-only",
+      "animation_requirements": "None",
+      "requires_optifine": false,
+      "rendering_considerations": "Neutral dye base and fixed trim for leather; legacy biped UVs for equipped layers."
     }
   ]
 }

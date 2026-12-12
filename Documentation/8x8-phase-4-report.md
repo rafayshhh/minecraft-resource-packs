@@ -1,6 +1,6 @@
 # Phase 4 gameplay essentials
 
-Baseline `61270079e73fd531da0f3020f0b1b13efb351d2d` contained 36 gameplay PNGs. This development build contains 173. The official owner-supplied portrait replaces the cyan badge. All gameplay artwork remains provisional pending owner review.
+Baseline `61270079e73fd531da0f3020f0b1b13efb351d2d` contained 36 gameplay PNGs. The initial Phase 4 build contained 173. The [armor and interaction follow-up](8x8-armor-design.md) brings the current total to 209. The official owner-supplied portrait replaces the cyan badge. All gameplay artwork remains provisional pending owner review.
 
 | New family | PNGs | Coverage |
 | --- | ---: | --- |
@@ -31,12 +31,12 @@ The selected ZIP displayed the portrait, pack name and version. In the local day
 
 A local integration harness triggered a resource reload, held the client's use-item binding and captured its framebuffer at 4, 15 and 25 draw ticks. All three native bow models rendered, with increasing draw apparent in both the hand and hotbar. The harness and test saves are development fixtures outside the ZIP. See the [original game captures](../Gallery/screenshots/8x8-phase-4/).
 
-The former milestone records first- and third-person tests for every sword. Exhaustive held views of every new tool, projectile flight, compass heading accuracy, chest opening, potion effects and competitive server play still need QA. The third-person camera check in this pass did not yield a usable held-model capture. Server-specific shop mappings remain unverified. This build targets vanilla resources.
+The former milestone records first- and third-person tests for every sword. Exhaustive held views of every new tool, projectile flight, compass heading accuracy, chest opening, potion effects and competitive server play were pending at the initial Phase 4 checkpoint. The third-person camera check in this pass did not yield a usable held-model capture. Server-specific shop mappings remain unverified. This build targets vanilla resources.
 
 ## Reproduction and next milestone
 
 Edit the family matrices and variant palettes in `Source/design-specs/8x8/gameplay-essentials.json`. Special UV and compass sources are in `Tools/legacy_sprites.py`. Generate with `python -m Tools.gameplay_essentials` and run the same module with `--check` for non-mutating parity. The pre-existing combat and defense generators still own their original assets. Use `python -m Tools.phase4_previews` to regenerate the gallery from the pack and baseline Git revision.
 
-Prioritize equipped armor, dye overlays and inventory icons as a separately tested UV batch. Stained-pane edge strips, trapped/ender/holiday chests and specialized map variants continue to use vanilla assets. Interface and effects follow the [roadmap](roadmap.md). The [performance audit](8x8-performance-audit.md) gives measured asset sizes and a runtime benchmark procedure.
+The follow-up completes equipped armor, dye overlays and inventory icons. Stained-pane edge strips, trapped/ender/holiday chests and specialized map variants continue to use vanilla assets. Interface and effects follow the [roadmap](roadmap.md). The [performance audit](8x8-performance-audit.md) gives measured asset sizes and a runtime benchmark procedure.
 
 Baseline validation passed 37 tests. Phase 4 passed 40 tests and all three source parity checks. All editions validated and built. A second build matched the tested ZIP byte for byte. Its 176 entries comprise two root pack files, 173 gameplay PNGs and the compass metadata. The full-resolution portrait, previews and editable sources stay outside the ZIP.

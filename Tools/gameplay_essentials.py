@@ -5,7 +5,7 @@ from pathlib import Path
 from PIL import Image
 
 from Tools.combat_assets import PACK, ROOT
-from Tools import legacy_sprites
+from Tools import armor_art, legacy_sprites
 from Tools.image_utils import render_pixel_matrix
 
 SOURCE = ROOT / "Source/design-specs/8x8/gameplay-essentials.json"
@@ -47,7 +47,8 @@ def generate(check=False):
             raise ValueError(f"manifest dimensions differ for {path}")
         outputs[path] = image
     sheets = legacy_sprites.textures()
-    specialized = {a["path"]: a for a in manifest["assets"] if a["source_definition"].startswith("Tools/legacy_sprites.py#")}
+    sheets.update(armor_art.textures())
+    specialized = {a["path"]: a for a in manifest["assets"] if a["source_definition"].startswith(("Tools/legacy_sprites.py#", "Tools/armor_art.py#"))}
     if set(sheets) != set(specialized):
         raise ValueError("specialized sheets and manifest coverage differ")
     for path, sheet in sheets.items():

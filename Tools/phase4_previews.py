@@ -3,7 +3,7 @@ import io
 import json
 import subprocess
 from pathlib import Path
-from PIL import Image
+from PIL import Image, ImageChops
 from Tools.gameplay_essentials import PACK, ROOT, BRAND, SOURCE
 from Tools.generate_refinement_previews import panel, place, surface
 
@@ -30,6 +30,23 @@ def main():
                 if "/blocks/" in path:
                     place(sheet,surface(image),x+85,y,64,"#5a5860")
         panel(group,"Enlarged and native pixels   /   block faces repeat 4 x 4",list(paths),4,99,draw).save(OUT/(group.lower()+".png"))
+    def armor_row(sheet, material, x, y):
+        for idx, piece in enumerate(("helmet","chestplate","leggings","boots")):
+            dye = {"leather red":"#d63045", "leather blue":"#396dd9"}.get(material)
+            prefix = PACK / "assets/minecraft/textures/items"
+            filename = ("leather" if dye else material) + "_" + piece
+            with Image.open(prefix / (filename+".png")) as file:
+                icon = file.convert("RGBA")
+            if dye:
+                tinted = ImageChops.multiply(icon.convert("RGB"),Image.new("RGB",icon.size,dye)).convert("RGBA")
+                tinted.putalpha(icon.getchannel("A"))
+                with Image.open(prefix / (filename+"_overlay.png")) as trim:
+                    tinted.alpha_composite(trim)
+                icon = tinted
+            place(sheet,icon,x+36*idx,y,32)
+            place(sheet,icon,x+36*idx+8,y+38,16)
+    panel("Armor inventory", "32 px and native 16 px   /   leather trim composited after dye",
+          ["leather red","leather blue","chainmail","iron","gold","diamond"],3,96,armor_row).save(OUT/"armor.png")
     def compare(sheet,name,x,y):
         path=f"assets/minecraft/textures/blocks/wool_colored_{name}.png"
         raw=subprocess.check_output(["git","show",BASE+":"+(PACK.relative_to(ROOT)/path).as_posix()],cwd=ROOT)
