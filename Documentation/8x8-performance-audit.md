@@ -1,5 +1,7 @@
 # 8x8 development build footprint
 
+Current three-edition results and the Phase 9 calibration are in the [shared performance report](collection-performance.md). The sections below retain historical checkpoint measurements.
+
 | Asset measure | Phase 3.1 | Phase 4 |
 | --- | ---: | ---: |
 | Gameplay PNGs | 36 | 173 |

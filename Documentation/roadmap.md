@@ -1,6 +1,6 @@
 # Development roadmap
 
-1. **Phase 9: three-edition consistency, controlled performance benchmarks and final competitive QA.** Compare the 233-path packs without regenerating approved work. Evaluate palette/material consistency, inventory recognition, scale-1 named shops, combat silhouettes, damage/status states, low fire and particles in owner-operated Bedwars matches.
-2. Benchmark vanilla, 8x8, 16x16 and 32x32 under identical camera/world/client/settings conditions. Validate the capture method first, then report average FPS, frame-time consistency and 1% lows; retain raw evidence. Current footprint measurements do not establish FPS improvements.
-3. Resolve remaining rendering defects demonstrated by QA; verify all standalone ZIPs and owner approval. [Phase 8 evidence and limitations](32x32-phase8-report.md).
-4. Resolve artwork licensing and prepare one joint release of all three packs. Do not publish before explicit owner approval.
+1. **Phase 10 — final owner approval and joint release.** Review the three development candidates using the [Phase 9 owner-operated checklist](phase9-report.md#owner-operated-bedwars-checklist). Record each edition's approval, demonstrate any fixes, and settle artwork licensing explicitly.
+2. Complete a valid foreground benchmark calibration with the necessary ETW permissions, then run the controlled four-way protocol in the [shared performance report](collection-performance.md). Alternatively, the owner must explicitly accept publication without performance claims. Current short guard success is not an FPS result.
+3. Address only demonstrated defects, preserving unrelated artwork. Revalidate source parity, standalone builds and checksums after changes.
+4. On explicit publication authorization, use the [joint-release draft](joint-release-draft.md), attach three independent ZIPs/checksums and genuine approved screenshots. Until then, do not publish or change artwork licensing.

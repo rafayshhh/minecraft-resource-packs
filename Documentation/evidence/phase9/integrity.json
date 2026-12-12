@@ -1,0 +1,53 @@
+{
+  "8x8": {
+    "zip_bytes": 103330,
+    "sha256": "b9b4f9ce96079c1bf2022e2f7ada3c47e2e0222df923f8694d8969df0810cb3a",
+    "matches_starting_checkpoint": true,
+    "independent_rebuild_identical": true,
+    "png_chunks": [
+      "IDAT",
+      "IEND",
+      "IHDR",
+      "PLTE",
+      "tRNS"
+    ],
+    "textures": 233,
+    "texels": 988096,
+    "rgba_bytes": 3952384,
+    "png_bytes": 51147
+  },
+  "16x16": {
+    "zip_bytes": 109190,
+    "sha256": "07b846cbdc42987eb23eb5397b7d24f29925fc75a7ebc729827935074117428c",
+    "matches_starting_checkpoint": true,
+    "independent_rebuild_identical": true,
+    "png_chunks": [
+      "IDAT",
+      "IEND",
+      "IHDR",
+      "PLTE",
+      "tRNS"
+    ],
+    "textures": 233,
+    "texels": 1069312,
+    "rgba_bytes": 4277248,
+    "png_bytes": 56253
+  },
+  "32x32": {
+    "zip_bytes": 131805,
+    "sha256": "16087266a39f76b70036782c05212ff298fff195f1f658dc2433b29fc297cc5e",
+    "matches_starting_checkpoint": true,
+    "independent_rebuild_identical": true,
+    "png_chunks": [
+      "IDAT",
+      "IEND",
+      "IHDR",
+      "PLTE",
+      "tRNS"
+    ],
+    "textures": 233,
+    "texels": 1478656,
+    "rgba_bytes": 5914624,
+    "png_bytes": 78511
+  }
+}

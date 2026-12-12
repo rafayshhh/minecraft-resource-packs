@@ -1,0 +1,20 @@
+{
+  "coverage_per_edition": 233,
+  "total_textures": 699,
+  "identical_specialized_atlases": 33,
+  "branding_pixels": "identical",
+  "animation_and_filter_metadata": "identical",
+  "calibration_samples": 40,
+  "calibration_checks": "pass",
+  "presentmon_version": "2.6.1",
+  "presentmon_sha256": "809c339627136cb618b1c702a330045614d90bed42a9a4c74f0d817d8142845a",
+  "presentation_capture": "blocked: ETW access denied",
+  "hardware": "Intel HD Graphics 520 / Intel Core i7-6600U",
+  "graphics_driver": "31.0.101.2111",
+  "fps": null,
+  "median_ms": null,
+  "p99_ms": null,
+  "one_percent_low_fps": null,
+  "reload_time_ms": null,
+  "comparable_process_memory_bytes": null
+}

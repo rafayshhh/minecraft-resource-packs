@@ -10,17 +10,28 @@ A maintainable workspace for original Minecraft Java resource packs by RafayShhh
 | RafayShhh Bedwars | 1.8.9 | 16x16 | Development |
 | RafayShhh Bedwars | 1.8.9 | 32x32 | Development |
 
-The 8x8 development pack contains 233 gameplay textures, including the competitive HUD, container interfaces and PvP effects. The [Phase 5 report](Documentation/8x8-phase-5-report.md) links the artwork boards and vanilla client captures. Start development from the [current handoff](Documentation/CURRENT_STATE.md). The 16x16 development pack now matches all 233 gameplay paths with native block/item artwork and verified legacy atlases. See its [implementation and runtime evidence](Documentation/16x16-phase7-report.md). The 32x32 edition now also covers all 233 paths with original native blocks/items and integer-driven animations. See its [Phase 8 report and runtime evidence](Documentation/32x32-phase8-report.md). All three editions are independently installable development packs awaiting joint review and approval.
+All three editions cover the same **233 gameplay texture paths** with original native block/item artwork, consistent crimson branding and verified legacy atlases. They remain development candidates awaiting joint approval. See the [collection review](Documentation/phase9-report.md), [draft release notes](Documentation/joint-release-draft.md) and [current handoff](Documentation/CURRENT_STATE.md).
+
+![RafayShhh collection preview](Gallery/previews/collection/presentation.png)
+
+| Edition | Standalone ZIP | Estimated decoded artwork RGBA |
+|---|---:|---:|
+| 8x8 | 103,330 bytes | 3,952,384 bytes |
+| 16x16 | 109,190 bytes | 4,277,248 bytes |
+| 32x32 | 131,805 bytes | 5,914,624 bytes |
+
+These estimates are not total runtime memory. **No controlled FPS comparison is available.** See the [calibration results and benchmark retry procedure](Documentation/collection-performance.md). Choose by preferred pixel detail, not an unverified performance ranking.
 
 ## Compatibility and installation
 
-Target: Minecraft Java 1.8.9, resource pack format 1. Copy a built ZIP from `Builds/` into `.minecraft/resourcepacks`, open **Options → Resource Packs**, and activate it. The ZIP root contains `pack.mcmeta`, `pack.png`, and `assets/`. All three ZIPs have been tested in isolated Java 1.8.9 clients.
+Target: Minecraft Java 1.8.9, resource pack format 1. Copy a built ZIP from `Builds/` into `.minecraft/resourcepacks`, open **Options → Resource Packs**, and activate it. Keep the ZIP intact and enable only one edition at a time. No OptiFine or shaders are required. Bedrock and other Java versions are not verified. The ZIP root contains `pack.mcmeta`, `pack.png`, and `assets/`. All three ZIPs have been tested in isolated Java 1.8.9 clients.
 
 ## Development
 
 Requires Python 3.10+ and Pillow; pytest is needed for tests. Install with `python -m pip install -e .[dev]`. Commands:
 
 ```sh
+python -m Tools.collection_review
 python -m Tools.bedwars16 --check --previews
 python -m Tools.bedwars32 --check --previews
 python -m Tools.validate --all
