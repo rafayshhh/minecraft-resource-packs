@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Expanded 16x16 from three samples to 233 gameplay textures: independent native blocks, combat items, tools, armor icons, compass and animations; shared original legacy HUD, containers, entity/armor atlases and effects. Added source parity, strict payload validation and isolated 1.8.9 captures. [Phase 7 report](Documentation/16x16-phase7-report.md)
+
 - Reviewed the 8x8 release candidate, extended chest layout coverage to all six row counts and recorded the controlled benchmark calibration. [Phase 6 report](Documentation/8x8-phase-6-report.md)
 
 - Added the Phase 5 competitive HUD, survival and creative containers, low fire, particles, glint, liquids and sky to the 1.8.9 8x8 pack. See the [verification report](Documentation/8x8-phase-5-report.md).

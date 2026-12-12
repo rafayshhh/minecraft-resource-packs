@@ -1,0 +1,1740 @@
+[
+  {
+    "path": "assets/minecraft/textures/items/wood_sword.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/stone_sword.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/iron_sword.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/gold_sword.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/diamond_sword.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/diamond.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/emerald.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/iron_ingot.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/gold_ingot.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/wool_colored_white.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/wool_colored_orange.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/wool_colored_magenta.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/wool_colored_light_blue.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/wool_colored_yellow.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/wool_colored_lime.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/wool_colored_pink.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/wool_colored_gray.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/wool_colored_silver.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/wool_colored_cyan.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/wool_colored_purple.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/wool_colored_blue.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/wool_colored_brown.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/wool_colored_green.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/wool_colored_red.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/wool_colored_black.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/end_stone.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/obsidian.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/planks_oak.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/sandstone_normal.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/sandstone_top.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/sandstone_bottom.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/glass.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/ladder.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/tnt_top.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/tnt_side.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/tnt_bottom.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/stone.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/cobblestone.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/stonebrick.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/stonebrick_cracked.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/stonebrick_carved.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/bedrock.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/dirt.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/grass_top.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/gravel.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/sand.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/hardened_clay.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/brick.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/quartz_block_side.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/quartz_block_top.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/quartz_block_bottom.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/stonebrick_mossy.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/grass_side.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/grass_side_overlay.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/hardened_clay_stained_white.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/glass_white.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/hardened_clay_stained_orange.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/glass_orange.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/hardened_clay_stained_magenta.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/glass_magenta.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/hardened_clay_stained_light_blue.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/glass_light_blue.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/hardened_clay_stained_yellow.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/glass_yellow.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/hardened_clay_stained_lime.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/glass_lime.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/hardened_clay_stained_pink.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/glass_pink.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/hardened_clay_stained_gray.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/glass_gray.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/hardened_clay_stained_silver.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/glass_silver.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/hardened_clay_stained_cyan.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/glass_cyan.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/hardened_clay_stained_purple.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/glass_purple.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/hardened_clay_stained_blue.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/glass_blue.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/hardened_clay_stained_brown.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/glass_brown.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/hardened_clay_stained_green.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/glass_green.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/hardened_clay_stained_red.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/glass_red.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/hardened_clay_stained_black.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/glass_black.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/log_oak.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/log_oak_top.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/planks_spruce.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/log_spruce.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/log_spruce_top.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/planks_birch.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/log_birch.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/log_birch_top.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/planks_jungle.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/log_jungle.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/log_jungle_top.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/planks_acacia.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/log_acacia.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/log_acacia_top.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/planks_big_oak.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/log_big_oak.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/log_big_oak_top.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/coal_ore.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/coal_block.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/iron_ore.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/iron_block.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/gold_ore.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/gold_block.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/diamond_ore.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/diamond_block.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/emerald_ore.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/emerald_block.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/redstone_ore.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/redstone_block.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/lapis_ore.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/lapis_block.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/quartz_ore.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/wood_pickaxe.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/wood_axe.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/wood_shovel.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/wood_hoe.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/stone_pickaxe.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/stone_axe.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/stone_shovel.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/stone_hoe.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/iron_pickaxe.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/iron_axe.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/iron_shovel.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/iron_hoe.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/gold_pickaxe.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/gold_axe.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/gold_shovel.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/gold_hoe.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/diamond_pickaxe.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/diamond_axe.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/diamond_shovel.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/diamond_hoe.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/shears.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/bow_standby.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/bow_pulling_0.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/bow_pulling_1.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/bow_pulling_2.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/arrow.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/apple.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/apple_golden.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/fireball.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/ender_pearl.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/bucket_empty.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/bucket_water.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/stick.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/feather.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/string.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/snowball.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/egg.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/flint_and_steel.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/bread.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/beef_cooked.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/potion_bottle_drinkable.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/potion_bottle_empty.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/potion_bottle_splash.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/potion_overlay.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/bed_head_top.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/bed_feet_top.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/bed_head_side.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/bed_feet_side.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/bed_head_end.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/bed_feet_end.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/bed.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/entity/chest/normal.png",
+    "dimensions": [
+      64,
+      64
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/entity/chest/normal_double.png",
+    "dimensions": [
+      128,
+      64
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/entity/arrow.png",
+    "dimensions": [
+      32,
+      32
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/compass.png",
+    "metadata": {
+      "animation": {}
+    },
+    "dimensions": [
+      16,
+      512
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/models/armor/leather_layer_1.png",
+    "dimensions": [
+      64,
+      32
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/models/armor/leather_layer_2.png",
+    "dimensions": [
+      64,
+      32
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/leather_helmet.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/leather_chestplate.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/leather_leggings.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/leather_boots.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/models/armor/leather_layer_1_overlay.png",
+    "dimensions": [
+      64,
+      32
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/models/armor/leather_layer_2_overlay.png",
+    "dimensions": [
+      64,
+      32
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/leather_helmet_overlay.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/leather_chestplate_overlay.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/leather_leggings_overlay.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/leather_boots_overlay.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/models/armor/chainmail_layer_1.png",
+    "dimensions": [
+      64,
+      32
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/models/armor/chainmail_layer_2.png",
+    "dimensions": [
+      64,
+      32
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/chainmail_helmet.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/chainmail_chestplate.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/chainmail_leggings.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/chainmail_boots.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/models/armor/iron_layer_1.png",
+    "dimensions": [
+      64,
+      32
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/models/armor/iron_layer_2.png",
+    "dimensions": [
+      64,
+      32
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/iron_helmet.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/iron_chestplate.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/iron_leggings.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/iron_boots.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/models/armor/gold_layer_1.png",
+    "dimensions": [
+      64,
+      32
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/models/armor/gold_layer_2.png",
+    "dimensions": [
+      64,
+      32
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/gold_helmet.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/gold_chestplate.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/gold_leggings.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/gold_boots.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/models/armor/diamond_layer_1.png",
+    "dimensions": [
+      64,
+      32
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/models/armor/diamond_layer_2.png",
+    "dimensions": [
+      64,
+      32
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/diamond_helmet.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/diamond_chestplate.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/diamond_leggings.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/items/diamond_boots.png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/gui/icons.png",
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/gui/widgets.png",
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/particle/particles.png",
+    "dimensions": [
+      128,
+      128
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/entity/explosion.png",
+    "dimensions": [
+      128,
+      128
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/misc/enchanted_item_glint.png",
+    "metadata": {
+      "texture": {
+        "blur": true
+      }
+    },
+    "dimensions": [
+      32,
+      32
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/gui/container/inventory.png",
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/gui/container/generic_54.png",
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/gui/container/crafting_table.png",
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/gui/container/furnace.png",
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/gui/container/hopper.png",
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/gui/container/dispenser.png",
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/gui/container/creative_inventory/tab_items.png",
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/gui/container/creative_inventory/tab_item_search.png",
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/gui/container/creative_inventory/tab_inventory.png",
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/gui/container/creative_inventory/tabs.png",
+    "dimensions": [
+      256,
+      256
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/environment/sun.png",
+    "dimensions": [
+      32,
+      32
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/environment/moon_phases.png",
+    "dimensions": [
+      128,
+      64
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/fire_layer_0.png",
+    "metadata": {
+      "animation": {
+        "frames": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    "dimensions": [
+      16,
+      512
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/fire_layer_1.png",
+    "metadata": {
+      "animation": {}
+    },
+    "dimensions": [
+      16,
+      512
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/water_still.png",
+    "metadata": {
+      "animation": {
+        "frametime": 2
+      }
+    },
+    "dimensions": [
+      16,
+      512
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/water_flow.png",
+    "metadata": {
+      "animation": {}
+    },
+    "dimensions": [
+      32,
+      1024
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/lava_still.png",
+    "metadata": {
+      "animation": {
+        "frametime": 2,
+        "frames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    "dimensions": [
+      16,
+      320
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/blocks/lava_flow.png",
+    "metadata": {
+      "animation": {
+        "frametime": 3
+      }
+    },
+    "dimensions": [
+      32,
+      512
+    ]
+  },
+  {
+    "path": "assets/minecraft/textures/environment/clouds.png",
+    "dimensions": [
+      256,
+      256
+    ]
+  }
+]

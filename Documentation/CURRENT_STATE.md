@@ -1,25 +1,28 @@
-# Current state · RafayShhh 8x8 Bedwars
+# Current state — RafayShhh Bedwars
 
-**Milestone** · Phase 6 release-candidate review of the Phase 5 payload, Minecraft Java 1.8.9, pack format 1. Development artwork awaits owner approval. Licensing is pending.
+**Milestone:** Phase 7 implemented: 16x16 now matches all 233 gameplay texture paths of the 8x8 edition. Java 1.8.9, pack format 1. Artwork remains provisional; owner approval and licensing are pending. No official release.
 
-| Verified local build | Result |
-|---|---:|
-| Gameplay textures | 233 |
-| Automated tests | 46 passing |
-| Distributable ZIP | 103,330 bytes |
-| Gameplay texels | 988,096 |
-| Estimated decoded RGBA | 3,952,384 bytes |
+**Starting checkpoint:** `e39ee581c0e8ef74e9d20cdcccdfdfc8b46e6eac`. The Phase 7 commit contains the report and this handoff; consult Git for its full hash.
 
-ZIP SHA-256 is `b9b4f9ce96079c1bf2022e2f7ada3c47e2e0222df923f8694d8969df0810cb3a`. All editions validate and rebuild deterministically. Live CI status for main appears below.
+| Verified local result | 8x8 | 16x16 | 32x32 |
+|---|---:|---:|---:|
+| Gameplay textures | 233 | 233 | 3 |
+| ZIP bytes | 103,330 | 109,190 | 2,019 |
+| Decoded gameplay texels | 988,096 | 1,069,312 | 3,072 |
+| Estimated RGBA bytes | 3,952,384 | 4,277,248 | 12,288 |
 
-[![Validate](https://github.com/rafayshhh/minecraft-resource-packs/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/rafayshhh/minecraft-resource-packs/actions/workflows/validate.yml) [![Build packs](https://github.com/rafayshhh/minecraft-resource-packs/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/rafayshhh/minecraft-resource-packs/actions/workflows/build.yml)
+**Complete coverage:** swords, wool, resources, defense/building materials, ores, tools, bow stages, utility items, beds/chests, five armor sets, HUD and common containers, low fire, particles/glint, liquids and sky. Specialized legacy atlases reuse original project source drawings. Ordinary 16px art and animations have dedicated sources; no doubled 8px bitmap implementation. 8x8 and 32x32 payloads stayed unchanged.
 
-**Completed** · Official portrait, all five armor sets, weapons, tools, gameplay essentials, blocks, competitive HUD, chest and inventory screens, common containers, low fire, particles, glint, animated liquids and sky. The previous baseline was `b3f2fb1d4ab3fad07a83bbf4d80c202fd5d0ccb9` with 209 textures, 42 tests and an 81,534-byte ZIP.
+**Sources:** `Tools/bedwars16.py`, `bedwars16_items.py`, `bedwars16_blocks.py`, `bedwars16_effects.py`; contract `Source/design-specs/16x16/artwork.json`. Shared sources: competitive_gui/effects, legacy_sprites, armor_art and established team palette. Do not edit shared artwork casually: parity checks protect the completed editions.
 
-**Evidence** · Vanilla client reload and frame captures from the built ZIP are linked in the [Phase 5 report](8x8-phase-5-report.md). The Phase 6 calibration rejected its capture window. Comparative FPS and 1% lows remain pending. See the [release review and match checklist](8x8-phase-6-report.md).
+**Validation:** 53 tests passing; all packs validate/build; source parity and deterministic 16x16 packaging pass. CI checks native16 parity. [Validate CI](https://github.com/rafayshhh/minecraft-resource-packs/actions/workflows/validate.yml) · [Build CI](https://github.com/rafayshhh/minecraft-resource-packs/actions/workflows/build.yml).
 
-**Sources** · Phase 5 uses `Tools/competitive_gui.py`, `Tools/competitive_effects.py`, `Tools/phase5_art.py` and `Source/design-specs/8x8/competitive-atlases.json`. Palette ramps live in `Source/palettes/rafayshhh_8x8_master.json`. Existing artwork uses the combat, block and gameplay generators and `Tools/armor_art.py`.
+**Runtime evidence:** actual 16x16 ZIP loaded and reloaded in isolated 1.8.9 at GUI scale 1. Inventory/chests, HUD, armor, wool and liquid captures are in `Gallery/in-game/16x16-phase7/`; artwork sheets in `Gallery/previews/16x16/`. See only the [Phase 7 report](16x16-phase7-report.md) when those details are needed.
 
-**Verification** · Run `python -m Tools.phase5_art --check --boards`, `python -m Tools.gameplay_essentials --check`, `python -m pytest`, `python -m Tools.validate --all`, `python -m Tools.build --all` and `python -m Tools.texture_audit --all`. Generated ZIPs go in `Builds/`.
+**Performance:** storage and decoded footprint measured; no reliable comparative FPS/1% lows yet. Do not claim an FPS gain. Prior benchmark calibration did not yield valid results.
 
-**Next priority** · Owner review at GUI scale 1 in a live Bedwars match. Check damage and hunger recognition, long shop titles, glint and hit feedback. Then run the [controlled benchmark](8x8-performance-audit.md). Single-player coverage does not exercise server-specific shop layouts. The remaining specialized containers use game fallback assets.
+**Known gaps:** owner visual approval; live Bedwars shop/combat playtest; comprehensive status/container interactions; licensing; controlled benchmarks. Other vanilla assets remain fallback. No release until all editions are complete and approved.
+
+**Exact next priority:** Phase 8 — replace the 32x32 sample with original native art matching the 233-path inventory, preserving completed 8x8/16x16 payloads. Inspect only relevant sources; do not reload historical reports or scan all prior textures.
+
+**Checks:** `python -m Tools.bedwars16 --check --previews`, `python -m Tools.gameplay_essentials --check`, `python -m Tools.phase5_art --check`, `python -m pytest`, `python -m Tools.validate --all`, `python -m Tools.build --all`, `python -m Tools.texture_audit --all`.

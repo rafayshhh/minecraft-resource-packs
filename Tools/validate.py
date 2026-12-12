@@ -46,7 +46,7 @@ def validate_pack(pack):
             errors.append(f"invalid resource path {rel!r}"); continue
         if rel in seen: errors.append(f"duplicate manifest asset {rel}")
         seen.add(rel)
-        if pack.name == "RafayShhh-8x8-Bedwars-1.8.9":
+        if pack.name in {"RafayShhh-8x8-Bedwars-1.8.9", "RafayShhh-16x16-Bedwars-1.8.9"}:
           for field in ("id", "status", "source_definition", "provenance"):
             if not isinstance(entry.get(field), str) or not entry[field].strip():
               errors.append(f"manifest asset {rel} missing required {field}")
@@ -68,6 +68,29 @@ def validate_pack(pack):
               if dims and dims != list(im.size): errors.append(f"manifest dimensions mismatch for {rel}: {dims} vs {list(im.size)}")
               if im.width<1 or im.height<1: errors.append(f"invalid dimensions for {rel}")
           except Exception as exc: errors.append(f"corrupt PNG {rel}: {exc}")
+      if pack.name == "RafayShhh-16x16-Bedwars-1.8.9":
+        specs=json.loads((ROOT/"Source/design-specs/16x16/artwork.json").read_text())
+        verified={entry["path"] for entry in specs}
+        if seen != verified:
+            errors.append("16x16 coverage differs from verified source inventory")
+        permitted=set(verified)
+        for spec in specs:
+            path=spec["path"]
+            try:
+                with Image.open(pack/path) as im:
+                    if list(im.size)!=spec["dimensions"]:
+                        errors.append(f"incorrect native dimensions for {path}")
+            except OSError as exc:
+                errors.append(f"invalid native texture {path}: {exc}")
+            if "metadata" in spec:
+                permitted.add(path+".mcmeta")
+                try:
+                    if json.loads((pack/(path+".mcmeta")).read_text())!=spec["metadata"]:
+                        errors.append(f"incorrect legacy metadata for {path}")
+                except (ValueError,OSError) as exc:
+                    errors.append(f"invalid metadata for {path}: {exc}")
+        actual={file.relative_to(pack).as_posix() for file in (pack/"assets").rglob("*") if file.is_file()}
+        errors.extend(f"unexpected distributed file {path}" for path in sorted(actual-permitted))
       if pack.name == "RafayShhh-8x8-Bedwars-1.8.9":
         permitted = seen | {path+".mcmeta" for path in seen if path.endswith("/items/compass.png")}
         specs=json.loads((ROOT/"Source/design-specs/8x8/competitive-atlases.json").read_text())
