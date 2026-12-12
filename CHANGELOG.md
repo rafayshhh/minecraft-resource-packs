@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Reviewed the 8x8 release candidate, extended chest layout coverage to all six row counts and recorded the controlled benchmark calibration. [Phase 6 report](Documentation/8x8-phase-6-report.md)
+
 - Added the Phase 5 competitive HUD, survival and creative containers, low fire, particles, glint, liquids and sky to the 1.8.9 8x8 pack. See the [verification report](Documentation/8x8-phase-5-report.md).
 - Added all five armor sets with dyeable leather, refined chest interiors, and captured equipped armor, tools, arrow flight, four compass headings and both chest sizes in Minecraft 1.8.9.
 - Adopted the official crimson portrait for the 8x8 edition. Added 137 verified gameplay textures, revised four cool wool ramps and recorded a vanilla client and texture-footprint audit.

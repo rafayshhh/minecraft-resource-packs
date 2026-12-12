@@ -39,3 +39,17 @@ The subsequent armor build contains 209 gameplay PNGs and 73,408 decoded gamepla
 Twelve GUI atlases retain the 256×256 legacy coordinate space. Those atlases and the native cloud grid account for 851,968 added texels. The audit counts distributed PNGs. The client also loads vanilla fallback textures, so the table cannot predict the change in total GPU memory. The new fire and still liquids use 8-pixel frames. Flowing liquids use 16-pixel frames to support the rotated UV window.
 
 The build contains seven indexed block/item animations including the existing compass. Glint filtering is recorded separately from animation timing. Compression reduces storage. The client controls particle counts. Average FPS, frame times and 1% lows remain unmeasured.
+
+## Phase 6 footprint decision
+
+The 24 Phase 5 replacements add 914,688 decoded texels. Twelve GUI sheets and the cloud tile account for 851,968 (93.1%). Of the 786,432 GUI texels, 471,131 are fully transparent. Cropping a GUI sheet changes sampling because the legacy renderer expresses coordinates on a 256-unit grid. Downsampling a whole sheet can preserve normalized coordinates but loses one-pixel separators, glyphs and selection edges. Clearing already transparent pixels cannot reduce the decoded dimensions.
+
+The cloud grid sets the repeat field used for cloud geometry. The moon atlas preserves eight phase cells. Particle cells and armor panels have renderer-specific UVs. All 24 new sheets fit within their verified vanilla dimensions. Fire and still liquids already use 8-pixel frames, flowing liquids use 16, and the glint tile is 32 square. Trimming animation frames would alter the loop or its timing. The RC therefore retains the Phase 5 binary. The 13.46-fold increase compares distributed custom texels across checkpoints. Each newly covered path already had a vanilla fallback at runtime.
+
+### Phase 6 calibration on Intel HD Graphics 520
+
+The isolated vanilla calibration used the launcher legacy JVM, 768 MiB maximum heap, driver 31.0.101.2111, a fixed Windows power plan, 854×480, GUI scale 1, render distance 3, fancy graphics, all particles, mipmaps 0, VSync off and the 260/unlimited slider position. The server placed the camera at (8.5, 4, 3.5), yaw 0°, pitch 6°, in the fixed daylight armor display. The client logged a 512×512 block/item atlas. A process working-set spot sample was 674,738,176 bytes. It includes the integrated server and is unsuitable for a pack comparison.
+
+The calibration sampled Minecraft's native 240-frame timer on the client thread after a two-minute warm-up. Its screen/dimensions guard failed before a complete 90-second trace was saved. The initial framebuffer measured 854×480. The exception did not identify which part of the guard changed. No comparative FPS, 1% low, reload latency or memory delta is established.
+
+For a manual retry, use the three-way protocol above with a dedicated foreground session. Confirm an unobstructed world view, stable dimensions and matching power mode throughout capture. Capture individual frame intervals and reject focus, resize or camera interruptions. Compute average FPS as frame count divided by seconds, median and nearest-rank P99 in milliseconds, and 1% low as 1,000 divided by the mean milliseconds of the slowest 1% of frames. Record reloads and working sets at identical points in separate trials.

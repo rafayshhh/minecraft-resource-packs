@@ -14,11 +14,15 @@ def test_inventory_label_and_chest_slot_centres():
     assert inventory.getpixel((86,16))==inventory.getpixel((127,23))==art.fx.rgb("#cfdae3")
     atlas=art.gui.container("generic_54")
     ink=art.fx.rgb(art.gui.INK)
-    for rows in (1,3,6):
+    for rows in range(1,7):
         split=17+rows*18
         screen=Image.new("RGBA",(176,split+96))
         screen.paste(atlas.crop((0,0,176,split)),(0,0))
         screen.paste(atlas.crop((0,126,176,222)),(0,split))
+        # Chest title starts at (8,6). Exercise the full 163-pixel light backing.
+        for title_y in (6, split+4):
+            title=screen.crop((8,title_y,171,title_y+8))
+            assert title.getcolors()==[(163*8,art.fx.rgb("#cfdae3"))]
         starts=[18+18*i for i in range(rows)]+[split+y for y in (14,32,50,72)]
         for y in starts:
             for col in range(9):
