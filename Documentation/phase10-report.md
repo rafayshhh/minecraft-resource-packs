@@ -14,7 +14,11 @@ Starting checkpoint: `3775518dfc851e0e4f40e9f3908ff266e110b892`. Scope: local ca
 
 Each ZIP contains 233 gameplay PNGs plus the icon, pack.mcmeta and legitimate sidecars. Exact baseline hashes preserve the previously verified payload, required PNG chunks and source parity. Pack format remains 1; ZIP roots contain only pack.mcmeta, pack.png and assets. Standalone installability and naming/checksum reproduction have focused tests; an unreviewed hash is rejected.
 
-Final validation: **63 tests passed**. Collection review, all-pack validation/build/texture audit, and gameplay/Phase 5/16x16/32x32 source-parity checks passed. Candidate copies match independently rebuilt payloads; no pack files changed.
+The first new pinned-hash CI check exposed a previously undocumented portability limit: Git checkout normalizes pack.mcmeta from CRLF to LF, and Linux zlib emits different ZIP compression bytes than this Windows Python 3.15.2 zlib-ng build. Downloaded CI artifacts confirmed that artwork bytes match and only pack.mcmeta line endings differ in uncompressed contents. Existing same-environment determinism tests had not tested fixed hashes across platforms.
+
+No payload or baseline digest was changed to hide this difference. Staging remains strict: incompatible rebuilds fail; `--reviewed-builds` accepts canonical ZIPs only after checking their pinned hashes, exact entry set and current source contents (CRLF/LF equivalence allowed only for pack.mcmeta). This preserves the actual release bytes across platforms without claiming every source rebuild yields that hash. New regression coverage verifies both valid copies and rejection of compressor/hash drift. The final full suite passed **64 tests** after this fix. A future source-only, cross-platform byte-identical release pipeline would require pinned compression and explicit metadata line-ending policy; do not silently replace these candidates.
+
+Initial local validation: **63 tests passed**. Collection review, all-pack validation/build/texture audit, and gameplay/Phase 5/16x16/32x32 source-parity checks passed. Candidate copies match independently rebuilt payloads; no pack files changed.
 
 ## Presentation and QA
 

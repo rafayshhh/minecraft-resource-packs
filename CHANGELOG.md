@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Prepared local v1.0.0 candidates with release filenames and SHA-256 sidecars, preserving every verified ZIP byte. Added guarded candidate staging, finalized the README/release draft and documented owner gameplay, licensing, ETW and publication gates. [Phase 10 report](Documentation/phase10-report.md)
+- Prepared local v1.0.0 candidates with release filenames and SHA-256 sidecars, preserving every verified ZIP byte. Pinned-hash CI exposed compressor/metadata line-ending portability differences; canonical-archive staging now preserves the reviewed hashes and rejects source drift. Added guarded candidate staging, finalized the README/release draft and documented owner gameplay, licensing, ETW and publication gates. [Phase 10 report](Documentation/phase10-report.md)
 
 - Completed the three-edition consistency audit and draft joint-release presentation. Preserved all pack payloads, added collection contract checks and separated calibration diagnostics. The short foreground guard passed; PresentMon capture remains blocked by Windows ETW permissions. [Phase 9 report](Documentation/phase9-report.md)
 

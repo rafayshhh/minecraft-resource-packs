@@ -20,7 +20,7 @@ Compare [combat](https://github.com/rafayshhh/minecraft-resource-packs/blob/main
 | `RafayShhh-Bedwars-16x16-1.8.9-v1.0.0.zip` | 109,190 | `07b846cbdc42987eb23eb5397b7d24f29925fc75a7ebc729827935074117428c` |
 | `RafayShhh-Bedwars-32x32-1.8.9-v1.0.0.zip` | 131,805 | `16087266a39f76b70036782c05212ff298fff195f1f658dc2433b29fc297cc5e` |
 
-Each ZIP has a matching `.sha256` sidecar. Local files are in `Builds/`; regenerate with `python -m Tools.prepare_release`. Names identify the proposed release version without changing any reviewed payload bytes. No download URLs exist yet. Attach all six files only after authorization.
+Each ZIP has a matching `.sha256` sidecar. Local files are in `Builds/`; regenerate with `python -m Tools.prepare_release`. Different compressor versions and checkout line endings may change a rebuilt ZIP hash. Portable staging uses `--reviewed-builds PATH_TO_CANONICAL_ZIPS` and checks both pinned archive hashes and current source contents (allowing only CRLF/LF equivalence in pack.mcmeta). No alternate hash is silently accepted. Names identify the proposed release version without changing any reviewed payload bytes. No download URLs exist yet. Attach all six files only after authorization.
 
 ## Install
 

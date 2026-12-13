@@ -17,9 +17,11 @@
 - 16x16: `07b846cbdc42987eb23eb5397b7d24f29925fc75a7ebc729827935074117428c`
 - 32x32: `16087266a39f76b70036782c05212ff298fff195f1f658dc2433b29fc297cc5e`
 
+**Reproducibility limit:** canonical candidates use reviewed Windows Python 3.15.2/zlib-ng bytes and CRLF pack.mcmeta. Linux source builds differ in archive compression and pack.mcmeta line endings; artwork matches. Use `--reviewed-builds PATH` for portable exact-hash staging. It verifies pinned hashes, entry sets and current source bytes, allowing only pack.mcmeta CRLF/LF equivalence. No payload/digest changed; no claim of source-only identical hashes across environments.
+
 **Presentation:** README finalized for candidates; genuine screenshots/comparison boards reused. `Documentation/joint-release-draft.md` is the local v1.0.0 draft with attachment names/checksums, not a public GitHub release. No fabricated download links or performance claims.
 
-**Validation:** 63 tests passed; all pack validation/build/audit and generator-parity checks passed. Candidate staging tests cover deterministic reviewed hashes, correct sidecar filenames and rejection of unreviewed bytes. [Validate CI](https://github.com/rafayshhh/minecraft-resource-packs/actions/workflows/validate.yml) · [Build CI](https://github.com/rafayshhh/minecraft-resource-packs/actions/workflows/build.yml).
+**Validation:** 64 tests passed after the portability fix. All earlier pack validation/build/audit and generator-parity checks passed; payloads remain unchanged. Follow-up checks cover strict rejection and verified-archive staging. Candidate staging tests cover deterministic reviewed hashes, correct sidecar filenames and rejection of unreviewed bytes. [Validate CI](https://github.com/rafayshhh/minecraft-resource-packs/actions/workflows/validate.yml) · [Build CI](https://github.com/rafayshhh/minecraft-resource-packs/actions/workflows/build.yml).
 
 **Runtime:** established isolated 1.8.9 evidence retained for all packs; no unnecessary historical reruns. Owner-operated live gameplay is still pending for every edition. Exact installation order, checks and requested screenshots: `Documentation/owner-signoff.md`.
 

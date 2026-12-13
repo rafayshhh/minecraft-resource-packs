@@ -48,7 +48,7 @@ Scenes and GUI scales differ between captures. Offline evidence does not establi
 - `RafayShhh-Bedwars-16x16-1.8.9-v1.0.0.zip`
 - `RafayShhh-Bedwars-32x32-1.8.9-v1.0.0.zip`
 
-No release links are available until publication. For local owner testing, run `python -m Tools.prepare_release`; candidates are staged in `Builds/`. Their [sizes and SHA-256 hashes](Documentation/release-candidates.json) match the verified development payloads. Renaming the ZIPs does not alter their contents. [Prepared release notes](Documentation/joint-release-draft.md).
+No release links are available until publication. For local owner testing, run `python -m Tools.prepare_release`; candidates are staged in `Builds/`. Their [sizes and SHA-256 hashes](Documentation/release-candidates.json) match the verified development payloads. Cross-platform compression and metadata line endings can change rebuilt ZIP hashes; use `python -m Tools.prepare_release --reviewed-builds PATH_TO_CANONICAL_ZIPS` to stage verified originals elsewhere. The helper refuses mismatched hashes and source contents. Renaming the ZIPs does not alter their contents. [Prepared release notes](Documentation/joint-release-draft.md).
 
 ## Installation
 
