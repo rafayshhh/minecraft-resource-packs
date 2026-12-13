@@ -5,7 +5,7 @@
 - Keep distributable packs independently installable and scoped to their Minecraft version.
 - For Minecraft Java 1.8.9, use `pack_format: 1` and legacy paths such as `textures/blocks` and `textures/items`; verify names before adding assets.
 - Keep source manifests and development-only files out of ZIPs. ZIP root must contain `pack.mcmeta`, `pack.png`, and `assets/`.
-- Do not copy vanilla or third-party textures without documented rights. Artwork licensing is pending owner decision.
+- Do not copy vanilla or third-party textures without documented rights. Original artwork is All Rights Reserved under `ARTWORK-LICENSE.md`; preserve its limited gameplay permissions and the existing MIT tooling/documentation scope.
 - Keep artwork original, deterministic, native-resolution, and visually reviewed; do not claim in-game or performance verification without evidence.
 - Run `python -m pytest`, `python -m Tools.validate --all`, and `python -m Tools.build --all` after relevant changes.
 - Treat generated files in `Builds/` and `Gallery/previews/` as reproducible outputs.

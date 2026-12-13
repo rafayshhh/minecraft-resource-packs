@@ -1,6 +1,6 @@
 # RafayShhh Bedwars v1.0.0 — release draft
 
-**LOCAL DRAFT — NOT PUBLISHED. Owner QA, artwork licensing and publication authorization remain pending.** Proposed title: **RafayShhh Bedwars v1.0.0 — 8x8, 16x16 & 32x32 for Java 1.8.9**. Proposed tag: `v1.0.0` (not created).
+**LOCAL DRAFT — NOT PUBLISHED. Artwork licensing is approved; owner QA and publication authorization remain pending.** Proposed title: **RafayShhh Bedwars v1.0.0 — 8x8, 16x16 & 32x32 for Java 1.8.9**. Proposed tag: `v1.0.0` (not created).
 
 Three independent packs, one consistent collection: original native block/item artwork, the official crimson portrait and a charcoal/crimson interface. Each edition covers the same **233 gameplay texture paths**. Choose compact 8x8 clusters, 16x16 shading or finer 32x32 detail; these are visual choices, not measured FPS rankings.
 
@@ -13,6 +13,8 @@ Five short swords; all tools and bow stages; sixteen team wool colors; resources
 Compare [combat](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Gallery/previews/collection/combat.png), [materials](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Gallery/previews/collection/materials.png), [resources](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Gallery/previews/collection/resources.png) and [armor](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Gallery/previews/collection/armor.png). Screenshots use genuine isolated clients with different scenes/settings; they are not benchmark comparisons.
 
 ## Prepared attachments
+
+**Copyright © 2026 RafayShhh. All Rights Reserved.** The original artwork in each exact filename/hash listed below is governed by the [custom artwork terms](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/ARTWORK-LICENSE.md). Personal use of officially distributed packs in Minecraft and ordinary gameplay screenshots/videos/streams are permitted; separate redistribution, extraction/reuse and unauthorized modifications are not. Portrait/logo and branding are separately reserved. Keep this notice and terms link beside the downloads when publishing; the reviewed ZIPs contain no added license file and remain byte-for-byte unchanged.
 
 | Filename | Bytes | SHA-256 |
 |---|---:|---|
@@ -39,8 +41,8 @@ All three built ZIPs have isolated 1.8.9 rendering evidence. Public-server comba
 
 ## Credits and licensing
 
-Original project artwork/tooling: RafayShhh. Official owner-supplied portrait. Unofficial Minecraft resource-pack collection; not endorsed by Mojang or Microsoft. MIT applies to tooling only. **Artwork terms and portrait/logo scope are awaiting the owner's explicit decision.** Replace this pending statement with approved terms before publication.
+Original project artwork/tooling: RafayShhh. Official owner-supplied portrait. Unofficial Minecraft resource-pack collection; not endorsed by Mojang or Microsoft. The [existing MIT license](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/LICENSE) covers tooling and associated documentation, not the packs as artwork. [All Rights Reserved artwork terms](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/ARTWORK-LICENSE.md) cover all three editions and separately reserve the portrait/logo. Exceptions require prior written permission. Valid prior licenses, applicable legal exceptions and third-party rights are preserved; public source access is not a general artwork reuse license.
 
 ## Maintainer gate — remove only after completion
 
-Do not publish or push a release tag until gameplay sign-off, licensing scope, benchmark decision and explicit publication authorization are recorded. Recheck candidate hashes after any approved changes. The draft itself grants no artwork license.
+Do not publish or push a release tag until gameplay sign-off, benchmark decision and explicit publication authorization are recorded. Artwork licensing direction and portrait/logo scope are already approved. Recheck candidate hashes after any approved changes. The linked artwork terms provide the only new public artwork permissions; this draft does not authorize publication.

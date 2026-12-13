@@ -1,6 +1,6 @@
 # v1.0.0 candidate — owner sign-off
 
-**Status: all owner gameplay checks, artwork licensing and publication authorization are pending.** This is one checklist for all three editions. Offline captures do not close these items.
+**Status: All Rights Reserved artwork terms approved; all owner gameplay checks and publication authorization remain pending.** This is one checklist for all three editions. Offline captures do not close these items.
 
 ## Install and test
 
@@ -38,24 +38,18 @@ Feedback format: `Edition | server/map | GUI scale | test | pass/fail | observed
 
 The current process is not elevated and has no enabled Performance Log Users membership. A standard elevated session should satisfy PresentMon's ETW permission requirement, but it does not guarantee valid OpenGL measurements. Choose either an owner-approved elevated foreground calibration followed by the full protocol, or proceed without any performance claim after explicitly accepting that limitation. [Exact permission check and capture instructions](collection-performance.md#phase-10-permission-check).
 
-## Artwork license decision
+## Artwork license decision — approved
 
-No option is selected or applied. The MIT tooling license remains separate.
+Copyright © 2026 RafayShhh. **All Rights Reserved**, with limited personal Minecraft gameplay and ordinary gameplay screenshots/videos/streams permitted under [ARTWORK-LICENSE.md](../ARTWORK-LICENSE.md). All three editions are covered. Portrait/logo and branding are separately reserved, with no independent reuse permission. No Creative Commons license is granted. Existing MIT tooling/documentation rights remain unchanged.
 
-| Option | Intended permission |
-|---|---|
-| **Custom personal-use terms / reserved rights** | Allow playing with the packs while reserving redistribution, modifications and commercial artwork reuse unless separately permitted. Exact text must be drafted and approved before release. |
-| **CC BY 4.0** | Permit redistribution and adaptations, including commercial use, with credit, a license link and change notices. [Official terms](https://creativecommons.org/licenses/by/4.0/) |
-| **CC BY-NC-SA 4.0** | Permit attributed noncommercial redistribution/remixes; distributed adaptations use the same license. [Official terms](https://creativecommons.org/licenses/by-nc-sa/4.0/) |
-
-Creative Commons grants cannot be revoked for recipients who comply. Confirm that you control the rights being licensed. Also specify whether the portrait/logo is included or remains reserved separately; do not imply a trademark endorsement grant. This document lists choices and does not enact a license.
+This owner-approved licensing direction does not approve gameplay or publication. Terms are linked beside the checksum-identified attachments in the release draft; reviewed ZIPs remain unchanged.
 
 ## Publication gate
 
 Required owner decisions:
 
 - Approve each edition after gameplay QA, or identify specific defects to fix.
-- Select artwork terms and explicitly define portrait/logo scope.
+- Licensing direction is **approved and implemented**; portrait/logo are separately reserved. No further license selection is required.
 - Resolve the benchmark session or explicitly accept release without performance claims.
 - After any resulting edits and final checks, explicitly authorize **publishing joint v1.0.0 and its release tag**.
 

@@ -2,7 +2,9 @@
 
 Original pixel-art resource packs for **Minecraft Java 1.8.9**, available in **8x8, 16x16 and 32x32**. Each edition covers the same 233 gameplay texture paths, with native block/item artwork, a charcoal-and-crimson interface and the official RafayShhh portrait.
 
-**v1.0.0 candidates are prepared for owner review. No official release has been published.** Artwork licensing and final gameplay approval remain pending.
+**v1.0.0 candidates are prepared for owner review. No official release has been published.** Final gameplay approval and publication authorization remain pending.
+
+**Copyright © 2026 RafayShhh. All Rights Reserved for original artwork in all three editions, including the separately reserved portrait/logo.** [Artwork terms](ARTWORK-LICENSE.md) permit personal Minecraft use of officially distributed packs and ordinary gameplay screenshots, videos and streams, without separate redistribution of files or artwork.
 
 ![RafayShhh Bedwars — genuine gameplay from all three editions](Gallery/previews/collection/presentation.png)
 
@@ -83,6 +85,6 @@ Generators and source-parity commands are listed in [CURRENT_STATE](Documentatio
 
 Original project artwork and tooling: **RafayShhh**. The collection uses the official owner-supplied crimson portrait. No vanilla or third-party texture copies are included in the packs.
 
-**MIT applies to tooling only. Artwork licensing is pending explicit owner choice.** No public artwork reuse license is granted by the tooling license. See the [owner decision options](Documentation/owner-signoff.md#artwork-license-decision). Licensing and publication are separate approval gates.
+**Original artwork: [All Rights Reserved](ARTWORK-LICENSE.md). Tooling and associated documentation: [existing MIT license](LICENSE).** No general artwork reuse, modification, redistribution, resale or incorporation permission is granted. The portrait/logo and branding are separately reserved; exceptions require prior written permission. A public repository does not grant a general artwork reuse license; applicable legal exceptions, hosting permissions and valid prior MIT grants remain intact. Licensing is approved; [gameplay and publication gates](Documentation/owner-signoff.md) remain open.
 
 Minecraft is a trademark of Mojang Studios. This is an unofficial resource-pack project, not endorsed by Mojang or Microsoft.
