@@ -3,7 +3,7 @@
 - **Gameplay:** the owner states, “I have manually tested the gameplay,” and directs finalization of all three packs. This records the owner's overall statement; individual checklist outcomes, screenshots and reproduction details were not supplied and are not inferred.
 - **Artwork licensing:** approved. Copyright © 2026 RafayShhh. All Rights Reserved under [ARTWORK-LICENSE.md](../ARTWORK-LICENSE.md), with the existing personal gameplay/media permissions. Portrait/logo/icons/branding separately reserved. Existing MIT tooling/documentation grants unchanged.
 - **Performance:** the owner explicitly accepts publication without comparative benchmark claims. No measurements were collected.
-- **Publication:** **not authorized**. Obtain separate explicit authorization for the joint release and `bedwars-1.8.9` tag.
+- **Publication:** explicitly authorized and completed. [Stable release](https://github.com/rafayshhh/minecraft-resource-packs/releases/tag/bedwars-1.8.9); tag `bedwars-1.8.9` points to `f06f6771f35eb1bf2c5356cf06ce31615f51409e`. The owner separately approved GitHub-normalized filenames with official display labels. All six public downloads were verified against local bytes.
 
 Approved performance declaration:
 
@@ -15,6 +15,6 @@ Use the three official-named ZIPs in `Builds/`, identified with their sizes and 
 
 If reporting a confirmed issue, use: `Edition | server/map | GUI scale | reproduction steps | observed issue | screenshot/clip`. Avoid private chat/account information. Existing offline captures do not establish individual multiplayer checklist results.
 
-## Final publication action
+## Publication record
 
-After reviewing the [prepared notes](joint-release-draft.md) and six attachments, explicitly authorize publication of **RafayShhh Bedwars Resource Packs — Minecraft 1.8.9** with tag **bedwars-1.8.9**. Naming approval, gameplay testing and the performance decision do not themselves authorize publication.
+The joint release and tag are published. Artwork terms and personal gameplay/media permissions are unchanged. GitHub-normalized filenames do not change payload bytes; see the [download and checksum instructions](../README.md#downloads). Documentation follow-up commits do not move the release tag.

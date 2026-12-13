@@ -1,9 +1,7 @@
-# Final release gate
+# Published collection
 
-The three finished standalone packs are prepared for official distribution. No additional development phase or ongoing maintenance is promised.
+The three finished standalone packs are [officially published](https://github.com/rafayshhh/minecraft-resource-packs/releases/tag/bedwars-1.8.9) for Minecraft Java 1.8.9. Tag `bedwars-1.8.9` points to `f06f6771f35eb1bf2c5356cf06ce31615f51409e`.
 
-- Owner manual gameplay testing is recorded without inventing individual outcomes.
-- All Rights Reserved artwork terms are approved; existing MIT tooling/documentation rights remain intact.
-- Owner acceptance of publication without comparative benchmark claims is recorded.
-- Final names, descriptions and checksums are in [release records](release-candidates.json).
-- **Remaining action:** explicit owner authorization to publish the [joint release](joint-release-draft.md) and push `bedwars-1.8.9`. No release or tag is authorized yet.
+Owner gameplay testing, All Rights Reserved artwork terms, publication without benchmark claims and the joint release were authorized. GitHub-normalized attachment filenames were separately accepted, preserving official display labels and exact file bytes. All six public downloads were verified.
+
+There are no remaining publication gates. No further development phase or ongoing maintenance is promised. [Current handoff](CURRENT_STATE.md) · [Release records](release-candidates.json).

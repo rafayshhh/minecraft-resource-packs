@@ -1,11 +1,11 @@
 {
-  "status": "prepared-not-published",
+  "status": "published",
   "minecraft_version": "1.8.9",
   "pack_format": 1,
   "payload_checkpoint": "d69e0caedfa71d467e2d005654cb99dfaca0f211",
   "artwork_license": "custom-all-rights-reserved",
   "owner_qa": "owner-reports-manual-gameplay-tested; individual results not supplied",
-  "publication_authorized": false,
+  "publication_authorized": true,
   "packs": [
     {
       "edition": "8x8",
@@ -16,7 +16,21 @@
       "sha256": "ea774ebadbc6415c325cec8c03c8eca9f4fc0fa9b4cf5f4e0f7a71a6d1592418",
       "display_name": "RafayShhh 8x8 Pack (1.8.9) Bedwars",
       "previous_sha256": "b9b4f9ce96079c1bf2022e2f7ada3c47e2e0222df923f8694d8969df0810cb3a",
-      "previous_bytes": 103330
+      "previous_bytes": 103330,
+      "github_assets": [
+        {
+          "name": "RafayShhh.8x8.Pack.1.8.9.Bedwars.zip",
+          "label": "RafayShhh 8x8 Pack (1.8.9) Bedwars.zip",
+          "browser_download_url": "https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.8x8.Pack.1.8.9.Bedwars.zip",
+          "digest": "sha256:ea774ebadbc6415c325cec8c03c8eca9f4fc0fa9b4cf5f4e0f7a71a6d1592418"
+        },
+        {
+          "name": "RafayShhh.8x8.Pack.1.8.9.Bedwars.sha256",
+          "label": "RafayShhh 8x8 Pack (1.8.9) Bedwars.sha256",
+          "browser_download_url": "https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.8x8.Pack.1.8.9.Bedwars.sha256",
+          "digest": "sha256:f39aea3b0962713dbab4b6835af25fedd40afe52b3dbe68206c4ee76ce799f76"
+        }
+      ]
     },
     {
       "edition": "16x16",
@@ -27,7 +41,21 @@
       "sha256": "a11c230bfa002d93ce59bea26b5026f9578eadacd4c2249b6be32806dc2ed19a",
       "display_name": "RafayShhh 16x16 Pack (1.8.9) Bedwars",
       "previous_sha256": "07b846cbdc42987eb23eb5397b7d24f29925fc75a7ebc729827935074117428c",
-      "previous_bytes": 109190
+      "previous_bytes": 109190,
+      "github_assets": [
+        {
+          "name": "RafayShhh.16x16.Pack.1.8.9.Bedwars.zip",
+          "label": "RafayShhh 16x16 Pack (1.8.9) Bedwars.zip",
+          "browser_download_url": "https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.16x16.Pack.1.8.9.Bedwars.zip",
+          "digest": "sha256:a11c230bfa002d93ce59bea26b5026f9578eadacd4c2249b6be32806dc2ed19a"
+        },
+        {
+          "name": "RafayShhh.16x16.Pack.1.8.9.Bedwars.sha256",
+          "label": "RafayShhh 16x16 Pack (1.8.9) Bedwars.sha256",
+          "browser_download_url": "https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.16x16.Pack.1.8.9.Bedwars.sha256",
+          "digest": "sha256:5cc327c014240fb4a34fbddd05a30a1befa119844cac83ead68fb4589fc69688"
+        }
+      ]
     },
     {
       "edition": "32x32",
@@ -38,7 +66,21 @@
       "sha256": "f9fc55032e7da39f8d910ac77786399e101b1c6b9180a2c8c4f7641d6679e0a3",
       "display_name": "RafayShhh 32x32 Pack (1.8.9) Bedwars",
       "previous_sha256": "16087266a39f76b70036782c05212ff298fff195f1f658dc2433b29fc297cc5e",
-      "previous_bytes": 131805
+      "previous_bytes": 131805,
+      "github_assets": [
+        {
+          "name": "RafayShhh.32x32.Pack.1.8.9.Bedwars.zip",
+          "label": "RafayShhh 32x32 Pack (1.8.9) Bedwars.zip",
+          "browser_download_url": "https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.32x32.Pack.1.8.9.Bedwars.zip",
+          "digest": "sha256:f9fc55032e7da39f8d910ac77786399e101b1c6b9180a2c8c4f7641d6679e0a3"
+        },
+        {
+          "name": "RafayShhh.32x32.Pack.1.8.9.Bedwars.sha256",
+          "label": "RafayShhh 32x32 Pack (1.8.9) Bedwars.sha256",
+          "browser_download_url": "https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.32x32.Pack.1.8.9.Bedwars.sha256",
+          "digest": "sha256:1f06f85143dac5cdcf2a6068bdb11e941d795232d9f6d698a0dedf88c3c7ef3c"
+        }
+      ]
     }
   ],
   "byte_reproduction": {
@@ -52,7 +94,11 @@
   "portrait_logo": "separately-reserved-no-independent-reuse",
   "benchmark": "owner-accepted-publication-without-comparative-benchmark-claims",
   "release_title": "RafayShhh Bedwars Resource Packs — Minecraft 1.8.9",
-  "proposed_tag": "bedwars-1.8.9",
   "metadata_change_authorized": true,
-  "payload_change": "Only pack.mcmeta descriptions/line endings changed; all 699 gameplay PNGs, icons and animation metadata byte-identical."
+  "payload_change": "Only pack.mcmeta descriptions/line endings changed; all 699 gameplay PNGs, icons and animation metadata byte-identical.",
+  "release_url": "https://github.com/rafayshhh/minecraft-resource-packs/releases/tag/bedwars-1.8.9",
+  "tag": "bedwars-1.8.9",
+  "tagged_commit": "f06f6771f35eb1bf2c5356cf06ce31615f51409e",
+  "published_at": "2026-12-13T02:04:41Z",
+  "github_filename_normalization": "owner-approved; official display labels retained; bytes unchanged"
 }

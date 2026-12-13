@@ -1,6 +1,6 @@
 # RafayShhh Bedwars Resource Packs — Minecraft 1.8.9
 
-**Prepared release notes — publication not authorized.** Proposed GitHub tag: `bedwars-1.8.9` (not created). This tag identifies Minecraft compatibility, not a product version.
+Official release for Minecraft Java 1.8.9. Tag: `bedwars-1.8.9`.
 
 Three finished standalone resource packs with original pixel art, the official crimson portrait and a charcoal-and-crimson interface:
 
@@ -20,7 +20,7 @@ Five short swords; all tools and bow stages; sixteen wool colors; resources, uti
 
 ## Files and checksums
 
-Each ZIP is independently installable and has a matching `.sha256` sidecar. The exact files below are governed by the [artwork terms](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/ARTWORK-LICENSE.md). Keep this notice and terms link beside the six release attachments. No download links exist before publication.
+Each ZIP is independently installable and has a matching `.sha256` sidecar. The exact files below are governed by the [artwork terms](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/ARTWORK-LICENSE.md). Download your chosen edition and its checksum file from the release attachments below. GitHub normalizes attachment filenames by replacing spaces with dots and removing parentheses; the official display labels remain unchanged. File bytes and SHA-256 hashes are identical. Before using the checksum sidecar with a filename-based checker, rename the downloaded ZIP to its official filename shown in the table, or compare its SHA-256 digest directly. You may also rename the sidecar to match its official display label.
 
 | Filename | Bytes | SHA-256 |
 |---|---:|---|
@@ -48,7 +48,3 @@ The owner reports manual gameplay testing. Existing genuine isolated Minecraft c
 **Copyright © 2026 RafayShhh. All Rights Reserved.** Original artwork in all three editions, source artwork and visual assets are reserved; portrait, logo, icons and branding are separately reserved. Personal Minecraft gameplay and ordinary gameplay screenshots/videos/streams are permitted under [ARTWORK-LICENSE.md](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/ARTWORK-LICENSE.md). Unauthorized redistribution, modification, resale, repackaging and independent artwork reuse are not permitted. Existing [MIT tooling/documentation grants](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/LICENSE), applicable legal exceptions and third-party rights remain unchanged.
 
 Unofficial Minecraft resource-pack collection; not endorsed by Mojang or Microsoft. No ownership of third-party material is claimed.
-
-## Maintainer publication gate
-
-Owner gameplay statement and acceptance of no benchmark claims are recorded. **Separate explicit authorization is still required to publish this joint release and push `bedwars-1.8.9`.** Verify the six attachments against these records before publication. Do not publish or create the tag yet.

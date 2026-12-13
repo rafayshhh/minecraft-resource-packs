@@ -1,6 +1,6 @@
 # Current state — RafayShhh Bedwars
 
-**State:** final official release preparation, not another development phase. All three finished standalone Java 1.8.9 packs use pack_format 1. No release/tag published or authorized.
+**State:** officially published stable release: [RafayShhh Bedwars Resource Packs — Minecraft 1.8.9](https://github.com/rafayshhh/minecraft-resource-packs/releases/tag/bedwars-1.8.9). Three finished standalone Java 1.8.9 packs, pack_format 1. Tag `bedwars-1.8.9` remains fixed at `f06f6771f35eb1bf2c5356cf06ce31615f51409e`.
 
 **Starting checkpoint:** `d69e0caedfa71d467e2d005654cb99dfaca0f211`. Owner authorized final naming and descriptions, reports manual gameplay testing, and explicitly accepts publication without benchmark claims. No individual gameplay checklist outcomes were supplied or invented.
 
@@ -18,7 +18,7 @@
 
 **Packaging:** `Tools/build.py` reads the official filename from each source manifest. `Tools.prepare_release` strictly verifies pinned bytes/source contents, building in temporary storage before replacing outputs. No checksum bypass. Canonical Windows Python 3.15.2/zlib-ng, UTF-8 LF metadata. Other compressors may differ; use `--reviewed-builds` with official-named pinned ZIPs for exact-hash staging. No claim of cross-platform byte-identical compression.
 
-**Validation:** 64 automated tests passed; all packs validate and build. Packaging checks cover exact names/descriptions, sidecars, deterministic output and rejection of unreviewed bytes. Follow-up targeted packaging tests verify the temporary-build guard. CI must be checked for the final pushed commit.
+**Validation:** 64 automated tests passed; all packs validate and build. Packaging checks cover exact names/descriptions, sidecars, deterministic output and rejection of unreviewed bytes. Follow-up targeted packaging tests verify the temporary-build guard. Both release-commit CI workflows passed. Documentation-only follow-up CI must be checked after push.
 
 **Runtime:** actual final ZIPs appear in the vanilla Java 1.8.9 selection menu, with official portraits and full wrapped descriptions. Vanilla truncates long filename labels with ellipses; no metadata defect. Genuine F2 capture: `Gallery/in-game/final-resource-pack-menu.png`. Existing gameplay captures retained; no multiplayer automation performed.
 
@@ -26,8 +26,8 @@
 
 **Rights:** Copyright © 2026 RafayShhh. All Rights Reserved under `ARTWORK-LICENSE.md`; existing personal gameplay/media permissions, separate portrait/logo/icons/branding reservation, MIT tooling/documentation grants and legal exceptions unchanged.
 
-**Release:** title `RafayShhh Bedwars Resource Packs — Minecraft 1.8.9`; proposed tag `bedwars-1.8.9`. Notes: `Documentation/joint-release-draft.md`. Decisions: `Documentation/owner-signoff.md`.
+**Release:** published with explicit owner authorization. All six public downloads were fetched without authentication and verified byte-for-byte against local ZIPs/sidecars. GitHub-normalized attachment filenames were separately approved; official display labels remain. URLs and uploaded digests are in `Documentation/release-candidates.json`. Public notes are mirrored in `Documentation/joint-release-draft.md` (historical internal filename).
 
-**Exact remaining action:** obtain explicit owner authorization to publish the joint release and push the proposed tag. Then attach the three verified ZIPs and three checksum files. No extra development cycle or maintenance promise.
+**Remaining actions:** none for publication. No additional development cycle or maintenance promise. Do not move the release tag when updating documentation. No artwork or license terms changed.
 
 **Relevant sources:** `Tools/build.py`, `Tools/prepare_release.py`, pack manifests/pack.mcmeta, `Documentation/release-candidates.json`. Artwork generators remain unchanged; do not regenerate or reread historical reports without a specific defect.

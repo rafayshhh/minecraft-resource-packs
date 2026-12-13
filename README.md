@@ -2,7 +2,7 @@
 
 Original pixel-art resource packs for **Minecraft Java 1.8.9**, available in **8x8, 16x16 and 32x32**. Each edition covers the same 233 gameplay texture paths, with native block/item artwork, a charcoal-and-crimson interface and the official RafayShhh portrait.
 
-Three finished, independently installable packs. The owner reports manual gameplay testing. **Official publication is awaiting owner authorization.**
+Three finished, independently installable packs. The owner reports manual gameplay testing. **[Official release](https://github.com/rafayshhh/minecraft-resource-packs/releases/tag/bedwars-1.8.9) is available.**
 
 **Copyright © 2026 RafayShhh. All Rights Reserved for original artwork in all three editions, including the separately reserved portrait/logo.** [Artwork terms](ARTWORK-LICENSE.md) permit personal Minecraft use of officially distributed packs and ordinary gameplay screenshots, videos and streams, without separate redistribution of files or artwork.
 
@@ -44,13 +44,15 @@ Scenes and GUI scales differ between captures. Offline evidence does not establi
 
 ## Downloads
 
-**Official downloads have not been published.** The joint release is prepared with three separate ZIPs and matching SHA-256 sidecars:
+**[Official GitHub release](https://github.com/rafayshhh/minecraft-resource-packs/releases/tag/bedwars-1.8.9)** — three separate, independently installable packs.
 
-- `RafayShhh 8x8 Pack (1.8.9) Bedwars.zip`
-- `RafayShhh 16x16 Pack (1.8.9) Bedwars.zip`
-- `RafayShhh 32x32 Pack (1.8.9) Bedwars.zip`
+| Pack | Download | Checksum |
+|---|---|---|
+| RafayShhh 8x8 Pack (1.8.9) Bedwars | [Download ZIP](https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.8x8.Pack.1.8.9.Bedwars.zip) | [SHA-256](https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.8x8.Pack.1.8.9.Bedwars.sha256) |
+| RafayShhh 16x16 Pack (1.8.9) Bedwars | [Download ZIP](https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.16x16.Pack.1.8.9.Bedwars.zip) | [SHA-256](https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.16x16.Pack.1.8.9.Bedwars.sha256) |
+| RafayShhh 32x32 Pack (1.8.9) Bedwars | [Download ZIP](https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.32x32.Pack.1.8.9.Bedwars.zip) | [SHA-256](https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.32x32.Pack.1.8.9.Bedwars.sha256) |
 
-No download links are presented before publication. Verify files against the [release records](Documentation/release-candidates.json). [Prepared release notes](Documentation/joint-release-draft.md).
+GitHub replaces spaces with dots and removes parentheses in downloaded filenames; official display labels are retained. These files are byte-identical to the reviewed packs. Before using a filename-based checksum checker, rename the downloaded ZIP to its official display filename, or compare its SHA-256 digest directly. Full hashes and published filenames are recorded in the [release records](Documentation/release-candidates.json).
 
 ## Installation
 
@@ -83,6 +85,6 @@ Generators and source-parity commands are listed in [CURRENT_STATE](Documentatio
 
 Original project artwork and tooling: **RafayShhh**. The collection uses the official owner-supplied crimson portrait. No vanilla or third-party texture copies are included in the packs.
 
-**Original artwork: [All Rights Reserved](ARTWORK-LICENSE.md). Tooling and associated documentation: [existing MIT license](LICENSE).** No general artwork reuse, modification, redistribution, resale or incorporation permission is granted. The portrait/logo and branding are separately reserved; exceptions require prior written permission. A public repository does not grant a general artwork reuse license; applicable legal exceptions, hosting permissions and valid prior MIT grants remain intact. Licensing is approved; [publication authorization](Documentation/owner-signoff.md) remains separate.
+**Original artwork: [All Rights Reserved](ARTWORK-LICENSE.md). Tooling and associated documentation: [existing MIT license](LICENSE).** No general artwork reuse, modification, redistribution, resale or incorporation permission is granted. The portrait/logo and branding are separately reserved; exceptions require prior written permission. A public repository does not grant a general artwork reuse license; applicable legal exceptions, hosting permissions and valid prior MIT grants remain intact. Licensing and this release’s publication were explicitly authorized by the owner. [Recorded decisions](Documentation/owner-signoff.md).
 
 Minecraft is a trademark of Mojang Studios. This is an unofficial resource-pack project, not endorsed by Mojang or Microsoft.
