@@ -1,40 +1,46 @@
-# Joint release notes — DRAFT, NOT PUBLISHED
+# RafayShhh Bedwars v1.0.0 — release draft
 
-**RafayShhh Bedwars for Minecraft Java 1.8.9**
+**LOCAL DRAFT — NOT PUBLISHED. Owner QA, artwork licensing and publication authorization remain pending.** Proposed title: **RafayShhh Bedwars v1.0.0 — 8x8, 16x16 & 32x32 for Java 1.8.9**. Proposed tag: `v1.0.0` (not created).
 
-Choose one independent resource pack: **RafayShhh 8x8 Bedwars**, **RafayShhh 16x16 Bedwars** or **RafayShhh 32x32 Bedwars**. Each covers the same 233 gameplay texture paths with original native block/item artwork and the official crimson portrait. The three resolutions offer different levels of pixel detail; they are not performance rankings.
+Three independent packs, one consistent collection: original native block/item artwork, the official crimson portrait and a charcoal/crimson interface. Each edition covers the same **233 gameplay texture paths**. Choose compact 8x8 clusters, 16x16 shading or finer 32x32 detail; these are visual choices, not measured FPS rankings.
 
-![Collection preview](../Gallery/previews/collection/presentation.png)
+![Genuine gameplay from the collection](https://raw.githubusercontent.com/rafayshhh/minecraft-resource-packs/main/Gallery/previews/collection/presentation.png)
 
-## Included
+## Features
 
-Five short swords, bow stages and tools; sixteen team wool colors; resources and utility items; defense/building blocks, ores, beds and chests; five armor sets including dyeable leather; charcoal/crimson HUD, inventory and common containers; low fire, PvP particles, glint, animated liquids and lightweight sky artwork. Fixed-layout GUI, armor and entity atlases preserve Minecraft's legacy mappings. Uncovered vanilla assets remain fallback.
+Five short swords; all tools and bow stages; sixteen team wool colors; resources/utilities, defense/building blocks and ores; beds and chests; five armor sets with leather dye support; competitive HUD and common containers; low fire, critical/potion particles, glint, animated liquids and lightweight sky artwork. Specialized atlases preserve verified 1.8.9 layouts; uncovered textures retain vanilla fallback.
 
-Compare [combat](../Gallery/previews/collection/combat.png), [materials](../Gallery/previews/collection/materials.png), [resources](../Gallery/previews/collection/resources.png) and [armor](../Gallery/previews/collection/armor.png). Genuine screenshots in the cover come from isolated clients and different scenes; they are not benchmark comparisons.
+Compare [combat](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Gallery/previews/collection/combat.png), [materials](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Gallery/previews/collection/materials.png), [resources](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Gallery/previews/collection/resources.png) and [armor](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Gallery/previews/collection/armor.png). Screenshots use genuine isolated clients with different scenes/settings; they are not benchmark comparisons.
 
-## Planned attachments
+## Prepared attachments
 
-| Standalone ZIP | Size |
-|---|---:|
-| `RafayShhh-8x8-Bedwars-1.8.9.zip` | 103,330 bytes |
-| `RafayShhh-16x16-Bedwars-1.8.9.zip` | 109,190 bytes |
-| `RafayShhh-32x32-Bedwars-1.8.9.zip` | 131,805 bytes |
+| Filename | Bytes | SHA-256 |
+|---|---:|---|
+| `RafayShhh-Bedwars-8x8-1.8.9-v1.0.0.zip` | 103,330 | `b9b4f9ce96079c1bf2022e2f7ada3c47e2e0222df923f8694d8969df0810cb3a` |
+| `RafayShhh-Bedwars-16x16-1.8.9-v1.0.0.zip` | 109,190 | `07b846cbdc42987eb23eb5397b7d24f29925fc75a7ebc729827935074117428c` |
+| `RafayShhh-Bedwars-32x32-1.8.9-v1.0.0.zip` | 131,805 | `16087266a39f76b70036782c05212ff298fff195f1f658dc2433b29fc297cc5e` |
 
-Attach each ZIP and its `.sha256` sidecar only after approval. Do not bundle one edition inside another. No downloadable official release exists yet.
+Each ZIP has a matching `.sha256` sidecar. Local files are in `Builds/`; regenerate with `python -m Tools.prepare_release`. Names identify the proposed release version without changing any reviewed payload bytes. No download URLs exist yet. Attach all six files only after authorization.
 
-## Installation and compatibility
+## Install
 
-1. Use **Minecraft Java 1.8.9**, resource-pack format **1**. Bedrock and other Java versions are not verified.
-2. Copy your chosen ZIP, without extracting it, into `.minecraft/resourcepacks`.
-3. Open **Options → Resource Packs**, select it and click **Done**. Activate one edition at a time so priority ordering cannot mix the collection.
-4. Check the crimson portrait, hotbar and inventory. If a server forces its own resource pack, its overrides can change the result.
+1. Use **Minecraft Java 1.8.9**, resource-pack format **1**. Other Java versions and Bedrock are unverified.
+2. Copy the chosen ZIP into `.minecraft/resourcepacks` without extracting it.
+3. Open **Options → Resource Packs**, activate one RafayShhh edition and click **Done**.
+4. Verify the crimson icon and custom hotbar/inventory. Other active packs or a server-forced pack can override textures.
 
-No OptiFine, shaders, PBR assets, extra models or another RafayShhh pack are required. Reverting to Default or switching editions is supported through the resource-pack menu.
+No OptiFine, shaders, PBR textures, extra models or another RafayShhh pack are required.
 
 ## Performance and limitations
 
-Artwork storage is lightweight and PNG compression is lossless. **No controlled FPS, frame-time or 1% low comparison is available.** The ETW capture attempt was denied by Windows permissions; see the [performance report](collection-performance.md). ZIP size is not a measurement of FPS or total runtime memory.
+The packs use lossless PNG encoding and deterministic standalone packaging. ZIP sizes are storage measurements, not FPS or total runtime memory. **Controlled FPS, frame-time, 1% low, reload-time and memory comparisons are unavailable.** PresentMon ETW permissions still require an owner-approved elevated calibration. No performance improvement is claimed. [Measurement status](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Documentation/collection-performance.md).
 
-All three ZIPs have isolated Minecraft 1.8.9 rendering evidence. Offline fixtures do not prove complete multiplayer compatibility. Owner-operated Bedwars QA, remaining status/container checks, final artwork approval and artwork licensing remain pending. Follow the [compact owner checklist](phase9-report.md#owner-operated-bedwars-checklist).
+All three built ZIPs have isolated 1.8.9 rendering evidence. Public-server combat, bridging, shop readability and day/night owner sign-off are still pending. [Owner checklist](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Documentation/owner-signoff.md).
 
-**Release gate:** do not publish this draft or distribute the artwork as an official release until the owner approves all three editions and explicitly settles artwork licensing. Tooling licensing remains unchanged.
+## Credits and licensing
+
+Original project artwork/tooling: RafayShhh. Official owner-supplied portrait. Unofficial Minecraft resource-pack collection; not endorsed by Mojang or Microsoft. MIT applies to tooling only. **Artwork terms and portrait/logo scope are awaiting the owner's explicit decision.** Replace this pending statement with approved terms before publication.
+
+## Maintainer gate — remove only after completion
+
+Do not publish or push a release tag until gameplay sign-off, licensing scope, benchmark decision and explicit publication authorization are recorded. Recheck candidate hashes after any approved changes. The draft itself grants no artwork license.

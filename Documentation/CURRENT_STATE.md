@@ -1,28 +1,34 @@
 # Current state — RafayShhh Bedwars
 
-**Milestone:** Phase 9 collection review and release preparation. All editions target Java 1.8.9, pack format 1; no official release. Artwork approval and licensing are pending.
+**Milestone:** Phase 10 v1.0.0 candidate preparation. Three standalone Java 1.8.9 packs, pack_format 1. No public release/tag; artwork licensing and owner gameplay sign-off remain pending.
 
-**Starting checkpoint:** `f8621717dca56ebd083aa92f4a9b5b6292e7fdc3`. Phase 9 preserves all pack payloads and ZIP hashes; consult Git for the completion commit.
+**Starting checkpoint:** `3775518dfc851e0e4f40e9f3908ff266e110b892`. All payload bytes remain unchanged. Consult Git for the preparation commit.
 
-| Verified result | 8x8 | 16x16 | 32x32 |
+| Candidate | Textures | ZIP bytes | Estimated RGBA bytes |
 |---|---:|---:|---:|
-| Gameplay textures | 233 | 233 | 233 |
-| ZIP bytes | 103,330 | 109,190 | 131,805 |
-| Decoded gameplay texels | 988,096 | 1,069,312 | 1,478,656 |
-| Estimated RGBA bytes | 3,952,384 | 4,277,248 | 5,914,624 |
+| 8x8 v1.0.0 | 233 | 103,330 | 3,952,384 |
+| 16x16 v1.0.0 | 233 | 109,190 | 4,277,248 |
+| 32x32 v1.0.0 | 233 | 131,805 | 5,914,624 |
 
-**Complete target coverage:** combat/tools, resources, team wool, defense/building materials, ores, beds/chests, five armor sets, HUD/common containers, low fire, particles/glint, liquids and sky. Other vanilla assets remain fallback. Ordinary artwork is native; specialized original legacy atlases are shared.
+**Candidate locations:** `Builds/RafayShhh-Bedwars-{8x8,16x16,32x32}-1.8.9-v1.0.0.zip`, each with a `.sha256` sidecar. `python -m Tools.prepare_release` invokes existing builds and refuses mismatches against `Documentation/release-candidates.json`. Binaries are ignored by Git; staging does not publish/tag.
 
-**Phase 9 findings:** exact 233-path parity, identical branding pixels, matching animation/filter metadata and 33 identical specialized atlases. No demonstrated artwork defect; no texture regeneration. Targeted comparison boards: `Gallery/previews/collection/`. Draft release: `Documentation/joint-release-draft.md`.
+**SHA-256 (unchanged):**
+- 8x8: `b9b4f9ce96079c1bf2022e2f7ada3c47e2e0222df923f8694d8969df0810cb3a`
+- 16x16: `07b846cbdc42987eb23eb5397b7d24f29925fc75a7ebc729827935074117428c`
+- 32x32: `16087266a39f76b70036782c05212ff298fff195f1f658dc2433b29fc297cc5e`
 
-**Validation:** 61 tests passed, including the collection contract check. Independent rebuilds retain all checkpoint hashes. Final generator checks and all three pack builds passed. [Validate CI](https://github.com/rafayshhh/minecraft-resource-packs/actions/workflows/validate.yml) · [Build CI](https://github.com/rafayshhh/minecraft-resource-packs/actions/workflows/build.yml).
+**Presentation:** README finalized for candidates; genuine screenshots/comparison boards reused. `Documentation/joint-release-draft.md` is the local v1.0.0 draft with attachment names/checksums, not a public GitHub release. No fabricated download links or performance claims.
 
-**Runtime:** all three ZIPs retain genuine isolated 1.8.9 evidence. Phase 8 covered scale-1 menus with all six row counts, equipment/tint, items, blocks/beds, effects, liquids and reload. Phase 9 reused this evidence; no blanket multiplayer approval.
+**Validation:** 63 tests passed; all pack validation/build/audit and generator-parity checks passed. Candidate staging tests cover deterministic reviewed hashes, correct sidecar filenames and rejection of unreviewed bytes. [Validate CI](https://github.com/rafayshhh/minecraft-resource-packs/actions/workflows/validate.yml) · [Build CI](https://github.com/rafayshhh/minecraft-resource-packs/actions/workflows/build.yml).
 
-**Performance:** all 40 short calibration samples passed screen/size/focus/position guards. Historical long-run failure not reproduced conclusively. PresentMon 2.6.1 ETW trace creation denied by Windows permissions. No comparative FPS, median/P99, 1% lows, controlled reload latency or memory deltas. See `Documentation/collection-performance.md` and `Documentation/evidence/phase9/`; do not infer FPS from footprint.
+**Runtime:** established isolated 1.8.9 evidence retained for all packs; no unnecessary historical reruns. Owner-operated live gameplay is still pending for every edition. Exact installation order, checks and requested screenshots: `Documentation/owner-signoff.md`.
 
-**Sources:** `Tools/collection_review.py` (read-only comparison/audit), `Tools/qa/Calibration.java` and `calibrate.py` (isolated diagnostic); bedwars16/32 generators and their design-spec directories remain unchanged. Preserve shared artwork unless a defect warrants a scoped fix.
+**Benchmark:** read-only token check confirms no elevation or enabled Performance Log Users membership. Owner-approved elevated PresentMon session should resolve ETW access but capture quality remains unverified. No Windows security/group change or UAC launch. No comparative FPS/frame-time/1% low/reload/memory measurements. Exact manual probe: `Documentation/collection-performance.md#phase-10-permission-check`.
 
-**Exact next priority:** Phase 10 — owner-operated final QA, approval and licensing, then an explicitly authorized joint release. The [Phase 9 checklist](phase9-report.md#owner-operated-bedwars-checklist) remains pending for every edition. Obtain a valid foreground benchmark session, or explicit owner acceptance of release without performance claims. Do not publish yet.
+**Licensing:** MIT tooling only. Owner must select custom personal-use/reserved terms, CC BY 4.0, CC BY-NC-SA 4.0 or specify another policy; portrait/logo scope must be explicit. No choice assumed or applied.
 
-**Checks:** `python -m Tools.collection_review`, `python -m pytest`, `python -m Tools.validate --all`, `python -m Tools.build --all`, `python -m Tools.texture_audit --all`, `python -m Tools.gameplay_essentials --check`, `python -m Tools.phase5_art --check`, `python -m Tools.bedwars16 --check`, `python -m Tools.bedwars32 --check`.
+**Exact next action:** stop for owner gameplay evidence, artwork/license scope choice and benchmark-session decision (or explicit acceptance of no performance claims). Fix only confirmed defects. After those decisions, obtain separate explicit authorization to publish joint v1.0.0 and its tag. Do not publish yet.
+
+**Sources:** existing bedwars16/32 and shared atlas sources unchanged. New release helper: `Tools/prepare_release.py`. Handoff details: `Documentation/phase10-report.md`; avoid historical reports unless a specific defect requires them.
+
+**Checks:** `python -m Tools.collection_review`, `python -m pytest`, `python -m Tools.validate --all`, `python -m Tools.build --all`, `python -m Tools.texture_audit --all`, `python -m Tools.gameplay_essentials --check`, `python -m Tools.phase5_art --check`, `python -m Tools.bedwars16 --check`, `python -m Tools.bedwars32 --check`, `python -m Tools.prepare_release`.

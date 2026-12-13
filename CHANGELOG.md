@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Prepared local v1.0.0 candidates with release filenames and SHA-256 sidecars, preserving every verified ZIP byte. Added guarded candidate staging, finalized the README/release draft and documented owner gameplay, licensing, ETW and publication gates. [Phase 10 report](Documentation/phase10-report.md)
+
 - Completed the three-edition consistency audit and draft joint-release presentation. Preserved all pack payloads, added collection contract checks and separated calibration diagnostics. The short foreground guard passed; PresentMon capture remains blocked by Windows ETW permissions. [Phase 9 report](Documentation/phase9-report.md)
 
 - Completed 233-path 32x32 development coverage with native short swords, tools, resources, blocks, armor icons and integer-driven animations. Added strict source/metadata checks, deterministic standalone builds and scale-1 Minecraft captures. Existing 8x8/16x16 payloads are unchanged. [Phase 8 report](Documentation/32x32-phase8-report.md)

@@ -34,3 +34,25 @@ Atlas observations are from different runs and are not a controlled memory bench
 7. For valid inter-presentation intervals: average FPS = interval count / summed seconds; median ms = interval median; P99 ms = nearest-rank 99th percentile; 1% low FPS = 1000 / mean ms of the slowest `ceil(N*0.01)` intervals. Specify whether dropped frames are included. Report each trial, median across trials and spread; retain CSVs, settings, hashes and rejected trials. Do not claim superiority where variation overlaps.
 
 A successful foreground/permission calibration is still required before the lengthy four-way benchmark. This limitation does not block documentation, artifact integrity checks or owner visual review.
+
+
+## Phase 10 permission check
+
+A read-only check of the current Windows token returned `ElevatedAdministrator=false` and `PerformanceLogUsersEnabled=false`. This confirms the unmet permission requirement without rerunning the denied capture. No UAC prompt, group change or security-setting change was initiated. The earlier PresentMon error explicitly permits an elevated process; an owner-authorized elevated session should resolve trace creation, but successful OpenGL capture must still be demonstrated. No new FPS or other comparative runtime measurements were collected.
+
+Owner steps to resolve this specific blocker:
+
+1. Open **PowerShell → Run as administrator** yourself and approve the Windows UAC prompt only if you authorize this benchmark tool. Do not send credentials to the assistant. Do not change execution policy, disable security features or change group membership for this test.
+2. In that elevated PowerShell, locate the already downloaded signed console and run this short permission-only probe:
+
+   ```powershell
+   $pm = Join-Path $env:TEMP 'PresentMon-2.6.1-x64.exe'
+   Get-AuthenticodeSignature -LiteralPath $pm | Select-Object Status
+   & $pm --no_csv --timed 2 --terminate_after_timed --no_console_stats --session_name RafayPermissionProbe
+   ```
+
+   Continue only if the signature is `Valid` and trace creation is not denied. If the file is absent, obtain the same console from the official release linked above. This probe does not collect a benchmark CSV or establish FPS; send back its success/error text.
+3. Arrange a dedicated foreground session with the same power/settings/background workload. Launch the isolated calibration from the normal user terminal using `python Tools/qa/calibrate.py --world "PATH_TO_OFFLINE_ARMOR_STUDIO"`. Use its printed Java PID in the elevated PresentMon command from step 4 of the protocol above. Wait until the world is visible and the calibration window begins; keep Minecraft focused. Match capture timestamps to the guard window before accepting the calibration.
+4. Only after valid presentation data is confirmed, run the full rotating four-way protocol above. Do not use the short diagnostic launcher as the long benchmark harness. Retain traces and corresponding state guards. If permission or focus still fails, report the exact error and stop that attempt.
+
+If no elevated foreground session is available, the owner can explicitly approve release **without performance claims**. That decision is separate from artwork licensing, gameplay QA and publication authorization.
