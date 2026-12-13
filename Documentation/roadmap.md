@@ -1,6 +1,9 @@
-# Development roadmap
+# Final release gate
 
-1. **Current gate: owner sign-off for joint v1.0.0.** Install the three staged candidates and complete the compact [gameplay/evidence checklist](owner-signoff.md). Submit confirmed defects or approve each edition.
-2. **Licensing resolved:** [All Rights Reserved](../ARTWORK-LICENSE.md), with limited personal gameplay and ordinary gameplay-media permissions. Portrait/logo separately reserved. Existing MIT tooling/documentation grants retained.
-3. Authorize an elevated foreground calibration to resolve ETW access, or explicitly accept release without performance claims. Follow the [exact permission probe](collection-performance.md#phase-10-permission-check); no Windows security changes are required.
-4. Preserve reviewed candidate bytes and hashes. Only if an approved payload change requires it, validate and restage candidates with explicitly reviewed new hashes. Then obtain separate authorization to publish the joint `v1.0.0` tag/release using the [prepared draft](joint-release-draft.md). Do not publish before that authorization.
+The three finished standalone packs are prepared for official distribution. No additional development phase or ongoing maintenance is promised.
+
+- Owner manual gameplay testing is recorded without inventing individual outcomes.
+- All Rights Reserved artwork terms are approved; existing MIT tooling/documentation rights remain intact.
+- Owner acceptance of publication without comparative benchmark claims is recorded.
+- Final names, descriptions and checksums are in [release records](release-candidates.json).
+- **Remaining action:** explicit owner authorization to publish the [joint release](joint-release-draft.md) and push `bedwars-1.8.9`. No release or tag is authorized yet.

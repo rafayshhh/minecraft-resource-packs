@@ -1,6 +1,13 @@
 # Changelog
 
-## Unreleased
+## Official release preparation
+
+- Applied the official `RafayShhh <resolution> Pack (1.8.9) Bedwars` names to ZIPs and Minecraft descriptions. Recorded new hashes for the authorized metadata-only change; all 699 gameplay textures, icons and animations are unchanged.
+- Verified final entries in vanilla Minecraft's resource-pack menu, retained All Rights Reserved terms, and recorded owner manual gameplay testing and acceptance of publication without benchmark claims. Publication remains separately unauthorized.
+
+## Historical preparation records
+
+The following entries describe past checkpoints and naming, not current distributable labels.
 
 - Prepared local v1.0.0 candidates with release filenames and SHA-256 sidecars, preserving every verified ZIP byte. Pinned-hash CI exposed compressor/metadata line-ending portability differences; canonical-archive staging now preserves the reviewed hashes and rejects source drift. Added guarded candidate staging, finalized the README/release draft and documented owner gameplay, licensing, ETW and publication gates. [Phase 10 report](Documentation/phase10-report.md)
 

@@ -1,46 +1,58 @@
 {
-  "version": "1.0.0",
-  "status": "candidate-not-published",
+  "status": "prepared-not-published",
   "minecraft_version": "1.8.9",
   "pack_format": 1,
-  "payload_checkpoint": "3775518dfc851e0e4f40e9f3908ff266e110b892",
+  "payload_checkpoint": "d69e0caedfa71d467e2d005654cb99dfaca0f211",
   "artwork_license": "custom-all-rights-reserved",
-  "owner_qa": "pending",
+  "owner_qa": "owner-reports-manual-gameplay-tested; individual results not supplied",
   "publication_authorized": false,
   "packs": [
     {
       "edition": "8x8",
       "pack_id": "RafayShhh-8x8-Bedwars-1.8.9",
-      "filename": "RafayShhh-Bedwars-8x8-1.8.9-v1.0.0.zip",
+      "filename": "RafayShhh 8x8 Pack (1.8.9) Bedwars.zip",
       "textures": 233,
-      "bytes": 103330,
-      "sha256": "b9b4f9ce96079c1bf2022e2f7ada3c47e2e0222df923f8694d8969df0810cb3a"
+      "bytes": 103336,
+      "sha256": "ea774ebadbc6415c325cec8c03c8eca9f4fc0fa9b4cf5f4e0f7a71a6d1592418",
+      "display_name": "RafayShhh 8x8 Pack (1.8.9) Bedwars",
+      "previous_sha256": "b9b4f9ce96079c1bf2022e2f7ada3c47e2e0222df923f8694d8969df0810cb3a",
+      "previous_bytes": 103330
     },
     {
       "edition": "16x16",
       "pack_id": "RafayShhh-16x16-Bedwars-1.8.9",
-      "filename": "RafayShhh-Bedwars-16x16-1.8.9-v1.0.0.zip",
+      "filename": "RafayShhh 16x16 Pack (1.8.9) Bedwars.zip",
       "textures": 233,
-      "bytes": 109190,
-      "sha256": "07b846cbdc42987eb23eb5397b7d24f29925fc75a7ebc729827935074117428c"
+      "bytes": 109184,
+      "sha256": "a11c230bfa002d93ce59bea26b5026f9578eadacd4c2249b6be32806dc2ed19a",
+      "display_name": "RafayShhh 16x16 Pack (1.8.9) Bedwars",
+      "previous_sha256": "07b846cbdc42987eb23eb5397b7d24f29925fc75a7ebc729827935074117428c",
+      "previous_bytes": 109190
     },
     {
       "edition": "32x32",
       "pack_id": "RafayShhh-32x32-Bedwars-1.8.9",
-      "filename": "RafayShhh-Bedwars-32x32-1.8.9-v1.0.0.zip",
+      "filename": "RafayShhh 32x32 Pack (1.8.9) Bedwars.zip",
       "textures": 233,
-      "bytes": 131805,
-      "sha256": "16087266a39f76b70036782c05212ff298fff195f1f658dc2433b29fc297cc5e"
+      "bytes": 131799,
+      "sha256": "f9fc55032e7da39f8d910ac77786399e101b1c6b9180a2c8c4f7641d6679e0a3",
+      "display_name": "RafayShhh 32x32 Pack (1.8.9) Bedwars",
+      "previous_sha256": "16087266a39f76b70036782c05212ff298fff195f1f658dc2433b29fc297cc5e",
+      "previous_bytes": 131805
     }
   ],
   "byte_reproduction": {
-    "canonical_environment": "Windows, Python 3.15.2, zlib 1.3.1.zlib-ng, reviewed worktree pack.mcmeta CRLF",
+    "canonical_environment": "Windows, Python 3.15.2, zlib 1.3.1.zlib-ng, UTF-8 LF pack.mcmeta",
     "cross_environment_rebuild_hashes": "not guaranteed; staging rejects mismatches",
-    "portable_staging": "supply canonical developer-named ZIPs with --reviewed-builds; hashes and current source contents are checked"
+    "portable_staging": "supply checksum-pinned official-named ZIPs with --reviewed-builds; hashes and source contents are checked"
   },
   "artwork_terms": "ARTWORK-LICENSE.md",
   "copyright": "Copyright © 2026 RafayShhh",
   "licensing_direction": "owner-approved",
   "portrait_logo": "separately-reserved-no-independent-reuse",
-  "benchmark": "pending-no-comparative-fps-claims"
+  "benchmark": "owner-accepted-publication-without-comparative-benchmark-claims",
+  "release_title": "RafayShhh Bedwars Resource Packs — Minecraft 1.8.9",
+  "proposed_tag": "bedwars-1.8.9",
+  "metadata_change_authorized": true,
+  "payload_change": "Only pack.mcmeta descriptions/line endings changed; all 699 gameplay PNGs, icons and animation metadata byte-identical."
 }

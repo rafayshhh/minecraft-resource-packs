@@ -56,3 +56,7 @@ Owner steps to resolve this specific blocker:
 4. Only after valid presentation data is confirmed, run the full rotating four-way protocol above. Do not use the short diagnostic launcher as the long benchmark harness. Retain traces and corresponding state guards. If permission or focus still fails, report the exact error and stop that attempt.
 
 If no elevated foreground session is available, the owner can explicitly approve release **without performance claims**. That decision is separate from artwork licensing, gameplay QA and publication authorization.
+
+## Final owner decision
+
+The owner explicitly accepts publication without comparative benchmark claims. No new measurements were collected and the recorded ETW blocker was not retried. Approved declaration: “Comparative FPS and frame-time performance were not independently measured. No FPS improvement or relative performance ranking is claimed.” This acceptance is separate from publication authorization.

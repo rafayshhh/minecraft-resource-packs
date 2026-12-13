@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "id": "RafayShhh-32x32-Bedwars-1.8.9",
-  "name": "RafayShhh 32x32 Bedwars",
+  "name": "RafayShhh 32x32 Pack (1.8.9) Bedwars",
   "edition": "Bedwars",
   "minecraft_version": "1.8.9",
   "pack_format": 1,
   "nominal_resolution": 32,
-  "status": "development",
+  "status": "prepared",
   "assets": [
     {
       "path": "assets/minecraft/textures/items/wood_sword.png",
@@ -2804,5 +2804,7 @@
       "provenance": "Original native 32px drawing sources; shared original fixed-layout GUI/entity/armor atlases.",
       "review_status": "Awaiting owner approval"
     }
-  ]
+  ],
+  "distribution_filename": "RafayShhh 32x32 Pack (1.8.9) Bedwars.zip",
+  "owner_gameplay_statement": "Owner reports manual gameplay testing; no individual checklist results supplied."
 }

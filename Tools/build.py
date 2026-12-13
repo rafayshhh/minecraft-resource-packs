@@ -1,12 +1,16 @@
 """Build deterministic, independently installable resource-pack ZIPs."""
-import argparse, hashlib, sys, zipfile
+import argparse, hashlib, json, sys, zipfile
 from pathlib import Path
 from Tools.validate import PACKS, validate_pack
 INCLUDE={"pack.mcmeta","pack.png","assets"}
 def build_pack(pack,outdir,check_only=False):
     errors=validate_pack(pack)
     if errors: raise ValueError(f"{pack.name}: " + "; ".join(errors))
-    target=outdir/(pack.name+".zip")
+    manifest=json.loads((pack/"pack.manifest.json").read_text(encoding="utf-8"))
+    filename=manifest.get("distribution_filename",pack.name+".zip")
+    if Path(filename).name!=filename or "\\" in filename or not filename.endswith(".zip"):
+        raise ValueError("invalid distribution filename")
+    target=outdir/filename
     files=[f for f in pack.rglob("*") if f.is_file() and (f.relative_to(pack).parts[0] in INCLUDE)]
     files.sort(key=lambda p:p.relative_to(pack).as_posix())
     if check_only: return target,files

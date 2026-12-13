@@ -25,7 +25,7 @@ def validate_pack(pack):
     if not isinstance(desc,str) or not desc.strip(): errors.append("pack description must be a non-empty string")
     if manifest.get("id") != pack.name: errors.append("manifest id must match pack folder name")
     if manifest.get("pack_format") != meta.get("pack",{}).get("pack_format"): errors.append("manifest pack_format disagrees with pack.mcmeta")
-    if manifest.get("status") not in {"development","preview","released","archived"}: errors.append("invalid manifest status")
+    if manifest.get("status") not in {"development","preview","prepared","released","archived"}: errors.append("invalid manifest status")
     icon=pack/"pack.png"
     try:
         with Image.open(icon) as im:

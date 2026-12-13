@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "id": "RafayShhh-8x8-Bedwars-1.8.9",
-  "name": "RafayShhh 8x8 Bedwars",
+  "name": "RafayShhh 8x8 Pack (1.8.9) Bedwars",
   "edition": "Bedwars",
   "minecraft_version": "1.8.9",
   "pack_format": 1,
   "nominal_resolution": 8,
-  "status": "development",
+  "status": "prepared",
   "assets": [
     {
       "id": "wood_sword",
@@ -3261,5 +3261,7 @@
       64
     ],
     "status": "Owner-supplied official artwork"
-  }
+  },
+  "distribution_filename": "RafayShhh 8x8 Pack (1.8.9) Bedwars.zip",
+  "owner_gameplay_statement": "Owner reports manual gameplay testing; no individual checklist results supplied."
 }

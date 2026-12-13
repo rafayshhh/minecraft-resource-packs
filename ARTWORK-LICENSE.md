@@ -2,7 +2,7 @@
 
 **Copyright © 2026 RafayShhh. All Rights Reserved.**
 
-These custom terms apply to the original artwork owned by RafayShhh in the **8x8, 16x16 and 32x32 RafayShhh Bedwars editions**, including the v1.0.0 candidates identified in [release-candidates.json](Documentation/release-candidates.json). They grant only the limited permissions below. They are not a Creative Commons or open-source artwork license.
+These custom terms apply to the original artwork owned by RafayShhh in the **8x8, 16x16 and 32x32 RafayShhh Bedwars editions**, including the distributable packs identified in [release-candidates.json](Documentation/release-candidates.json). They grant only the limited permissions below. They are not a Creative Commons or open-source artwork license.
 
 ## Protected material
 
