@@ -2,7 +2,9 @@
 
 Original pixel-art resource packs for **Minecraft Java 1.8.9**, available in **8x8, 16x16 and 32x32**. Each edition covers the same 233 gameplay texture paths, with native block/item artwork, a charcoal-and-crimson interface and the official RafayShhh portrait.
 
-Three finished, independently installable packs. The owner reports manual gameplay testing. **[Official release](https://github.com/rafayshhh/minecraft-resource-packs/releases/tag/bedwars-1.8.9) is available.**
+[Choose an edition](#choose-your-edition) · [Download a ZIP](#downloads) · [Install](#installation) · [Build from source](#source-and-build-tooling)
+
+Each edition installs independently. **[Official release](https://github.com/rafayshhh/minecraft-resource-packs/releases/tag/bedwars-1.8.9) is available.**
 
 **Copyright © 2026 RafayShhh. All Rights Reserved for original artwork in all three editions, including the separately reserved portrait/logo.** [Artwork terms](ARTWORK-LICENSE.md) permit personal Minecraft use of officially distributed packs and ordinary gameplay screenshots, videos and streams, without separate redistribution of files or artwork.
 
@@ -63,9 +65,19 @@ GitHub replaces spaces with dots and removes parentheses in downloaded filenames
 
 All packs use **pack_format 1**. No OptiFine, shaders, PBR textures or extra models are required. Uncovered Minecraft assets use vanilla fallback. Server-forced resource packs and other active packs can override these textures.
 
+## Verify a download
+
+Download the matching `.sha256` file from the same release. In PowerShell, open the download folder and run the command below for the 16×16 edition. Substitute your ZIP filename for the other sizes.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\RafayShhh.16x16.Pack.1.8.9.Bedwars.zip'
+```
+
+Compare the full hash with the value in the checksum file. If they differ, check the edition and download both files again. If Minecraft cannot see the pack, check that `pack.mcmeta`, `pack.png` and `assets/` are at the ZIP root.
+
 ## Performance and known limitations
 
-Comparative FPS and frame-time performance were not independently measured. No FPS improvement or relative performance ranking is claimed. The owner has accepted publication with this limitation. ZIP size and decoded artwork estimates do not establish runtime performance. [Technical measurement record](Documentation/collection-performance.md).
+Comparative FPS and frame-time performance were not independently measured. No FPS improvement or relative performance ranking is claimed. ZIP size and decoded artwork estimates do not establish runtime performance. [Technical measurement record](Documentation/collection-performance.md).
 
 ## Source and build tooling
 
