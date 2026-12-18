@@ -4,4 +4,4 @@ The three finished standalone packs are [officially published](https://github.co
 
 Owner gameplay testing, All Rights Reserved artwork terms, publication without benchmark claims and the joint release were authorized. GitHub-normalized attachment filenames were separately accepted, preserving official display labels and exact file bytes. All six public downloads were verified.
 
-There are no remaining publication gates. No further development phase or ongoing maintenance is promised. [Current handoff](CURRENT_STATE.md) · [Release records](release-candidates.json).
+GitHub publication is complete. The owner will handle CurseForge submission separately. No further development phase or ongoing maintenance is promised. [Current handoff](CURRENT_STATE.md) · [Release records](release-candidates.json).

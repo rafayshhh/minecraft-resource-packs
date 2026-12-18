@@ -42,7 +42,7 @@ The built ZIPs have been loaded in isolated Minecraft Java 1.8.9 clients. These 
 | [HUD and armor](Gallery/screenshots/8x8-phase-5/hud.png) | [Inventory and leather tint](Gallery/in-game/16x16-phase7/inventory.png) | [First-person combat](Gallery/in-game/32x32-phase8/first-person-sword.png) |
 | [Low fire](Gallery/screenshots/8x8-phase-5/low-fire.png) | [Team wool](Gallery/in-game/16x16-phase7/wool-lineup.png) | [Six chest-menu heights](Gallery/in-game/32x32-phase8/menus.png) |
 
-Scenes and GUI scales differ between captures. Offline evidence does not establish complete public-server compatibility. The owner reports manual gameplay testing; individual checklist results were not supplied. [Recorded owner decisions](Documentation/owner-signoff.md).
+Scenes and GUI scales differ between captures. Offline evidence does not establish complete public-server compatibility. The owner also tested the packs in multiplayer and reports satisfactory FPS on a low-end PC. No per-match checklist or benchmark data was supplied. [Recorded owner decisions](Documentation/owner-signoff.md).
 
 ## Downloads
 

@@ -1,9 +1,9 @@
 # Changelog
 
-## Official release preparation
+## Published on GitHub
 
 - Applied the official `RafayShhh <resolution> Pack (1.8.9) Bedwars` names to ZIPs and Minecraft descriptions. Recorded new hashes for the authorized metadata-only change; all 699 gameplay textures, icons and animations are unchanged.
-- Verified final entries in vanilla Minecraft's resource-pack menu, retained All Rights Reserved terms, and recorded owner manual gameplay testing and acceptance of publication without benchmark claims. Publication remains separately unauthorized.
+- Verified final entries in vanilla Minecraft's resource-pack menu, retained All Rights Reserved terms, and recorded owner manual gameplay testing and acceptance of publication without benchmark claims. The owner authorized the [stable release](https://github.com/rafayshhh/minecraft-resource-packs/releases/tag/bedwars-1.8.9) and later confirmed multiplayer testing with satisfactory FPS on a low-end PC.
 
 ## Historical preparation records
 
