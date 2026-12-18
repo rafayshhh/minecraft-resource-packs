@@ -1,3 +1,26 @@
 # Build and release
 
-Run `python -m Tools.build --all`; archives and SHA-256 files appear in ignored `Builds/`. Review ZIP listing and validation. The owner approved the [stable GitHub release](../README.md#downloads) and [artwork terms](../ARTWORK-LICENSE.md). For distribution, match the published hashes in [release records](release-candidates.json). Compression can vary by environment. Use the official downloads if a local build differs. Keep the published tag and assets fixed.
+## Local builds
+
+From the repository root, follow the [setup instructions](getting-started.md). Build into the ignored `dist/` folder to keep local test ZIPs separate from the reviewed files in `Builds/`.
+
+```sh
+python -m Tools.build --all --output dist
+```
+
+Without `--output`, the build command writes to `Builds/` and can replace existing ZIPs and checksum files. Use `python -m Tools.build --all --check-only` to check the file list without writing archives.
+
+Each ZIP contains `pack.mcmeta`, `pack.png` and `assets/` at the root. A local ZIP can have a different SHA-256 digest because compression libraries vary. Distribute the [official GitHub files](../README.md#downloads).
+
+## Verify official files
+
+1. Download all three ZIPs into a separate folder. Rename them to the exact filenames in the [release records](release-candidates.json). GitHub normalizes spaces and parentheses in attachment names.
+2. From the repository root, run the following command with that folder's location. It checks the recorded hashes and compares the archived files with the current pack sources before writing the verified ZIPs and checksum files to `Builds/`.
+
+   ```sh
+   python -m Tools.prepare_release --reviewed-builds "path/to/downloads"
+   ```
+
+3. Run `python -m Tools.publication_audit` from the Git checkout. See the [audit notes](../Publication/Verification/METADATA_AUDIT.md#repeat-locally) for the scope and instructions for refreshing the indexes.
+
+Keep the `bedwars-1.8.9` tag, published files and [artwork terms](../ARTWORK-LICENSE.md) intact when updating the [CurseForge record](../Publication/Verification/RELEASE_CHECKLIST.md).

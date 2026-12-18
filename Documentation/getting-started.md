@@ -1,3 +1,16 @@
 # Getting started
 
-Install Python 3.10+ and install the project with `python -m pip install -e .[dev]`. Run `python -m Tools.validate --all`, then `python -m Tools.build --all`. Copy a resulting ZIP into `.minecraft/resourcepacks`.
+To play, [download one edition](../README.md#downloads) and follow the [installation steps](../README.md#installation). The ZIP works directly in Minecraft Java 1.8.9.
+
+## Build from source
+
+Use Python 3.10 or newer. Run these commands in a virtual environment from the repository root.
+
+```sh
+python -m pip install -e ".[dev]"
+python -m pytest
+python -m Tools.validate --all
+python -m Tools.build --all --output dist
+```
+
+The three test ZIPs and their checksums appear in `dist/`. The [build and release guide](build-and-release.md) explains how to check the official downloads against the source files.
