@@ -36,7 +36,7 @@ Open **Files** and pick one resolution. The combat and building textures change 
 
 ## About the images
 
-Images marked **In game** show cropped, enlarged Java 1.8.9 captures from controlled test worlds. The covers, comparison graphics and item boards are promotional layouts made with AI-assisted tooling using the actual pack artwork. Item sizes vary for readability and block previews use illustrative shading. The gallery does not show a live multiplayer match.
+The bridge, inventory and HUD views are cropped from matching Java 1.8.9 sessions in a controlled offline world. The inventory and HUD are enlarged for clarity. The cover and artwork comparisons use the actual pack textures in promotional layouts made with AI-assisted scripting. Item sizes are normalized for comparison and block faces use illustrative shading.
 
 ## Credits and use
 

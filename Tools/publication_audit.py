@@ -127,23 +127,19 @@ def inventory():
         folder = ROOT / e
         file_sheet = (folder / "CurseForge/File.md").read_text("utf8")
         require(path.name in file_sheet and record["sha256"] in file_sheet, e)
-        files = sorted((folder / "Gallery").glob("*.png"))
-        require(len(files) == 10, e)
-        for i, p in enumerate(files, 1):
-            require(p.name.startswith(f"{i:02}-") and p.name.endswith(f"-{e}.png")
-                    and p.name in file_sheet, p)
     require(all(paths == coverage[0] for paths in coverage), "edition coverage")
-    dimensions = {"Gallery": (1600, 900), "Comparison": (1600, 900),
-                  "Icon": (400, 400), "Branding": (400, 400),
-                  "Banner": (1600, 480), "Promotional": (1600, 480)}
-    exports = 0
+    expected = {ROOT / "Gallery" / (name + ".png"): (2560, 1440) for name in (
+        "bedwars", "weapons", "tools-and-resources", "armor", "wool-and-blocks",
+        "inventory-and-hud", "gameplay",
+    )}
+    expected[ROOT / "Shared/Branding/rafayshhh.png"] = (400, 400)
+    require(set(ROOT.rglob("*.png")) == set(expected), "unified gallery and portrait")
     for p in sorted(ROOT.rglob("*")):
         if not p.is_file() or p in (REPORT, SUMS):
             continue
         if p.suffix == ".png":
             size, _ = png(p.read_bytes(), p, True)
-            require(size == dimensions[p.parent.name], p)
-            exports += 1
+            require(size == expected[p], p)
             add(p, f"{size[0]} × {size[1]}", "RGB, chunks pass")
         else:
             require(p.suffix in {".md", ".txt"}, p)
@@ -153,7 +149,6 @@ def inventory():
                 if not link.startswith("https://"):
                     require((p.parent / link.split("#")[0]).exists(), (p, link))
             add(p, "—", "Plain text, privacy scan pass")
-    require(exports == 40, exports)
     report = ("# Publication inventory\n\nPaths are relative to the repository root. "
               "The two generated verification indexes exclude themselves. "
               "See [audit scope](METADATA_AUDIT.md) and [SHA-256 list](SHA256SUMS.txt).\n\n"
