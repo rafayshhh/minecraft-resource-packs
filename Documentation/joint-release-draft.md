@@ -1,50 +1,41 @@
-# RafayShhh Bedwars Resource Packs — Minecraft 1.8.9
+![RafayShhh Bedwars for Minecraft Java 1.8.9](https://raw.githubusercontent.com/rafayshhh/minecraft-resource-packs/main/Publication/Gallery/bedwars.png)
 
-Official release for Minecraft Java 1.8.9. Tag: `bedwars-1.8.9`.
+Choose one standalone **Minecraft Java 1.8.9** pack. Each edition includes the same 233 gameplay textures, with short swords, all 16 wool colors, tools, armor, animated liquids, low fire and a charcoal HUD with crimson highlights.
 
-Three finished standalone resource packs with original pixel art, the official crimson portrait and a charcoal-and-crimson interface:
+| ZIP | Detail | Bytes | Verify |
+|---|---|---:|---|
+| **[8×8](https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.8x8.Pack.1.8.9.Bedwars.zip)** | Bold shapes | 103,336 | [SHA-256](https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.8x8.Pack.1.8.9.Bedwars.sha256) |
+| **[16×16](https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.16x16.Pack.1.8.9.Bedwars.zip)** | Vanilla scale | 109,184 | [SHA-256](https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.16x16.Pack.1.8.9.Bedwars.sha256) |
+| **[32×32](https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.32x32.Pack.1.8.9.Bedwars.zip)** | Fine shading | 131,799 | [SHA-256](https://github.com/rafayshhh/minecraft-resource-packs/releases/download/bedwars-1.8.9/RafayShhh.32x32.Pack.1.8.9.Bedwars.sha256) |
 
-- **RafayShhh 8x8 Pack (1.8.9) Bedwars**
-- **RafayShhh 16x16 Pack (1.8.9) Bedwars**
-- **RafayShhh 32x32 Pack (1.8.9) Bedwars**
+## Compare the editions
 
-Each edition covers the same 233 gameplay texture paths. Choose compact 8x8 pixel clusters, defined 16x16 shading or finer 32x32 detail. These are visual choices, not measured performance rankings.
+Each image shows 8×8, 16×16 and 32×32 from left to right.
 
-![Genuine gameplay from all three editions](https://raw.githubusercontent.com/rafayshhh/minecraft-resource-packs/main/Gallery/previews/collection/presentation.png)
+[Weapons](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Publication/Gallery/weapons.png) · [Tools and resources](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Publication/Gallery/tools-and-resources.png) · [Armor](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Publication/Gallery/armor.png) · [Wool and blocks](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Publication/Gallery/wool-and-blocks.png) · [Inventory and HUD](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Publication/Gallery/inventory-and-hud.png) · [Gameplay](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Publication/Gallery/gameplay.png)
 
-[Combat comparison](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Gallery/previews/collection/combat.png) · [Materials and team colors](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Gallery/previews/collection/materials.png) · [Armor](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Gallery/previews/collection/armor.png)
+The artwork panels use original textures. Inventory and gameplay show matched offline scenes. [Image credits and capture details](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Publication/Verification/METADATA_AUDIT.md#capture-sources)
 
-## Features
+## Installation
 
-Five short swords; all tools and bow stages; sixteen wool colors; resources, utilities, defense/building materials and ores; beds and chests; five armor sets with leather dye support; competitive HUD and containers; visible low fire, critical/potion particles, glint, animated liquids and lightweight environmental artwork.
+Open **Options → Resource Packs → Open resource pack folder**. Copy one ZIP into the folder without extracting it. Select the RafayShhh portrait for your edition and click **Done**.
+
+All three packs use format 1. Vanilla Java 1.8.9 needs no extra packs, OptiFine or shaders. Other versions and Bedrock are unverified. [Troubleshooting](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Documentation/troubleshooting.md)
+
+RafayShhh tested the packs in multiplayer and reported satisfactory FPS on a low-end PC. Comparative FPS and frame-time performance were not independently measured. No FPS improvement or relative performance ranking is claimed.
 
 ## Files and checksums
 
-Each ZIP is independently installable and has a matching `.sha256` sidecar. The exact files below are governed by the [artwork terms](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/ARTWORK-LICENSE.md). Download your chosen edition and its checksum file from the release attachments below. GitHub normalizes attachment filenames by replacing spaces with dots and removing parentheses; the official display labels remain unchanged. File bytes and SHA-256 hashes are identical. Before using the checksum sidecar with a filename-based checker, rename the downloaded ZIP to its official filename shown in the table, or compare its SHA-256 digest directly. You may also rename the sidecar to match its official display label.
+GitHub replaces spaces with dots and removes parentheses in attachment names. [Compare the digest directly](https://github.com/rafayshhh/minecraft-resource-packs#verify-a-download) or restore the official filename below before using a filename-based checker.
 
-| Filename | Bytes | SHA-256 |
+| Official filename | Bytes | SHA-256 |
 |---|---:|---|
 | `RafayShhh 8x8 Pack (1.8.9) Bedwars.zip` | 103,336 | `ea774ebadbc6415c325cec8c03c8eca9f4fc0fa9b4cf5f4e0f7a71a6d1592418` |
 | `RafayShhh 16x16 Pack (1.8.9) Bedwars.zip` | 109,184 | `a11c230bfa002d93ce59bea26b5026f9578eadacd4c2249b6be32806dc2ed19a` |
 | `RafayShhh 32x32 Pack (1.8.9) Bedwars.zip` | 131,799 | `f9fc55032e7da39f8d910ac77786399e101b1c6b9180a2c8c4f7641d6679e0a3` |
 
-## Installation and compatibility
+## Credits and licensing
 
-1. Use **Minecraft Java 1.8.9**. Bedrock and other Java versions are not verified.
-2. Copy your chosen ZIP into `.minecraft/resourcepacks` without extracting it.
-3. Open **Options → Resource Packs**, activate one RafayShhh edition and click **Done**.
-4. Check the crimson portrait and edition description. Other active packs or server-forced packs may override textures.
+**© 2026 RafayShhh. All Rights Reserved.** Personal gameplay and ordinary gameplay screenshots, videos and streams are permitted under the [artwork terms](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/ARTWORK-LICENSE.md). The portrait, icons, logo and branding are separately reserved. The [MIT license](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/LICENSE) covers tooling and associated documentation.
 
-All three use **pack_format 1**. No OptiFine, shaders, PBR textures, extra models or other RafayShhh edition is required. Uncovered assets use vanilla fallback.
-
-## Gameplay and performance
-
-The owner reports manual gameplay testing. Existing genuine isolated Minecraft captures are retained; no individual owner checklist results or new gameplay screenshots are invented.
-
-**Comparative FPS and frame-time performance were not independently measured. No FPS improvement or relative performance ranking is claimed.** The owner explicitly accepts publication without benchmark claims. ZIP sizes describe storage, not total runtime memory or FPS. [Measurement record](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/Documentation/collection-performance.md).
-
-## Copyright and credits
-
-**Copyright © 2026 RafayShhh. All Rights Reserved.** Original artwork in all three editions, source artwork and visual assets are reserved; portrait, logo, icons and branding are separately reserved. Personal Minecraft gameplay and ordinary gameplay screenshots/videos/streams are permitted under [ARTWORK-LICENSE.md](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/ARTWORK-LICENSE.md). Unauthorized redistribution, modification, resale, repackaging and independent artwork reuse are not permitted. Existing [MIT tooling/documentation grants](https://github.com/rafayshhh/minecraft-resource-packs/blob/main/LICENSE), applicable legal exceptions and third-party rights remain unchanged.
-
-Unofficial Minecraft resource-pack collection; not endorsed by Mojang or Microsoft. No ownership of third-party material is claimed.
+This unofficial Minecraft project is not approved by or affiliated with Mojang or Microsoft.

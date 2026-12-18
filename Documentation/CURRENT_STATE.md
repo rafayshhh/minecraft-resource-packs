@@ -26,7 +26,7 @@
 
 **Rights:** Copyright © 2026 RafayShhh. All Rights Reserved under `ARTWORK-LICENSE.md`; existing personal gameplay/media permissions, separate portrait/logo/icons/branding reservation, MIT tooling/documentation grants and legal exceptions unchanged.
 
-**Release:** published with explicit owner authorization. All six public downloads were fetched without authentication and verified byte-for-byte against local ZIPs/sidecars. GitHub-normalized attachment filenames were separately approved; official display labels remain. URLs and uploaded digests are in `Documentation/release-candidates.json`. Public notes are mirrored in `Documentation/joint-release-draft.md` (historical internal filename).
+**Release:** published with explicit owner authorization. All six public downloads were fetched without authentication and verified byte-for-byte against local ZIPs/sidecars. GitHub-normalized attachment filenames were separately approved; official display labels remain. URLs and uploaded digests are in `Documentation/release-candidates.json`. The player guide and release notes use the canonical publication gallery. The release copy lives in `Documentation/joint-release-draft.md` (historical internal filename).
 
 ## CurseForge
 
