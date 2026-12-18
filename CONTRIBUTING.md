@@ -1,7 +1,13 @@
 # Contributing
 
-Use a focused branch and describe the affected Minecraft version and pack. Preserve native pixel dimensions and palettes. Include source/provenance notes in the manifest for artwork. Do not submit ripped assets or claim untested Minecraft compatibility.
+For a gameplay issue, [check the common fixes](Documentation/troubleshooting.md) and [report the problem](https://github.com/rafayshhh/minecraft-resource-packs/issues/new?template=bug_report.md) with the edition, Minecraft version and reproduction steps. Remove personal information from screenshots and logs.
 
-Run `python -m pytest`, `python -m Tools.validate --all`, and `python -m Tools.build --all --output dist`. For visual changes, generate and inspect previews at native pixels and nearest-neighbor enlargement. Manual Java 1.8.9 testing should be recorded separately.
+## Changes
 
-Original artwork is [All Rights Reserved](ARTWORK-LICENSE.md), with limited personal gameplay and ordinary gameplay-media permissions. Public repository access does not authorize artwork remixing or reuse. Obtain prior written permission before preparing artwork modifications for contribution, and include an explicit provenance/rights statement; do not assume submission transfers ownership or licenses third-party work. Tooling and associated documentation remain under the existing [MIT scope](LICENSE), including valid prior grants.
+Start with the [development guide](Documentation/development-guide.md). Keep each change focused and describe the affected packs. Run the [relevant checks](Documentation/testing-guide.md) and include the results in the pull request. For documentation, check relative links and image rendering. For publication edits, [refresh and verify the indexes](Publication/Verification/METADATA_AUDIT.md#repeat-locally).
+
+Keep local archives and diagnostics out of commits. Preserve the released files and tag.
+
+## Permissions
+
+Follow the [artwork contribution rules](Documentation/contributing-artwork.md). Obtain prior written permission before preparing artwork modifications. Original artwork is [All Rights Reserved](ARTWORK-LICENSE.md), with limited personal gameplay and gameplay-media permissions. Tooling and associated documentation remain under the existing [MIT terms](LICENSE), including valid prior grants.

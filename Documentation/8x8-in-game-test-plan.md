@@ -1,6 +1,6 @@
 # Minecraft Java 1.8.9 manual test plan
 
-No Minecraft session was run for Phase 2. Use this checklist with the built `RafayShhh-8x8-Bedwars-1.8.9.zip`. Record the exact client, launcher, resolution, GUI scale, and enabled mods. Do not infer FPS changes.
+No Minecraft session was run for Phase 2. For a repeat check, use the [official 8×8 ZIP](../README.md#downloads). See [owner testing](owner-signoff.md) for the released collection. Record the exact client, launcher, resolution, GUI scale, and enabled mods. Do not infer FPS changes.
 
 ## Setup
 

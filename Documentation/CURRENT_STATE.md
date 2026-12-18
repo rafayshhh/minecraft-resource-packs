@@ -38,4 +38,4 @@ The [project README](../README.md#compare-editions) shows the cover and six comp
 
 The five legacy collection URLs now mirror the release gallery. `python -m Tools.collection_review` refreshes only those copies. The publication audit verifies their bytes.
 
-Source manifests record the published editions and owner multiplayer feedback. Combat and block entries reflect automated source parity.
+The [development guide](development-guide.md) links to source checks and archive verification. Source manifests record the published editions and owner multiplayer feedback. Combat and block entries reflect automated source parity.

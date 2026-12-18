@@ -4,7 +4,7 @@ To play, [download one edition](../README.md#downloads) and follow the [installa
 
 ## Build from source
 
-Use Python 3.10 or newer. Run these commands in a virtual environment from the repository root.
+Clone the repository and use Python 3.10 or newer. The [source map](architecture.md) explains which folders are included in a build. Run these commands in a virtual environment from the repository root.
 
 ```sh
 python -m pip install -e ".[dev]"

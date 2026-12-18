@@ -1,6 +1,6 @@
 # RafayShhh 8x8 Bedwars art direction
 
-**Gameplay artwork remains provisional.** The official pack identity is the owner-supplied crimson and charcoal portrait. The visual direction is a quiet deep-charcoal interface paired with crisp cyan diamond signals, controlled warm material colors, and deliberately sparse pixel clusters. The pack should feel modern and competitive through silhouette and value contrast, not through texture noise or excessive saturation. No in-game approval has occurred.
+The released pack pairs a charcoal interface with bright cyan diamonds, warm metals and sparse pixel clusters. It shares the [official crimson portrait](../../../Gallery/branding/) with both higher resolutions.
 
 ## Visual language
 
@@ -16,10 +16,6 @@
 
 Diamond and emerald share a compact shard silhouette but must differ in hue family (cyan vs green). Gold is warmer and brighter than iron; iron is neutral and cool. Obsidian must remain visibly purple rather than collapsing to black. End stone uses pale mineral planes with sparse, non-random facets. Fabric should remain calm at tile scale; broad team surfaces take precedence over micro-weave detail.
 
-## Branding
+## Earlier concepts
 
-Three concept directions are shown in `Gallery/previews/8x8-concepts/pack-icon-concepts.png`: sword crossing wool, a bed with PvP star, and a geometric RS badge. All are original geometric mockups and provisional. The active pack icon remains the existing one until the owner selects a concept. Do not imply official Minecraft branding or owner approval.
-
-## Early concept recommendation
-
-For review, favor the angular sword for its tapered blade and single tip glint; the clean wool tile as the large-surface default; diamond/emerald as the paired shard language; end-stone concept 2 for its sparse readable facets; obsidian concept 2 for a visible violet plane; and the geometric RS icon as the most scalable brand candidate. Keep the sword-wool icon as a strong alternate. These are design recommendations only, not approvals.
+The [icon studies](../../../Gallery/previews/8x8-concepts/pack-icon-concepts.png) and [Phase 1 recommendations](../../../Documentation/8x8-artwork-review.md) document the original alternatives. See the [release gallery](../../../README.md#compare-editions) for the selected artwork.

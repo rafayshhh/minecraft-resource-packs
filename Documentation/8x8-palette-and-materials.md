@@ -1,6 +1,6 @@
 # 8x8 palette and material system
 
-Machine-readable colors are in `Source/palettes/rafayshhh_8x8_master.json`. The JSON groups interface colors, 14 material ramps, and two-tone ramps for all 16 legacy wool colors, with each legacy texture identifier recorded in the palette. The 1.8.9 name `silver` is Minecraft’s light-gray team color; `gray` remains the darker gray. The palette is provisional.
+Machine-readable colors are in `Source/palettes/rafayshhh_8x8_master.json`. The JSON groups interface colors, 14 material ramps, and two-tone ramps for all 16 legacy wool colors, with each legacy texture identifier recorded in the palette. The 1.8.9 name `silver` is Minecraft’s light-gray team color; `gray` remains the darker gray. For the exact released wool ramps, see the [combat and wool definitions](../Source/design-specs/8x8/combat-assets.json).
 
 ## Why the palette works
 

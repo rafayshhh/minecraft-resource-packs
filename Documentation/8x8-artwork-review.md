@@ -12,4 +12,4 @@ For each concept, review at native pixels and nearest-neighbor enlargement; chec
 - **Obsidian:** concept 2 is strongest for material color and restrained violet highlights; concept 1 may be too flat, concept 3 has a weaker plane structure.
 - **Icon:** geometric RS scales well; sword/wool tells the gameplay story; bed/star is most specific to Bedwars but has a busier silhouette.
 
-All choices remain provisional and require owner review. Generated preview sheets were visually inspected with the local image viewer; no Minecraft session was run.
+These recommendations describe Phase 1. See the [released artwork](../README.md#compare-editions) and [selected portrait](../Gallery/branding/). Generated preview sheets were visually inspected with the local image viewer; no Minecraft session was run.

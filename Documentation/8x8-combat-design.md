@@ -1,6 +1,6 @@
 # 8x8 combat artwork design
 
-Artwork awaits owner review. See the [refinement report](8x8-refinement-report.md) for gameplay coverage.
+[Released weapons comparison](../Publication/Gallery/weapons.png). See the [refinement report](8x8-refinement-report.md) for gameplay coverage.
 
 ## Sword family
 
@@ -18,7 +18,7 @@ All 16 legacy wool textures use soft three-tone clusters and an 8x8 canvas. Shor
 
 ## Reproducible workflow
 
-Edit `Source/design-specs/8x8/combat-assets.json`, then run:
+Check parity before editing [combat definitions](../Source/design-specs/8x8/combat-assets.json). For [authorized changes](contributing-artwork.md), regenerate and verify the affected files.
 
 ```sh
 python -m Tools.generate_combat_assets
