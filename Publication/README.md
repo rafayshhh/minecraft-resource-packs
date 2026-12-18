@@ -30,7 +30,7 @@ Open each file sheet for the display name, ZIP, digest, changelog, optional edit
 - [16x16 file sheet](16x16/CurseForge/File.md)
 - [32x32 file sheet](32x32/CurseForge/File.md)
 
-Use **[the upload checklist](Verification/RELEASE_CHECKLIST.md)** for the suggested combined gallery order and dashboard steps. [Official GitHub downloads](../README.md#downloads).
+Use **[the upload checklist](Verification/RELEASE_CHECKLIST.md)** for the suggested combined gallery order and dashboard steps. [Inventory and checksums](Verification/ASSET_MANIFEST.md) · [Privacy audit](Verification/METADATA_AUDIT.md) · [Official GitHub downloads](../README.md#downloads).
 
 The GitHub downloads and checksums are for owner verification. Use the Source field for the repository. Leave external download links out of the public CurseForge description.
 
