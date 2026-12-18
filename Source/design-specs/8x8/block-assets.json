@@ -25,7 +25,7 @@
         8
       ],
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Source parity checked"
     },
     {
       "id": "obsidian",
@@ -50,7 +50,7 @@
         8
       ],
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Source parity checked"
     },
     {
       "id": "planks_oak",
@@ -76,7 +76,7 @@
         8
       ],
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Source parity checked"
     },
     {
       "id": "sandstone_normal",
@@ -101,7 +101,7 @@
         8
       ],
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Source parity checked"
     },
     {
       "id": "sandstone_top",
@@ -126,7 +126,7 @@
         8
       ],
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Source parity checked"
     },
     {
       "id": "sandstone_bottom",
@@ -151,7 +151,7 @@
         8
       ],
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Source parity checked"
     },
     {
       "id": "glass",
@@ -175,7 +175,7 @@
         8
       ],
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Source parity checked"
     },
     {
       "id": "ladder",
@@ -200,7 +200,7 @@
         8
       ],
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Source parity checked"
     },
     {
       "id": "tnt_top",
@@ -228,7 +228,7 @@
         8
       ],
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Source parity checked"
     },
     {
       "id": "tnt_side",
@@ -256,7 +256,7 @@
         8
       ],
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Source parity checked"
     },
     {
       "id": "tnt_bottom",
@@ -282,7 +282,7 @@
         8
       ],
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Source parity checked"
     }
   ]
 }

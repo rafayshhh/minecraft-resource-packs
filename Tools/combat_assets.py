@@ -100,7 +100,7 @@ def validate_manifest(data=None):
             if entry.get("dimensions") != item["canvas"]: errors.append(f"manifest dimensions mismatch for {rel}")
             if entry.get("source_definition") != f"Source/design-specs/8x8/combat-assets.json#{group}/{item['id']}": errors.append(f"manifest source link mismatch for {rel}")
             if entry.get("status") != "Generated": errors.append(f"manifest status must be Generated for {rel}")
-            if entry.get("validation_status") != "Awaiting owner review": errors.append(f"manifest review status mismatch for {rel}")
+            if entry.get("validation_status") != "Source parity checked": errors.append(f"manifest review status mismatch for {rel}")
             if rel in expected and (PACK/rel).is_file():
                 from PIL import Image
                 with Image.open(PACK/rel) as im:

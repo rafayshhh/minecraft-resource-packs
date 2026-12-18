@@ -6,7 +6,7 @@
   "minecraft_version": "1.8.9",
   "pack_format": 1,
   "nominal_resolution": 8,
-  "status": "prepared",
+  "status": "released",
   "assets": [
     {
       "id": "wood_sword",
@@ -18,8 +18,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#swords/wood_sword",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -32,8 +31,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#swords/stone_sword",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -46,8 +44,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#swords/iron_sword",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -60,8 +57,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#swords/gold_sword",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -74,10 +70,9 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#swords/diamond_sword",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied.",
-      "review_note": "Working candidate follows Phase 1 angular-sword direction; no owner approval or in-game test."
+      "review_note": "Based on the angular sword concept from Phase 1."
     },
     {
       "id": "diamond",
@@ -89,8 +84,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#resources/diamond",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -103,8 +97,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#resources/emerald",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -117,8 +110,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#resources/iron_ingot",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -131,8 +123,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#resources/gold_ingot",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -145,8 +136,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/white",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -159,8 +149,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/orange",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -173,8 +162,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/magenta",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -187,8 +175,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/light_blue",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -201,8 +188,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/yellow",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -215,8 +201,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/lime",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -229,8 +214,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/pink",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -243,8 +227,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/gray",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -257,8 +240,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/silver",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -271,8 +253,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/cyan",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -285,8 +266,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/purple",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -299,8 +279,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/blue",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -313,8 +292,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/brown",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -327,8 +305,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/green",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -341,8 +318,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/red",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -355,8 +331,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/combat-assets.json#wool/black",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art; no vanilla or third-party texture pixels copied."
     },
     {
@@ -369,8 +344,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/end_stone",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art."
     },
     {
@@ -383,8 +357,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/obsidian",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art."
     },
     {
@@ -397,8 +370,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/planks_oak",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art."
     },
     {
@@ -411,8 +383,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/sandstone_normal",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art."
     },
     {
@@ -425,8 +396,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/sandstone_top",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art."
     },
     {
@@ -439,8 +409,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/sandstone_bottom",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art."
     },
     {
@@ -453,8 +422,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/glass",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art."
     },
     {
@@ -467,8 +435,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/ladder",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art."
     },
     {
@@ -481,8 +448,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/tnt_top",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art."
     },
     {
@@ -495,8 +461,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/tnt_side",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art."
     },
     {
@@ -509,8 +474,7 @@
       ],
       "source_definition": "Source/design-specs/8x8/block-assets.json#blocks/tnt_bottom",
       "status": "Generated",
-      "validation_status": "Awaiting owner review",
-      "known_limitations": "Owner review and competitive match testing pending.",
+      "validation_status": "Source parity checked",
       "provenance": "Original RafayShhh project pixel art."
     },
     {
@@ -525,7 +489,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "cobblestone",
@@ -539,7 +503,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "stonebrick",
@@ -553,7 +517,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "stonebrick_cracked",
@@ -567,7 +531,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "stonebrick_carved",
@@ -581,7 +545,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "bedrock",
@@ -595,7 +559,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "dirt",
@@ -609,7 +573,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "grass_top",
@@ -623,7 +587,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gravel",
@@ -637,7 +601,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "sand",
@@ -651,7 +615,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "hardened_clay",
@@ -665,7 +629,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "brick",
@@ -679,7 +643,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "quartz_block_side",
@@ -693,7 +657,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "quartz_block_top",
@@ -707,7 +671,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "quartz_block_bottom",
@@ -721,7 +685,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "stonebrick_mossy",
@@ -735,7 +699,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "grass_side",
@@ -749,7 +713,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "grass_side_overlay",
@@ -763,7 +727,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "hardened_clay_stained_white",
@@ -777,7 +741,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "glass_white",
@@ -791,7 +755,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "hardened_clay_stained_orange",
@@ -805,7 +769,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "glass_orange",
@@ -819,7 +783,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "hardened_clay_stained_magenta",
@@ -833,7 +797,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "glass_magenta",
@@ -847,7 +811,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "hardened_clay_stained_light_blue",
@@ -861,7 +825,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "glass_light_blue",
@@ -875,7 +839,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "hardened_clay_stained_yellow",
@@ -889,7 +853,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "glass_yellow",
@@ -903,7 +867,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "hardened_clay_stained_lime",
@@ -917,7 +881,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "glass_lime",
@@ -931,7 +895,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "hardened_clay_stained_pink",
@@ -945,7 +909,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "glass_pink",
@@ -959,7 +923,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "hardened_clay_stained_gray",
@@ -973,7 +937,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "glass_gray",
@@ -987,7 +951,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "hardened_clay_stained_silver",
@@ -1001,7 +965,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "glass_silver",
@@ -1015,7 +979,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "hardened_clay_stained_cyan",
@@ -1029,7 +993,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "glass_cyan",
@@ -1043,7 +1007,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "hardened_clay_stained_purple",
@@ -1057,7 +1021,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "glass_purple",
@@ -1071,7 +1035,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "hardened_clay_stained_blue",
@@ -1085,7 +1049,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "glass_blue",
@@ -1099,7 +1063,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "hardened_clay_stained_brown",
@@ -1113,7 +1077,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "glass_brown",
@@ -1127,7 +1091,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "hardened_clay_stained_green",
@@ -1141,7 +1105,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "glass_green",
@@ -1155,7 +1119,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "hardened_clay_stained_red",
@@ -1169,7 +1133,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "glass_red",
@@ -1183,7 +1147,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "hardened_clay_stained_black",
@@ -1197,7 +1161,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "glass_black",
@@ -1211,7 +1175,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "log_oak",
@@ -1225,7 +1189,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "log_oak_top",
@@ -1239,7 +1203,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "planks_spruce",
@@ -1253,7 +1217,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "log_spruce",
@@ -1267,7 +1231,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "log_spruce_top",
@@ -1281,7 +1245,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "planks_birch",
@@ -1295,7 +1259,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "log_birch",
@@ -1309,7 +1273,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "log_birch_top",
@@ -1323,7 +1287,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "planks_jungle",
@@ -1337,7 +1301,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "log_jungle",
@@ -1351,7 +1315,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "log_jungle_top",
@@ -1365,7 +1329,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "planks_acacia",
@@ -1379,7 +1343,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "log_acacia",
@@ -1393,7 +1357,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "log_acacia_top",
@@ -1407,7 +1371,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "planks_big_oak",
@@ -1421,7 +1385,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "log_big_oak",
@@ -1435,7 +1399,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "log_big_oak_top",
@@ -1449,7 +1413,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "coal_ore",
@@ -1463,7 +1427,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "coal_block",
@@ -1477,7 +1441,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "iron_ore",
@@ -1491,7 +1455,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "iron_block",
@@ -1505,7 +1469,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gold_ore",
@@ -1519,7 +1483,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gold_block",
@@ -1533,7 +1497,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "diamond_ore",
@@ -1547,7 +1511,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "diamond_block",
@@ -1561,7 +1525,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "emerald_ore",
@@ -1575,7 +1539,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "emerald_block",
@@ -1589,7 +1553,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "redstone_ore",
@@ -1603,7 +1567,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "redstone_block",
@@ -1617,7 +1581,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "lapis_ore",
@@ -1631,7 +1595,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "lapis_block",
@@ -1645,7 +1609,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "quartz_ore",
@@ -1659,7 +1623,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "wood_pickaxe",
@@ -1673,7 +1637,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "wood_axe",
@@ -1687,7 +1651,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "wood_shovel",
@@ -1701,7 +1665,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "wood_hoe",
@@ -1715,7 +1679,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "stone_pickaxe",
@@ -1729,7 +1693,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "stone_axe",
@@ -1743,7 +1707,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "stone_shovel",
@@ -1757,7 +1721,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "stone_hoe",
@@ -1771,7 +1735,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "iron_pickaxe",
@@ -1785,7 +1749,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "iron_axe",
@@ -1799,7 +1763,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "iron_shovel",
@@ -1813,7 +1777,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "iron_hoe",
@@ -1827,7 +1791,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gold_pickaxe",
@@ -1841,7 +1805,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gold_axe",
@@ -1855,7 +1819,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gold_shovel",
@@ -1869,7 +1833,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gold_hoe",
@@ -1883,7 +1847,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "diamond_pickaxe",
@@ -1897,7 +1861,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "diamond_axe",
@@ -1911,7 +1875,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "diamond_shovel",
@@ -1925,7 +1889,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "diamond_hoe",
@@ -1939,7 +1903,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "shears",
@@ -1953,7 +1917,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "bow_standby",
@@ -1967,7 +1931,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "bow_pulling_0",
@@ -1981,7 +1945,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "bow_pulling_1",
@@ -1995,7 +1959,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "bow_pulling_2",
@@ -2009,7 +1973,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "arrow",
@@ -2023,7 +1987,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "apple",
@@ -2037,7 +2001,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "apple_golden",
@@ -2051,7 +2015,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "fireball",
@@ -2065,7 +2029,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "ender_pearl",
@@ -2079,7 +2043,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "bucket_empty",
@@ -2093,7 +2057,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "bucket_water",
@@ -2107,7 +2071,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "stick",
@@ -2121,7 +2085,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "feather",
@@ -2135,7 +2099,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "string",
@@ -2149,7 +2113,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "snowball",
@@ -2163,7 +2127,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "egg",
@@ -2177,7 +2141,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "flint_and_steel",
@@ -2191,7 +2155,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "bread",
@@ -2205,7 +2169,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "beef_cooked",
@@ -2219,7 +2183,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "potion_bottle_drinkable",
@@ -2233,7 +2197,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "potion_bottle_empty",
@@ -2247,7 +2211,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "potion_bottle_splash",
@@ -2261,7 +2225,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "potion_overlay",
@@ -2275,7 +2239,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "bed_head_top",
@@ -2289,7 +2253,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "bed_feet_top",
@@ -2303,7 +2267,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "bed_head_side",
@@ -2317,7 +2281,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "bed_feet_side",
@@ -2331,7 +2295,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "bed_head_end",
@@ -2345,7 +2309,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "bed_feet_end",
@@ -2359,7 +2323,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "bed",
@@ -2373,7 +2337,7 @@
       "provenance": "Original RafayShhh project matrix and palette.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "entity_chest_normal",
@@ -2387,7 +2351,7 @@
       "provenance": "Original RafayShhh project UV artwork.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "entity_chest_normal_double",
@@ -2401,7 +2365,7 @@
       "provenance": "Original RafayShhh project UV artwork.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "entity_arrow",
@@ -2415,7 +2379,7 @@
       "provenance": "Original RafayShhh project UV artwork.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "items_compass",
@@ -2429,7 +2393,7 @@
       "provenance": "Original RafayShhh project UV artwork.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "leather_layer_1",
@@ -2443,7 +2407,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "leather_layer_2",
@@ -2457,7 +2421,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "leather_helmet",
@@ -2471,7 +2435,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "leather_chestplate",
@@ -2485,7 +2449,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "leather_leggings",
@@ -2499,7 +2463,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "leather_boots",
@@ -2513,7 +2477,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "leather_layer_1_overlay",
@@ -2527,7 +2491,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "leather_layer_2_overlay",
@@ -2541,7 +2505,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "leather_helmet_overlay",
@@ -2555,7 +2519,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "leather_chestplate_overlay",
@@ -2569,7 +2533,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "leather_leggings_overlay",
@@ -2583,7 +2547,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "leather_boots_overlay",
@@ -2597,7 +2561,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "chainmail_layer_1",
@@ -2611,7 +2575,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "chainmail_layer_2",
@@ -2625,7 +2589,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "chainmail_helmet",
@@ -2639,7 +2603,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "chainmail_chestplate",
@@ -2653,7 +2617,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "chainmail_leggings",
@@ -2667,7 +2631,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "chainmail_boots",
@@ -2681,7 +2645,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "iron_layer_1",
@@ -2695,7 +2659,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "iron_layer_2",
@@ -2709,7 +2673,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "iron_helmet",
@@ -2723,7 +2687,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "iron_chestplate",
@@ -2737,7 +2701,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "iron_leggings",
@@ -2751,7 +2715,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "iron_boots",
@@ -2765,7 +2729,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gold_layer_1",
@@ -2779,7 +2743,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gold_layer_2",
@@ -2793,7 +2757,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gold_helmet",
@@ -2807,7 +2771,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gold_chestplate",
@@ -2821,7 +2785,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gold_leggings",
@@ -2835,7 +2799,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gold_boots",
@@ -2849,7 +2813,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "diamond_layer_1",
@@ -2863,7 +2827,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "diamond_layer_2",
@@ -2877,7 +2841,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "diamond_helmet",
@@ -2891,7 +2855,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "diamond_chestplate",
@@ -2905,7 +2869,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "diamond_leggings",
@@ -2919,7 +2883,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "diamond_boots",
@@ -2933,7 +2897,7 @@
       "provenance": "Original RafayShhh armor panels and matrices.",
       "status": "Generated",
       "validation_status": "Source parity checked",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gui_icons",
@@ -2946,7 +2910,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/icons",
       "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gui_widgets",
@@ -2959,7 +2923,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/widgets",
       "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "particle_particles",
@@ -2972,7 +2936,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#particle/particles",
       "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "entity_explosion",
@@ -2985,7 +2949,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#entity/explosion",
       "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "misc_enchanted_item_glint",
@@ -2998,7 +2962,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#misc/enchanted_item_glint",
       "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gui_container_inventory",
@@ -3011,7 +2975,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/inventory",
       "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gui_container_generic_54",
@@ -3024,7 +2988,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/generic_54",
       "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gui_container_crafting_table",
@@ -3037,7 +3001,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/crafting_table",
       "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gui_container_furnace",
@@ -3050,7 +3014,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/furnace",
       "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gui_container_hopper",
@@ -3063,7 +3027,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/hopper",
       "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gui_container_dispenser",
@@ -3076,7 +3040,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/dispenser",
       "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gui_container_creative_inventory_tab_items",
@@ -3089,7 +3053,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/creative_inventory/tab_items",
       "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gui_container_creative_inventory_tab_item_search",
@@ -3102,7 +3066,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/creative_inventory/tab_item_search",
       "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gui_container_creative_inventory_tab_inventory",
@@ -3115,7 +3079,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/creative_inventory/tab_inventory",
       "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "gui_container_creative_inventory_tabs",
@@ -3128,7 +3092,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#gui/container/creative_inventory/tabs",
       "provenance": "Original integer-grid drawing in Tools/competitive_gui.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "environment_sun",
@@ -3141,7 +3105,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#environment/sun",
       "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "environment_moon_phases",
@@ -3154,7 +3118,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#environment/moon_phases",
       "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "blocks_fire_layer_0",
@@ -3167,7 +3131,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#blocks/fire_layer_0",
       "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "blocks_fire_layer_1",
@@ -3180,7 +3144,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#blocks/fire_layer_1",
       "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "blocks_water_still",
@@ -3193,7 +3157,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#blocks/water_still",
       "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "blocks_water_flow",
@@ -3206,7 +3170,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#blocks/water_flow",
       "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "blocks_lava_still",
@@ -3219,7 +3183,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#blocks/lava_still",
       "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "blocks_lava_flow",
@@ -3232,7 +3196,7 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#blocks/lava_flow",
       "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     },
     {
       "id": "environment_clouds",
@@ -3245,10 +3209,10 @@
       "source_definition": "Source/design-specs/8x8/competitive-atlases.json#environment/clouds",
       "provenance": "Original integer-grid drawing in Tools/competitive_effects.py",
       "status": "Generated",
-      "review_status": "Awaiting owner review"
+      "review_status": "Included in bedwars-1.8.9"
     }
   ],
-  "art_direction_status": "provisional; generated assets await owner review",
+  "art_direction_status": "Released in bedwars-1.8.9",
   "palette_source": "Source/palettes/rafayshhh_8x8_master.json",
   "concept_source": "Source/design-specs/8x8/concepts/concepts.json",
   "minecraft_reference": "Source/design-specs/8x8/minecraft-1.8.9-asset-reference.json",
@@ -3263,5 +3227,5 @@
     "status": "Owner-supplied official artwork"
   },
   "distribution_filename": "RafayShhh 8x8 Pack (1.8.9) Bedwars.zip",
-  "owner_gameplay_statement": "Owner reports manual gameplay testing; no individual checklist results supplied."
+  "owner_gameplay_statement": "owner-confirmed multiplayer testing and satisfactory FPS on a low-end PC, no comparative measurements"
 }

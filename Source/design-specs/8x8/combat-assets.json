@@ -2,7 +2,7 @@
   "schema_version": 1,
   "edition": "RafayShhh 8x8 Bedwars",
   "minecraft_version": "1.8.9",
-  "status": "generated; awaiting owner review",
+  "status": "released",
   "swords": [
     {
       "id": "wood_sword",
@@ -40,7 +40,7 @@
       "transparent_symbol": ".",
       "expected_transparency": "binary alpha: silhouette pixels opaque; background fully transparent",
       "status": "Generated",
-      "notes": "Balanced angular blade, stepped crossguard, wrapped grip and capped pommel. Provisional until gameplay and owner review.",
+      "notes": "Balanced angular blade, stepped crossguard, wrapped grip and capped pommel.",
       "guard": {
         "grid": [
           "...........",
@@ -125,7 +125,7 @@
       "transparent_symbol": ".",
       "expected_transparency": "binary alpha: silhouette pixels opaque; background fully transparent",
       "status": "Generated",
-      "notes": "Balanced angular blade, stepped crossguard, wrapped grip and capped pommel. Provisional until gameplay and owner review.",
+      "notes": "Balanced angular blade, stepped crossguard, wrapped grip and capped pommel.",
       "guard": {
         "grid": [
           "...........",
@@ -210,7 +210,7 @@
       "transparent_symbol": ".",
       "expected_transparency": "binary alpha: silhouette pixels opaque; background fully transparent",
       "status": "Generated",
-      "notes": "Balanced angular blade, stepped crossguard, wrapped grip and capped pommel. Provisional until gameplay and owner review.",
+      "notes": "Balanced angular blade, stepped crossguard, wrapped grip and capped pommel.",
       "guard": {
         "grid": [
           "...........",
@@ -295,7 +295,7 @@
       "transparent_symbol": ".",
       "expected_transparency": "binary alpha: silhouette pixels opaque; background fully transparent",
       "status": "Generated",
-      "notes": "Balanced angular blade, stepped crossguard, wrapped grip and capped pommel. Provisional until gameplay and owner review.",
+      "notes": "Balanced angular blade, stepped crossguard, wrapped grip and capped pommel.",
       "guard": {
         "grid": [
           "...........",
@@ -380,7 +380,7 @@
       "transparent_symbol": ".",
       "expected_transparency": "binary alpha: silhouette pixels opaque; background fully transparent",
       "status": "Generated",
-      "notes": "Balanced angular blade, stepped crossguard, wrapped grip and capped pommel. Provisional until gameplay and owner review.",
+      "notes": "Balanced angular blade, stepped crossguard, wrapped grip and capped pommel.",
       "guard": {
         "grid": [
           "...........",

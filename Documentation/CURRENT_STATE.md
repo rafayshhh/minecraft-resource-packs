@@ -37,3 +37,5 @@ The [project README](../README.md#compare-editions) shows the cover and six comp
 **Reproduction:** Use the official ZIPs, Windows Segoe UI Variable and `python -m Tools.publication_art`. The [six offline captures](../Gallery/in-game/collection/) were taken in Java 1.8.9 under matched conditions. See [capture settings and audit](../Publication/Verification/METADATA_AUDIT.md). No live match capture or new performance measurement was made. Run `python -m Tools.publication_audit` to compare against the [manifest](../Publication/Verification/ASSET_MANIFEST.md). For [local builds](build-and-release.md), use `--output dist` to leave the reviewed files in `Builds/` untouched. No gameplay artwork or license terms changed.
 
 The five legacy collection URLs now mirror the release gallery. `python -m Tools.collection_review` refreshes only those copies. The publication audit verifies their bytes.
+
+Source manifests record the published editions and owner multiplayer feedback. Combat and block entries reflect automated source parity.

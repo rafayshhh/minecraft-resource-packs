@@ -6,7 +6,7 @@
   "minecraft_version": "1.8.9",
   "pack_format": 1,
   "nominal_resolution": 32,
-  "status": "prepared",
+  "status": "released",
   "assets": [
     {
       "path": "assets/minecraft/textures/items/wood_sword.png",
@@ -2806,5 +2806,5 @@
     }
   ],
   "distribution_filename": "RafayShhh 32x32 Pack (1.8.9) Bedwars.zip",
-  "owner_gameplay_statement": "Owner reports manual gameplay testing; no individual checklist results supplied."
+  "owner_gameplay_statement": "owner-confirmed multiplayer testing and satisfactory FPS on a low-end PC, no comparative measurements"
 }
