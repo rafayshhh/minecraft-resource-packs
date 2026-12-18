@@ -1,6 +1,6 @@
 # RafayShhh Bedwars on CurseForge
 
-**Upload complete.** On 18 December 2026, RafayShhh confirmed the upload and reported that the project was not yet public. The [GitHub release](../README.md#downloads) provides all three downloads. [Public listing checks](Verification/RELEASE_CHECKLIST.md#public-listing)
+**Upload complete.** On 18 December 2026, RafayShhh confirmed the upload and reported that the project was not yet public. Use [GitHub downloads](../README.md#downloads) for the three verified ZIPs and their checksums. [Public listing checks](Verification/RELEASE_CHECKLIST.md#public-listing)
 
 ![RafayShhh Bedwars cover with a diamond sword, end stone and red wool](Gallery/bedwars.png)
 
@@ -16,7 +16,7 @@ The collection uses one project with three standalone editions for Minecraft Jav
 
 ## Listing materials
 
-These are the source materials for the submission. The public page and its download contents have yet to be verified.
+The [gallery masters](Gallery/) are shared by the [player guide](../README.md#compare-editions), [GitHub release](../Documentation/joint-release-draft.md) and CurseForge submission. The portrait is a separate project image.
 
 - **Project** — RafayShhh Bedwars by RafayShhh, Minecraft Resource Packs, Java 1.8.9
 - **Summary** — Pick 8x8, 16x16 or 32x32 for Bedwars in Minecraft Java 1.8.9 with short swords, 16 wool colors, low fire and a dark PvP interface.

@@ -1,6 +1,6 @@
 # CurseForge release record
 
-**18 December 2026** · RafayShhh confirmed the upload. The project was not yet public at the time of confirmation.
+The [submission record](../README.md) covers all three editions under one project.
 
 ## Completed
 
@@ -8,7 +8,8 @@
 - [x] Java 1.8.9, pack format 1, matching path coverage, textures, animations and ZIP structure checked. Existing vanilla captures and owner-reported multiplayer testing are separate evidence.
 - [x] All seven unified gallery images visually reviewed for subject, edition, layout, legibility, privacy and stray overlays. The shared captions appear below.
 - [x] Project fields, description, license text and file changelogs prepared.
-- [x] RafayShhh confirmed the CurseForge upload.
+- [x] RafayShhh confirmed the CurseForge upload on 18 December 2026.
+- [x] The GitHub release and README use the seven gallery masters. Five earlier image URLs match their replacements byte for byte.
 
 ## Public listing
 

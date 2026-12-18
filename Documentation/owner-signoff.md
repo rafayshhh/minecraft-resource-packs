@@ -1,21 +1,17 @@
-# Final owner decisions
+# Owner sign-off
 
-- **Gameplay:** the owner states, “I have manually tested the gameplay,” and directs finalization of all three packs. The owner later confirmed multiplayer testing and satisfactory FPS on a low-end PC. Individual checklist outcomes, screenshots and reproduction details were not supplied and are not inferred.
-- **Artwork licensing:** approved. Copyright © 2026 RafayShhh. All Rights Reserved under [ARTWORK-LICENSE.md](../ARTWORK-LICENSE.md), with the existing personal gameplay/media permissions. Portrait/logo/icons/branding separately reserved. Existing MIT tooling/documentation grants unchanged.
-- **Performance:** the owner explicitly accepts publication without comparative benchmark claims. No measurements were collected.
-- **GitHub publication:** explicitly authorized and completed. [Stable release](https://github.com/rafayshhh/minecraft-resource-packs/releases/tag/bedwars-1.8.9); tag `bedwars-1.8.9` points to `f06f6771f35eb1bf2c5356cf06ce31615f51409e`. The owner separately approved GitHub-normalized filenames with official display labels. All six public downloads were verified against local bytes.
-- On 18 December 2026, the owner confirmed the **CurseForge upload**. The listing was not yet public. [Publication record](../Publication/Verification/RELEASE_CHECKLIST.md)
+RafayShhh authorized publication of the three [standalone Java 1.8.9 packs](joint-release-draft.md), including their final names, descriptions and the normalized GitHub attachment names. The [release record](release-candidates.json) preserves the original display labels and file hashes.
 
-Approved performance declaration:
+## Gameplay and performance
+
+RafayShhh tested the packs in multiplayer and reported satisfactory FPS on a low-end PC. This is collection-level feedback. The [matched offline captures](../Gallery/in-game/collection/) document the interface and bridge scene separately.
+
+RafayShhh approved publication with the following [performance statement](collection-performance.md#final-owner-decision).
 
 > Comparative FPS and frame-time performance were not independently measured. No FPS improvement or relative performance ranking is claimed.
 
-## Prepared files and installation
+## Rights and distribution
 
-Use the three official-named ZIPs in `Builds/`, identified with their sizes and SHA-256 hashes in [release records](release-candidates.json). Copy a ZIP into `.minecraft/resourcepacks` without extracting it. In Java 1.8.9, open Options → Resource Packs and activate only one edition at a time. [Full installation instructions and gameplay evidence](../README.md).
+Copyright © 2026 RafayShhh. All Rights Reserved. The [artwork terms](../ARTWORK-LICENSE.md) permit personal gameplay and ordinary gameplay media. The portrait, logo, icons and branding are separately reserved. The [MIT license](../LICENSE) continues to cover tooling and associated documentation.
 
-If reporting a confirmed issue, use: `Edition | server/map | GUI scale | reproduction steps | observed issue | screenshot/clip`. Avoid private chat/account information. Existing offline captures do not establish individual multiplayer checklist results.
-
-## Publication record
-
-The joint release and tag are published. Artwork terms and personal gameplay/media permissions are unchanged. GitHub-normalized filenames do not change payload bytes; see the [download and checksum instructions](../README.md#downloads). Documentation follow-up commits do not move the release tag.
+The [GitHub release](https://github.com/rafayshhh/minecraft-resource-packs/releases/tag/bedwars-1.8.9) is public. RafayShhh confirmed the [CurseForge upload](../Publication/README.md) on 18 December 2026.

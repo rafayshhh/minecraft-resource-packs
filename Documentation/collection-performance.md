@@ -1,6 +1,6 @@
 # Phase 9 — shared performance and calibration
 
-No comparative FPS result is established. Pack storage and decoded-image measurements remain unchanged; see the [release review](phase9-report.md). They exclude fallback textures, atlas padding, mipmaps, driver allocations, JVM objects and the integrated server.
+RafayShhh reported satisfactory FPS on a low-end PC in multiplayer. See the [final decision](#final-owner-decision) and [current ZIP sizes and image estimates](CURRENT_STATE.md#verified-baseline). The [Phase 9 measurements](phase9-report.md) describe the earlier checkpoint. They exclude fallback textures, atlas padding, mipmaps, driver allocations, JVM objects and the integrated server.
 
 ## Calibration outcome
 
@@ -23,7 +23,7 @@ PresentMon supports OpenGL, but its documentation notes reduced instrumentation 
 
 Atlas observations are from different runs and are not a controlled memory benchmark. No ranking or FPS improvement is claimed.
 
-## Exact foreground-session retry
+## Historical calibration procedure
 
 1. Close public-server clients and overlays. Use the existing isolated offline **Armor studio** save, not an account/session requiring credentials. Keep a pristine copy for every trial. Record its SHA-256, Java executable/version, GPU driver, display resolution, Windows power mode and all options. Keep the laptop plugged in and the same background workload; suspend repository builds during measurements.
 2. Have the owner launch the official PresentMon console in an elevated terminal, or arrange Performance Log Users membership through their administrator. This task does not change that membership. Keep the Minecraft window in the foreground without resizing, menus or camera input.
@@ -40,7 +40,7 @@ A successful foreground/permission calibration is still required before the leng
 
 A read-only check of the current Windows token returned `ElevatedAdministrator=false` and `PerformanceLogUsersEnabled=false`. This confirms the unmet permission requirement without rerunning the denied capture. No UAC prompt, group change or security-setting change was initiated. The earlier PresentMon error explicitly permits an elevated process; an owner-authorized elevated session should resolve trace creation, but successful OpenGL capture must still be demonstrated. No new FPS or other comparative runtime measurements were collected.
 
-Owner steps to resolve this specific blocker:
+The original diagnostic procedure is retained for reference.
 
 1. Open **PowerShell → Run as administrator** yourself and approve the Windows UAC prompt only if you authorize this benchmark tool. Do not send credentials to the assistant. Do not change execution policy, disable security features or change group membership for this test.
 2. In that elevated PowerShell, locate the already downloaded signed console and run this short permission-only probe:
@@ -54,8 +54,6 @@ Owner steps to resolve this specific blocker:
    Continue only if the signature is `Valid` and trace creation is not denied. If the file is absent, obtain the same console from the official release linked above. This probe does not collect a benchmark CSV or establish FPS; send back its success/error text.
 3. Arrange a dedicated foreground session with the same power/settings/background workload. Launch the isolated calibration from the normal user terminal using `python Tools/qa/calibrate.py --world "PATH_TO_OFFLINE_ARMOR_STUDIO"`. Use its printed Java PID in the elevated PresentMon command from step 4 of the protocol above. Wait until the world is visible and the calibration window begins; keep Minecraft focused. Match capture timestamps to the guard window before accepting the calibration.
 4. Only after valid presentation data is confirmed, run the full rotating four-way protocol above. Do not use the short diagnostic launcher as the long benchmark harness. Retain traces and corresponding state guards. If permission or focus still fails, report the exact error and stop that attempt.
-
-If no elevated foreground session is available, the owner can explicitly approve release **without performance claims**. That decision is separate from artwork licensing, gameplay QA and publication authorization.
 
 ## Final owner decision
 

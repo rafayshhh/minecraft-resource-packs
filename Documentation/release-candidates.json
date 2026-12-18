@@ -103,6 +103,8 @@
     "project_url": null
   },
   "release_url": "https://github.com/rafayshhh/minecraft-resource-packs/releases/tag/bedwars-1.8.9",
+  "release_notes": "Documentation/joint-release-draft.md",
+  "gallery": "Publication/Gallery",
   "tag": "bedwars-1.8.9",
   "tagged_commit": "f06f6771f35eb1bf2c5356cf06ce31615f51409e",
   "published_at": "2026-12-13T02:04:41Z",

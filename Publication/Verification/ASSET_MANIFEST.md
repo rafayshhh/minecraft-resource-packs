@@ -25,9 +25,9 @@ Paths are relative to the repository root. The two generated verification indexe
 | Publication/Gallery/tools-and-resources.png | 2560 × 1440 | 185,819 | 59daaad195d57a3f39b26241f1a85c24cf3723b5ee85f46a1a84ebe5237bf4b4 | RGB, chunks pass |
 | Publication/Gallery/weapons.png | 2560 × 1440 | 177,564 | 3f233b5aaf08633beb46291a8d171710aa2a10eafecd9772d74993047765c85e | RGB, chunks pass |
 | Publication/Gallery/wool-and-blocks.png | 2560 × 1440 | 206,289 | 75b0734794e0ca4fa13db3912e491c788311274ea8890696787f4de8e6ebf0bf | RGB, chunks pass |
-| Publication/README.md | — | 2,015 | c81682be226fc77e12a8b9f13162f061a8675898d7cb7c22ca8a0faa549785c9 | Plain text, privacy scan pass |
+| Publication/README.md | — | 2,142 | 417cb2434b3b421db58a2ee2b82c81a3b3d1d50c5a3c55fa8328a189dba1f383 | Plain text, privacy scan pass |
 | Publication/Shared/Branding/rafayshhh.png | 400 × 400 | 188,485 | 5d265322215cdfe0959c2d63dd9633cf1f9cb427b3018dc544b47841a42ff2ff | RGB, chunks pass |
 | Publication/Shared/CurseForge/Description.md | — | 3,709 | d8e1ba5a69a635a69c40c90ad0e07288197194f31c1a0d36590adf3142e142c7 | Plain text, privacy scan pass |
 | Publication/Shared/CurseForge/License.txt | — | 5,179 | 3b81194be61bbd0ac775255a2418b8dfc9a8a6932287aec00361be5d3a7f6331 | Plain text, privacy scan pass |
-| Publication/Verification/METADATA_AUDIT.md | — | 6,146 | beb8106e6814817a611b6b65e07979cc960f13d5242dc19782c622f0ccfdaaf1 | Plain text, privacy scan pass |
-| Publication/Verification/RELEASE_CHECKLIST.md | — | 3,126 | c787d90f356bf3cd71f676558b2a2b3c2467975c8497607a6b6c79edff293c13 | Plain text, privacy scan pass |
+| Publication/Verification/METADATA_AUDIT.md | — | 6,176 | 1283a46419ef22ec51c27b22349d32e3eeb477e1bc266cda3476e9b8c85bd46a | Plain text, privacy scan pass |
+| Publication/Verification/RELEASE_CHECKLIST.md | — | 3,244 | 29b0be248c3c6bbb18f4c5cc40196eef6ef3d5b228c0f28cf357d29a8eb948c0 | Plain text, privacy scan pass |

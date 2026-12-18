@@ -27,7 +27,7 @@ The [matched captures](../../Gallery/in-game/collection/) come from the Java 1.8
 - Each session used an 800 × 880 viewport, GUI scale 2, default field of view, three-chunk render distance, no mipmaps, clear weather and fixed daylight at 5500 ticks.
 - The bridge camera was at (8.5, 121, 3.5), yaw 0°, pitch 1°. The gameplay comparison crops 16 pixels from either side without resampling.
 - Inventory views were taken at (8.5, 121, 7.5), yaw 0°, pitch 6°. The interface comparison uses separate inventory and bridge HUD crops at twice their captured size. Items and armor slots are matched. The interface sheets are intentionally shared by the packs.
-- The cover uses 8x8 end stone, 16x16 red wool and a 32x32 diamond sword. The artwork comparisons normalize visible extents with nearest-neighbor sampling. Block projections use side shading. Only shadows and the background receive soft lighting. No gameplay filters, shaders or generated world imagery were used.
+- The cover and artwork comparisons use promotional layouts made with AI-assisted scripting. The cover uses 8x8 end stone, 16x16 red wool and a 32x32 diamond sword. The artwork comparisons normalize visible extents with nearest-neighbor sampling. Block projections use side shading. Only shadows and the background receive soft lighting. No gameplay filters, shaders or generated world imagery were used.
 - The scenes are controlled offline examples. They do not document a live match or measure performance. Keep the promotional layout disclosure in the listing.
 
 ## Repeat locally
@@ -45,4 +45,4 @@ The check-only command leaves the reviewed ZIPs and checksum sidecars untouched.
 
 For intentional media changes run `python -m Tools.publication_art`, run `python -m Tools.collection_review` to synchronize the legacy URLs, review every changed image and only then regenerate both indexes with `python -m Tools.publication_audit --write`. Repeat the read-only audit. The indexes cover the kit, five compatibility copies and six distribution files, excluding the two indexes themselves. They do not inventory unrelated ignored files.
 
-The [original capture workflows](https://github.com/rafayshhh/minecraft-resource-packs/commit/9e36d826932201d7591d165c6e5dff589eb86cf6) passed. See [Actions](https://github.com/rafayshhh/minecraft-resource-packs/actions) for subsequent runs.
+See [GitHub Actions](https://github.com/rafayshhh/minecraft-resource-packs/actions) for build and validation results. The publication audit runs separately with the official files.
