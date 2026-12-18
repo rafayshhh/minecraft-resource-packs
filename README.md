@@ -8,7 +8,7 @@ Each edition installs independently. **[Official release](https://github.com/raf
 
 **Copyright © 2026 RafayShhh. All Rights Reserved for original artwork in all three editions, including the separately reserved portrait/logo.** [Artwork terms](ARTWORK-LICENSE.md) permit personal Minecraft use of officially distributed packs and ordinary gameplay screenshots, videos and streams, without separate redistribution of files or artwork.
 
-[CurseForge publication kit](Publication/) · [Owner upload checklist](Publication/Verification/RELEASE_CHECKLIST.md). CurseForge submission remains manual.
+[CurseForge upload](Publication/) completed. The listing is not yet public.
 
 ![RafayShhh Bedwars — genuine gameplay from all three editions](Gallery/previews/collection/presentation.png)
 

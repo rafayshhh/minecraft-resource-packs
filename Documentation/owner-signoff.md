@@ -4,6 +4,7 @@
 - **Artwork licensing:** approved. Copyright © 2026 RafayShhh. All Rights Reserved under [ARTWORK-LICENSE.md](../ARTWORK-LICENSE.md), with the existing personal gameplay/media permissions. Portrait/logo/icons/branding separately reserved. Existing MIT tooling/documentation grants unchanged.
 - **Performance:** the owner explicitly accepts publication without comparative benchmark claims. No measurements were collected.
 - **GitHub publication:** explicitly authorized and completed. [Stable release](https://github.com/rafayshhh/minecraft-resource-packs/releases/tag/bedwars-1.8.9); tag `bedwars-1.8.9` points to `f06f6771f35eb1bf2c5356cf06ce31615f51409e`. The owner separately approved GitHub-normalized filenames with official display labels. All six public downloads were verified against local bytes.
+- On 18 December 2026, the owner confirmed the **CurseForge upload**. The listing was not yet public. [Publication record](../Publication/Verification/RELEASE_CHECKLIST.md)
 
 Approved performance declaration:
 

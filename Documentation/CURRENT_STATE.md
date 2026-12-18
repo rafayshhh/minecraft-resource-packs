@@ -28,6 +28,10 @@
 
 **Release:** published with explicit owner authorization. All six public downloads were fetched without authentication and verified byte-for-byte against local ZIPs/sidecars. GitHub-normalized attachment filenames were separately approved; official display labels remain. URLs and uploaded digests are in `Documentation/release-candidates.json`. Public notes are mirrored in `Documentation/joint-release-draft.md` (historical internal filename).
 
-**Distribution:** GitHub publication complete. CurseForge upload and moderation remain with the owner. The [unified gallery](../Publication/Gallery/) replaces the per-edition promotional sets. Use the [cover and six comparisons in order](../Publication/Verification/RELEASE_CHECKLIST.md#gallery-order-and-captions). Each optimized 2560 × 1440 PNG is both master and upload file. The separate project portrait is unchanged.
+## CurseForge
+
+RafayShhh confirmed the upload on 18 December 2026. The project was not yet public. The [GitHub release](../README.md#downloads) remains the download source. The [public listing checks](../Publication/Verification/RELEASE_CHECKLIST.md#public-listing) cover the project URL, three file hashes and gallery. Keep the release tag and original archives fixed.
+
+The [unified gallery](../Publication/Gallery/) contains one cover and six comparisons. See the [gallery order and captions](../Publication/Verification/RELEASE_CHECKLIST.md#gallery-order-and-captions). Each optimized 2560 × 1440 PNG serves as both master and upload file. The separate project portrait is unchanged.
 
 **Reproduction:** Use the official ZIPs, Windows Segoe UI Variable and `python -m Tools.publication_art`. The [six offline captures](../Gallery/in-game/collection/) were taken in Java 1.8.9 under matched conditions. See [capture settings and audit](../Publication/Verification/METADATA_AUDIT.md). No live match capture or new performance measurement was made. Run `python -m Tools.publication_audit` to compare against the [manifest](../Publication/Verification/ASSET_MANIFEST.md). Keep build checks in temporary storage so release ZIPs and sidecars stay untouched. No gameplay artwork or license terms changed.

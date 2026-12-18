@@ -1,6 +1,13 @@
 # Changelog
 
-## Published on GitHub
+## 18 December 2026 — CurseForge upload
+
+- RafayShhh confirmed the upload of the Bedwars collection. The listing was not yet public. [Submission and verification record](Publication/Verification/RELEASE_CHECKLIST.md)
+- Replaced the separate promotional sets with [one cover and six comparisons](Publication/Verification/RELEASE_CHECKLIST.md#gallery-order-and-captions), including matched in-game views of the bridge and inventory.
+- Checked the gallery and release files for [unwanted metadata](Publication/Verification/METADATA_AUDIT.md). The published ZIPs, checksums and release tag are unchanged.
+- Fixed three tests that depended on filesystem directory order.
+
+## 13 December 2026 — GitHub release
 
 - Applied the official `RafayShhh <resolution> Pack (1.8.9) Bedwars` names to ZIPs and Minecraft descriptions. Recorded new hashes for the authorized metadata-only change; all 699 gameplay textures, icons and animations are unchanged.
 - Verified final entries in vanilla Minecraft's resource-pack menu, retained All Rights Reserved terms, and recorded owner manual gameplay testing and acceptance of publication without benchmark claims. The owner authorized the [stable release](https://github.com/rafayshhh/minecraft-resource-packs/releases/tag/bedwars-1.8.9) and later confirmed multiplayer testing with satisfactory FPS on a low-end PC.
@@ -28,5 +35,5 @@ The following entries describe past checkpoints and naming, not current distribu
 ## Phase 2 — 8x8 combat artwork
 - Added deterministic source-driven swords, Bedwars resource icons, and all 16 8x8 wool textures, with concept previews and review documentation.
 
-## Phase 3 defense blocks (in progress)
+## Phase 3 — 8x8 defense blocks
 - Added 11 source-driven 8x8 defense block faces and CI source-parity checks.

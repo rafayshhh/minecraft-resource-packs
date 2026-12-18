@@ -1,19 +1,23 @@
-# Manual CurseForge submission
+# CurseForge release record
 
-## Prepared
+**18 December 2026** · RafayShhh confirmed the upload. The project was not yet public at the time of confirmation.
+
+## Completed
 
 - [x] Three official ZIPs and sidecars matched the six downloaded GitHub assets. The published tag and files are unchanged.
 - [x] Java 1.8.9, pack format 1, matching path coverage, textures, animations and ZIP structure checked. Existing vanilla captures and owner-reported multiplayer testing are separate evidence.
 - [x] All seven unified gallery images visually reviewed for subject, edition, layout, legibility, privacy and stray overlays. The shared captions appear below.
-- [x] Project fields, description, license text and file changelogs prepared. Keep the image disclosure, credits and performance caveat.
+- [x] Project fields, description, license text and file changelogs prepared.
+- [x] RafayShhh confirmed the CurseForge upload.
 
-## Owner steps
+## Public listing
 
-1. Open the CurseForge Author Dashboard and create **one** Minecraft Resource Packs project. Use [these fields](../README.md), the shared portrait and the shared Markdown description. Review the rendered links, custom license and optional cover image.
-2. Add the gallery from the Images tab. Upload the seven [gallery PNGs](../Gallery/) once in the order below. Keep the shared portrait as the project logo.
-3. In Files → Upload file, add each of the three ZIPs in [Builds](../../Builds/) separately as a **Release**. Set game version 1.8.9 and use the matching file display name and changelog. Leave dependencies empty. The sidecars, directories, source code, gallery and verification documents stay outside the uploads.
-4. Check the default download and that all three resolutions are easy to find in Files. Preview the summary, description, credits, captions and any disclosure prompts. Submit for moderation when ready.
-5. After approval, download all three files from CurseForge and compare their SHA-256 values with the file sheets. Check the live image crops and links. Record the public URL only after verifying it.
+The checks below apply once the project is publicly accessible. The GitHub checks above cover the original distribution files.
+
+- [ ] Verify the public project name, author, Java 1.8.9 target and Files tab. Check the default download and confirm that 8×8, 16×16 and 32×32 are easy to distinguish.
+- [ ] Download each CurseForge ZIP and compare its SHA-256 digest with the corresponding [release file](../README.md#release-files). Investigate any mismatch before linking to the download.
+- [ ] Review the portrait, cover, six comparisons, captions, image disclosure, license, credits and links on the public page.
+- [ ] Record the verified public URL and verification date here. Update the [download section](../../README.md#downloads), [publication summary](../README.md) and [release records](../../Documentation/release-candidates.json) together. Refresh both indexes as described in the [audit](METADATA_AUDIT.md#repeat-locally).
 
 ## Gallery order and captions
 
@@ -29,6 +33,12 @@ Use the cover first. All comparisons run from 8x8 on the left through 16x16 in t
 | [Inventory & HUD](../Gallery/inventory-and-hud.png) | The same loadout in the shared interface, enlarged from two in-game views per edition. |
 | [In game](../Gallery/gameplay.png) | The same wool bridge in an offline Java 1.8.9 test world. |
 
-## Verification on Windows
+## Verify downloaded files
 
-From the repository root, run `Get-FileHash -Algorithm SHA256 -Path Builds/*.zip | Format-List` in PowerShell. Match every digest against the file sheets. For a fresh clone, use the [official downloads](../../README.md#downloads) and restore the official names listed in the file sheets. The repository intentionally ignores ZIPs and sidecars.
+In PowerShell, open the folder containing the downloaded ZIPs and run the following command.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -Path ./*.zip | Format-List Path, Hash
+```
+
+Compare the full hashes with the [8×8](../8x8/CurseForge/File.md), [16×16](../16x16/CurseForge/File.md) and [32×32](../32x32/CurseForge/File.md) records. A different filename does not change a file's hash.

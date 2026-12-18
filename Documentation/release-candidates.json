@@ -4,7 +4,7 @@
   "pack_format": 1,
   "payload_checkpoint": "d69e0caedfa71d467e2d005654cb99dfaca0f211",
   "artwork_license": "custom-all-rights-reserved",
-  "owner_qa": "owner-reports-manual-gameplay-tested; individual results not supplied",
+  "owner_qa": "owner-confirmed multiplayer testing and satisfactory FPS on a low-end PC, no comparative measurements",
   "publication_authorized": true,
   "packs": [
     {
@@ -96,6 +96,12 @@
   "release_title": "RafayShhh Bedwars Resource Packs — Minecraft 1.8.9",
   "metadata_change_authorized": true,
   "payload_change": "Only pack.mcmeta descriptions/line endings changed; all 699 gameplay PNGs, icons and animation metadata byte-identical.",
+  "curseforge": {
+    "upload": "owner-confirmed",
+    "confirmed_on": "2026-12-18",
+    "public_at_confirmation": false,
+    "project_url": null
+  },
   "release_url": "https://github.com/rafayshhh/minecraft-resource-packs/releases/tag/bedwars-1.8.9",
   "tag": "bedwars-1.8.9",
   "tagged_commit": "f06f6771f35eb1bf2c5356cf06ce31615f51409e",

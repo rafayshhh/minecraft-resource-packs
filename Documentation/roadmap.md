@@ -1,7 +1,7 @@
-# Published collection
+# Distribution status
 
-The three finished standalone packs are [officially published](https://github.com/rafayshhh/minecraft-resource-packs/releases/tag/bedwars-1.8.9) for Minecraft Java 1.8.9. Tag `bedwars-1.8.9` points to `f06f6771f35eb1bf2c5356cf06ce31615f51409e`.
+The [GitHub release](https://github.com/rafayshhh/minecraft-resource-packs/releases/tag/bedwars-1.8.9) includes all three standalone Minecraft Java 1.8.9 packs and their SHA-256 files. The release tag remains at `f06f6771f35eb1bf2c5356cf06ce31615f51409e`.
 
-Owner gameplay testing, All Rights Reserved artwork terms, publication without benchmark claims and the joint release were authorized. GitHub-normalized attachment filenames were separately accepted, preserving official display labels and exact file bytes. All six public downloads were verified.
+RafayShhh confirmed the CurseForge upload on 18 December 2026. The project was not yet public. When the listing becomes available, [verify the three downloads and gallery](../Publication/Verification/RELEASE_CHECKLIST.md#public-listing) before adding the public link.
 
-GitHub publication is complete. The owner will handle CurseForge submission separately. No further development phase or ongoing maintenance is promised. [Current handoff](CURRENT_STATE.md) · [Release records](release-candidates.json).
+[Current state](CURRENT_STATE.md) · [Release records](release-candidates.json) · [Owner testing and licensing](owner-signoff.md)
