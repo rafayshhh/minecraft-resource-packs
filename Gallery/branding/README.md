@@ -1,3 +1,5 @@
-# Official artwork
+# RafayShhh portrait
 
-The owner supplied the original square portrait for the 8x8 edition. The [1254×1254 source](rafayshhh-bedwars.png) preserves its RGB pixels. See the [icon workflow](../../Documentation/8x8-branding.md).
+The [original 1254 × 1254 portrait](rafayshhh-bedwars.png) supplied by RafayShhh is the source for the shared in-game icon and the [400 × 400 project portrait](../../Publication/Shared/Branding/rafayshhh.png). The [pack menu](../in-game/final-resource-pack-menu.png) shows how Minecraft displays the icon alongside each edition.
+
+See the [original icon workflow](../../Documentation/8x8-branding.md) for processing details. The [artwork license](../../ARTWORK-LICENSE.md) reserves the portrait, icons and branding separately.

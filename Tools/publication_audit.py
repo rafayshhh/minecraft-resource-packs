@@ -10,6 +10,8 @@ from zipfile import ZipFile
 
 from PIL import Image
 
+from Tools.collection_review import LEGACY_IMAGES
+
 ROOT = Path("Publication")
 REPORT = ROOT / "Verification/ASSET_MANIFEST.md"
 SUMS = REPORT.with_name("SHA256SUMS.txt")
@@ -134,6 +136,10 @@ def inventory():
     )}
     expected[ROOT / "Shared/Branding/rafayshhh.png"] = (400, 400)
     require(set(ROOT.rglob("*.png")) == set(expected), "unified gallery and portrait")
+    for legacy, master in LEGACY_IMAGES.items():
+        path = Path("Gallery/previews/collection") / legacy
+        require(path.read_bytes() == (ROOT / "Gallery" / master).read_bytes(), path)
+        add(path, "2560 × 1440", f"Matches {master}")
     for p in sorted(ROOT.rglob("*")):
         if not p.is_file() or p in (REPORT, SUMS):
             continue

@@ -1,12 +1,12 @@
 # Publication privacy and integrity review
 
-Reviewed 18 December 2026 for the CurseForge handoff. No sensitive metadata was found in the release payloads. **No replacement ZIP or corrected release is needed.**
+The release archives and tracked images passed the checks below. No metadata stripping was necessary.
 
 ## Results
 
 | Scope | Result |
 |---|---|
-| Existing repository images | 902 tracked PNGs outside Publication decoded. Only IHDR, PLTE, tRNS, IDAT and IEND occurred. There were no tracked JPEG or WebP assets. No existing pixels or chunks needed removal. |
+| Existing repository images | 902 tracked PNGs outside Publication decoded, including five compatibility images verified byte for byte against the gallery. Only IHDR, PLTE, tRNS, IDAT and IEND occurred. There were no tracked JPEG or WebP assets. No existing pixels or chunks needed removal. |
 | Publication images | Seven optimized RGB gallery masters and one unchanged project portrait. Only IHDR, IDAT and IEND allowed. All eight passed. Rendering the seven masters twice produced identical bytes. |
 | ZIPs and checksums | Downloaded all six GitHub attachments and compared them with the official local files and recorded digests. All matched. The three archives have a fixed packaging date of 2020-01-01, no archive or member comments and no extra fields. |
 | Pack contents | Each ZIP passes CRC and source-byte comparison for 243 files. All three have identical path sets, 233 gameplay PNGs plus the portrait, seven animation sidecars, glint settings and pack.mcmeta. Each contains 139 PNGs with some transparency. |
@@ -43,6 +43,6 @@ python -m Tools.publication_audit
 
 The check-only command leaves the reviewed ZIPs and checksum sidecars untouched. Use [official downloads](../../README.md#downloads) with the recorded local names and LF sidecars for the publication audit. Never update pins to accept different bytes.
 
-For intentional media changes run `python -m Tools.publication_art`, review every changed image and only then regenerate both indexes with `python -m Tools.publication_audit --write`. Repeat the read-only audit. The indexes cover the kit and six distribution files, excluding the two indexes themselves. They do not inventory unrelated ignored files.
+For intentional media changes run `python -m Tools.publication_art`, run `python -m Tools.collection_review` to synchronize the legacy URLs, review every changed image and only then regenerate both indexes with `python -m Tools.publication_audit --write`. Repeat the read-only audit. The indexes cover the kit, five compatibility copies and six distribution files, excluding the two indexes themselves. They do not inventory unrelated ignored files.
 
-Local results were 64 tests passed, all three validations and all three builds successful. Temporary builds matched all three published ZIPs byte for byte. Both GitHub workflows passed on the matched capture commit [9e36d82](https://github.com/rafayshhh/minecraft-resource-packs/commit/9e36d826932201d7591d165c6e5dff589eb86cf6). See [Actions](https://github.com/rafayshhh/minecraft-resource-packs/actions) for subsequent runs.
+The [original capture workflows](https://github.com/rafayshhh/minecraft-resource-packs/commit/9e36d826932201d7591d165c6e5dff589eb86cf6) passed. See [Actions](https://github.com/rafayshhh/minecraft-resource-packs/actions) for subsequent runs.

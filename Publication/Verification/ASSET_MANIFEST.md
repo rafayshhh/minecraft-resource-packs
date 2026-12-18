@@ -10,6 +10,11 @@ Paths are relative to the repository root. The two generated verification indexe
 | Builds/RafayShhh 16x16 Pack (1.8.9) Bedwars.sha256 | — | 107 | 5cc327c014240fb4a34fbddd05a30a1befa119844cac83ead68fb4589fc69688 | Pinned checksum pass |
 | Builds/RafayShhh 32x32 Pack (1.8.9) Bedwars.zip | — | 131,799 | f9fc55032e7da39f8d910ac77786399e101b1c6b9180a2c8c4f7641d6679e0a3 | Pinned ZIP, headers and payload pass |
 | Builds/RafayShhh 32x32 Pack (1.8.9) Bedwars.sha256 | — | 107 | 1f06f85143dac5cdcf2a6068bdb11e941d795232d9f6d698a0dedf88c3c7ef3c | Pinned checksum pass |
+| Gallery/previews/collection/presentation.png | 2560 × 1440 | 239,410 | 5dd6173d46c369fa63ac921f3ade9593c74cb8dd4c759dc893fc8c84c6fd74b3 | Matches bedwars.png |
+| Gallery/previews/collection/combat.png | 2560 × 1440 | 177,564 | 3f233b5aaf08633beb46291a8d171710aa2a10eafecd9772d74993047765c85e | Matches weapons.png |
+| Gallery/previews/collection/materials.png | 2560 × 1440 | 206,289 | 75b0734794e0ca4fa13db3912e491c788311274ea8890696787f4de8e6ebf0bf | Matches wool-and-blocks.png |
+| Gallery/previews/collection/resources.png | 2560 × 1440 | 185,819 | 59daaad195d57a3f39b26241f1a85c24cf3723b5ee85f46a1a84ebe5237bf4b4 | Matches tools-and-resources.png |
+| Gallery/previews/collection/armor.png | 2560 × 1440 | 133,120 | c4656a59c1816e78a097c4c08e369caa2c1752a9f19bd72e6190347900702074 | Matches armor.png |
 | Publication/16x16/CurseForge/File.md | — | 1,138 | 5a403a4020251c0c0761146a8575584df827949f07046fd5e258eb0751ee4fef | Plain text, privacy scan pass |
 | Publication/32x32/CurseForge/File.md | — | 1,155 | db31936745e1749879f39d751d521c0cfe5ec56a7b0bc1ad54216a532d5f5180 | Plain text, privacy scan pass |
 | Publication/8x8/CurseForge/File.md | — | 1,133 | fbc32d9c9625df7d923db077bf5337f371c9106cdba4c5c9e60b62cefad98a4b | Plain text, privacy scan pass |
@@ -24,5 +29,5 @@ Paths are relative to the repository root. The two generated verification indexe
 | Publication/Shared/Branding/rafayshhh.png | 400 × 400 | 188,485 | 5d265322215cdfe0959c2d63dd9633cf1f9cb427b3018dc544b47841a42ff2ff | RGB, chunks pass |
 | Publication/Shared/CurseForge/Description.md | — | 3,709 | d8e1ba5a69a635a69c40c90ad0e07288197194f31c1a0d36590adf3142e142c7 | Plain text, privacy scan pass |
 | Publication/Shared/CurseForge/License.txt | — | 5,179 | 3b81194be61bbd0ac775255a2418b8dfc9a8a6932287aec00361be5d3a7f6331 | Plain text, privacy scan pass |
-| Publication/Verification/METADATA_AUDIT.md | — | 6,216 | 61b172390a0b48672d0ad5e7ef861516b11fc783f8208ab88d748c1c63b5142c | Plain text, privacy scan pass |
+| Publication/Verification/METADATA_AUDIT.md | — | 6,146 | beb8106e6814817a611b6b65e07979cc960f13d5242dc19782c622f0ccfdaaf1 | Plain text, privacy scan pass |
 | Publication/Verification/RELEASE_CHECKLIST.md | — | 3,126 | c787d90f356bf3cd71f676558b2a2b3c2467975c8497607a6b6c79edff293c13 | Plain text, privacy scan pass |
